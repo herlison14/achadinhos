@@ -2620,8 +2620,8 @@
     "ef0d9d55"
    ],
    "tema": "Story: Acessórios Rsv To Go, preto",
-   "lido_em": "2026-11-28 07:56",
-   "horas_no_ar": 18.6,
+   "lido_em": "2026-11-28 13:53",
+   "horas_no_ar": 24,
    "views": 10,
    "reach": 9,
    "replies": 0,
@@ -2644,19 +2644,19 @@
     "12906c2c"
    ],
    "tema": "Story: Acessórios Rsv Caneca Mug, preto e natural",
-   "lido_em": "2026-11-28 07:56",
-   "horas_no_ar": 16.6,
-   "views": 11,
-   "reach": 9,
+   "lido_em": "2026-11-28 13:53",
+   "horas_no_ar": 22.5,
+   "views": 12,
+   "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 3,
    "navegacao": {
-    "tap_forward": 6,
+    "swipe_forward": 1,
     "tap_exit": 2,
-    "swipe_forward": 1
+    "tap_forward": 7
    }
   },
   "2026-11-26-story-24cc9e6a": {
@@ -2668,18 +2668,18 @@
     "24cc9e6a"
    ],
    "tema": "Story: Acessórios Rsv Porta-Cartão Basic, preto",
-   "lido_em": "2026-11-28 07:56",
-   "horas_no_ar": 13.4,
-   "views": 10,
-   "reach": 8,
+   "lido_em": "2026-11-28 13:53",
+   "horas_no_ar": 19.4,
+   "views": 11,
+   "reach": 9,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 7,
-    "tap_exit": 1
+    "tap_exit": 1,
+    "tap_forward": 8
    }
   },
   "2026-11-28-story-470d5163": {
@@ -2691,8 +2691,51 @@
     "470d5163"
    ],
    "tema": "Story: NIVEA SUN Protetor Solar Protect & Hidrata FPS 50 200 ml",
-   "lido_em": "2026-11-28 07:56",
-   "horas_no_ar": 0.4,
+   "lido_em": "2026-11-28 13:53",
+   "horas_no_ar": 6.4,
+   "views": 6,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_exit": 1,
+    "tap_forward": 5
+   }
+  },
+  "2026-11-28-story-cafebb2b": {
+   "publicado_em": "2026-11-28 08:51",
+   "hora": "08:45",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "cafebb2b"
+   ],
+   "tema": "Story: Caixinha de Som USB para PC e Notebook Coolmusic 6W",
+   "lido_em": "2026-11-28 13:53",
+   "horas_no_ar": 5.0,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
+  },
+  "2026-11-28-story-a82261f8": {
+   "publicado_em": "2026-11-28 11:31",
+   "hora": "11:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "a82261f8"
+   ],
+   "tema": "Story: Máscara Madamelis We Love Hair Love Hydra Hidratação 200 ml",
+   "lido_em": "2026-11-28 13:53",
+   "horas_no_ar": 2.4,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -2703,9 +2746,9 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-11-28 07:56",
+ "atualizado": "2026-11-28 13:53",
  "resumo": {
-  "stories_com_leitura_final": 92,
+  "stories_com_leitura_final": 94,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -2819,13 +2862,13 @@
    },
    {
     "nome": "2026-11-27",
-    "stories": 5,
-    "views_medio": 9.6,
-    "alcance_medio": 8.8,
-    "views_total": 48,
+    "stories": 7,
+    "views_medio": 10.1,
+    "alcance_medio": 9.0,
+    "views_total": 71,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 17.2
+    "saidas_pct": 15.4
    }
   ],
   "por_hora": [
@@ -2891,13 +2934,13 @@
    },
    {
     "nome": "15:15",
-    "stories": 9,
-    "views_medio": 15.1,
-    "alcance_medio": 11.1,
-    "views_total": 121,
+    "stories": 10,
+    "views_medio": 14.8,
+    "alcance_medio": 11.0,
+    "views_total": 133,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 6.9
+    "saidas_pct": 8.0
    },
    {
     "nome": "16:45",
@@ -2911,13 +2954,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 7,
-    "views_medio": 12.0,
+    "stories": 8,
+    "views_medio": 11.9,
     "alcance_medio": 9.0,
-    "views_total": 72,
+    "views_total": 83,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 5.7
+    "saidas_pct": 6.5
    },
    {
     "nome": "20:15",
@@ -3003,13 +3046,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 59,
+    "stories": 61,
     "views_medio": 11.6,
     "alcance_medio": 9.5,
-    "views_total": 652,
+    "views_total": 675,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 9.8
+    "saidas_pct": 10.0
    }
   ],
   "por_tipo": [
@@ -3025,13 +3068,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 87,
-    "views_medio": 14.1,
+    "stories": 89,
+    "views_medio": 14.0,
     "alcance_medio": 10.6,
-    "views_total": 1168,
+    "views_total": 1191,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 9.0
+    "saidas_pct": 9.1
    },
    {
     "nome": "sem_preco",
