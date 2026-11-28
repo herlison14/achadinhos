@@ -7232,11 +7232,13 @@
    "postagens/2026-11-28-story-0049470d/01.jpg"
   ],
   "legenda": "Story: Chapinha Taiff Cerâmica 180: R$ 113,91 (conferido em 23/11/2026) — antes R$ 119,00, queda de 4% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 220
+  "num": 220,
+  "ig_id": "17976864165168114",
+  "publicado_em": "2026-11-28 18:31"
  },
  {
   "id": "2026-11-29-story-fae05098",
