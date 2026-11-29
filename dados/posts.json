@@ -7194,11 +7194,13 @@
    "postagens/2026-11-29-story-542da9bc/01.jpg"
   ],
   "legenda": "Story: Aparador de Pelos Super Groom 10 Mondial Preto: R$ 110,19 (conferido em 23/11/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 218
+  "num": 218,
+  "ig_id": "18130865956882025",
+  "publicado_em": "2026-11-29 08:51"
  },
  {
   "id": "2026-11-28-story-a82261f8",
