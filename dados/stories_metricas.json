@@ -2691,10 +2691,10 @@
     "470d5163"
    ],
    "tema": "Story: NIVEA SUN Protetor Solar Protect & Hidrata FPS 50 200 ml",
-   "lido_em": "2026-11-28 16:09",
-   "horas_no_ar": 8.6,
-   "views": 6,
-   "reach": 5,
+   "lido_em": "2026-11-28 21:50",
+   "horas_no_ar": 14.3,
+   "views": 8,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -2702,7 +2702,7 @@
    "total_interactions": 0,
    "navegacao": {
     "tap_exit": 1,
-    "tap_forward": 5
+    "tap_forward": 7
    }
   },
   "2026-11-28-story-cafebb2b": {
@@ -2714,16 +2714,19 @@
     "cafebb2b"
    ],
    "tema": "Story: Caixinha de Som USB para PC e Notebook Coolmusic 6W",
-   "lido_em": "2026-11-28 16:09",
-   "horas_no_ar": 7.3,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-11-28 21:50",
+   "horas_no_ar": 13.0,
+   "views": 9,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 7
+   }
   },
   "2026-11-28-story-a82261f8": {
    "publicado_em": "2026-11-28 11:31",
@@ -2734,8 +2737,30 @@
     "a82261f8"
    ],
    "tema": "Story: Máscara Madamelis We Love Hair Love Hydra Hidratação 200 ml",
-   "lido_em": "2026-11-28 16:09",
-   "horas_no_ar": 4.6,
+   "lido_em": "2026-11-28 21:50",
+   "horas_no_ar": 10.3,
+   "views": 6,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 6
+   }
+  },
+  "2026-11-28-story-0049470d": {
+   "publicado_em": "2026-11-28 18:31",
+   "hora": "18:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "0049470d"
+   ],
+   "tema": "Story: Chapinha Taiff Cerâmica 180",
+   "lido_em": "2026-11-28 21:50",
+   "horas_no_ar": 3.3,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -2746,7 +2771,7 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-11-28 16:09",
+ "atualizado": "2026-11-28 21:50",
  "resumo": {
   "stories_com_leitura_final": 94,
   "por_dia": [
