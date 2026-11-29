@@ -2760,18 +2760,18 @@
     "0049470d"
    ],
    "tema": "Story: Chapinha Taiff Cerâmica 180",
-   "lido_em": "2026-11-29 13:54",
-   "horas_no_ar": 19.4,
-   "views": 13,
-   "reach": 10,
+   "lido_em": "2026-11-29 15:20",
+   "horas_no_ar": 20.8,
+   "views": 14,
+   "reach": 12,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "navegacao": {
     "tap_exit": 2,
-    "tap_forward": 8,
+    "tap_forward": 10,
     "swipe_forward": 2
    }
   },
@@ -2784,18 +2784,18 @@
     "6e9dbadd"
    ],
    "tema": "Story: Condicionador Madamelis We Love Hair Love Hydra Maciez 200 m",
-   "lido_em": "2026-11-29 13:54",
-   "horas_no_ar": 6.4,
-   "views": 11,
-   "reach": 9,
+   "lido_em": "2026-11-29 15:20",
+   "horas_no_ar": 7.8,
+   "views": 12,
+   "reach": 11,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
     "swipe_forward": 2,
-    "tap_forward": 7,
+    "tap_forward": 9,
     "tap_exit": 1
    }
   },
@@ -2808,17 +2808,17 @@
     "542da9bc"
    ],
    "tema": "Story: Aparador de Pelos Super Groom 10 Mondial Preto",
-   "lido_em": "2026-11-29 13:54",
-   "horas_no_ar": 5.1,
-   "views": 7,
-   "reach": 6,
+   "lido_em": "2026-11-29 15:20",
+   "horas_no_ar": 6.5,
+   "views": 10,
+   "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 6
+    "tap_forward": 10
    }
   },
   "2026-11-29-story-fae05098": {
@@ -2830,19 +2830,22 @@
     "fae05098"
    ],
    "tema": "Story: Jogo de Panelas Brinox Ceramic Life Easy 6 Peças",
-   "lido_em": "2026-11-29 13:54",
-   "horas_no_ar": 2.4,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-11-29 15:20",
+   "horas_no_ar": 3.8,
+   "views": 8,
+   "reach": 8,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 7,
+    "tap_exit": 1
+   }
   }
  },
- "atualizado": "2026-11-29 13:54",
+ "atualizado": "2026-11-29 15:20",
  "resumo": {
   "stories_com_leitura_final": 98,
   "por_dia": [
@@ -2969,12 +2972,12 @@
    {
     "nome": "2026-11-28",
     "stories": 4,
-    "views_medio": 9.8,
-    "alcance_medio": 7.8,
-    "views_total": 39,
+    "views_medio": 10.0,
+    "alcance_medio": 8.2,
+    "views_total": 40,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 13.8
+    "saidas_pct": 13.3
    }
   ],
   "por_hora": [
@@ -3061,12 +3064,12 @@
    {
     "nome": "18:30",
     "stories": 9,
-    "views_medio": 12.0,
-    "alcance_medio": 9.1,
-    "views_total": 96,
+    "views_medio": 12.1,
+    "alcance_medio": 9.4,
+    "views_total": 97,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 8.5
+    "saidas_pct": 8.3
    },
    {
     "nome": "20:15",
@@ -3114,11 +3117,11 @@
     "nome": "BELEZA",
     "stories": 12,
     "views_medio": 18.2,
-    "alcance_medio": 13.3,
-    "views_total": 218,
+    "alcance_medio": 13.5,
+    "views_total": 219,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.0
+    "saidas_pct": 9.9
    },
    {
     "nome": "CASA",
@@ -3177,7 +3180,7 @@
     "stories": 93,
     "views_medio": 13.8,
     "alcance_medio": 10.5,
-    "views_total": 1230,
+    "views_total": 1231,
     "respostas": 0,
     "visitas_perfil": 4,
     "saidas_pct": 9.3
