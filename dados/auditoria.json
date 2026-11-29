@@ -1,9 +1,9 @@
 {
- "gerado": "2026-11-29 13:55",
+ "gerado": "2026-11-29 19:50",
  "contagem": {
-  "ALTO": 2,
+  "ALTO": 4,
   "INFO": 3,
-  "MEDIO": 5
+  "MEDIO": 4
  },
  "achados": [
   {
@@ -16,6 +16,12 @@
    "nivel": "ALTO",
    "area": "pré-voo",
    "texto": "2026-12-02-story-a35e5966 (2026-12-02 08:45) vai ser BLOQUEADO: preço de a35e5966 conferido há 9 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-02-ate-25-amazon (2026-12-02 19:00) vai ser BLOQUEADO: preço de 8e001448 conferido há 9 dias (máximo 7); preço de ba4554ba conferido há 9 dias (máximo 7); preço de de9e78e5 conferido há 9 dias (máximo 7); preço de df555e5e conferido há 9 dias (máximo 7); preço de 5de24db0 co",
    "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
@@ -57,14 +63,14 @@
   {
    "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-11-30 sem post de Reel",
+   "texto": "2026-12-01 sem post de produto",
    "acao": "completar a programação"
   },
   {
-   "nivel": "MEDIO",
-   "area": "calendário",
-   "texto": "2026-12-01 sem post de produto",
-   "acao": "completar a programação"
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 2 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
