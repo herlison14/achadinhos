@@ -1,21 +1,21 @@
 {
- "gerado": "2026-11-29 07:55",
+ "gerado": "2026-11-29 13:55",
  "contagem": {
-  "MEDIO": 6,
   "ALTO": 2,
-  "INFO": 3
+  "INFO": 3,
+  "MEDIO": 5
  },
  "achados": [
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-01 às 11:30, 18:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
   {
    "nivel": "ALTO",
    "area": "pré-voo",
    "texto": "2026-12-02-story-ec36ab29 (2026-12-02 07:30) vai ser BLOQUEADO: preço de ec36ab29 conferido há 9 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-02-story-a35e5966 (2026-12-02 08:45) vai ser BLOQUEADO: preço de a35e5966 conferido há 9 dias (máximo 7)",
    "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
@@ -65,12 +65,6 @@
    "area": "calendário",
    "texto": "2026-12-01 sem post de produto",
    "acao": "completar a programação"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "robôs",
-   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
-   "acao": "abrir o log da execução"
   }
  ]
 }

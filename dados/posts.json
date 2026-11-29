@@ -7324,5 +7324,45 @@
   "objetivo": "story",
   "sem_preco": true,
   "area": "OFERTAS"
+ },
+ {
+  "id": "2026-12-01-story-1e8701dd",
+  "data": "2026-12-01",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: LEGO Classic 10713 Maleta da Criatividade (213 peças)",
+  "produtos": [
+   "1e8701dd"
+  ],
+  "imagens": [
+   "postagens/2026-12-01-story-1e8701dd/01.jpg"
+  ],
+  "legenda": "Story: LEGO Classic 10713 Maleta da Criatividade (213 peças): R$ 94,90 (conferido em 26/11/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "CASA",
+  "num": 224
+ },
+ {
+  "id": "2026-12-01-story-9fdc5812",
+  "data": "2026-12-01",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Liquidificador Mondial Turbo Power 550 W com filtro",
+  "produtos": [
+   "9fdc5812"
+  ],
+  "imagens": [
+   "postagens/2026-12-01-story-9fdc5812/01.jpg"
+  ],
+  "legenda": "Story: Liquidificador Mondial Turbo Power 550 W com filtro: R$ 79,99 (conferido em 28/11/2026) — antes R$ 99,38, queda de 20% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "COZINHA",
+  "num": 225
  }
 ]
