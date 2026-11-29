@@ -1,9 +1,18 @@
 {
- "atualizado": "2026-11-28 06:15",
+ "atualizado": "2026-11-28 21:09",
  "areas": [
   {
    "nome": "OFERTAS",
    "stories": [
+    {
+     "id": "2026-11-30-story-site",
+     "data": "2026-11-30",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-11-30-story-site/01.jpg"
+    },
     {
      "id": "2026-11-21-story-site",
      "data": "2026-11-21",
@@ -194,8 +203,8 @@
      "data": "2026-11-28",
      "hora": "08:45",
      "tema": "Caixinha de Som USB para PC e Notebook Coolmusic 6W",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-28 08:51",
      "img": "postagens/2026-11-28-story-cafebb2b/01.jpg"
     },
     {
@@ -1023,8 +1032,8 @@
      "data": "2026-11-28",
      "hora": "18:30",
      "tema": "Chapinha Taiff Cerâmica 180",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-28 18:31",
      "img": "postagens/2026-11-28-story-0049470d/01.jpg"
     },
     {
@@ -1032,8 +1041,8 @@
      "data": "2026-11-28",
      "hora": "11:30",
      "tema": "Máscara Madamelis We Love Hair Love Hydra Hidratação 200 ml",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-28 11:31",
      "img": "postagens/2026-11-28-story-a82261f8/01.jpg"
     },
     {
@@ -1041,8 +1050,8 @@
      "data": "2026-11-28",
      "hora": "07:30",
      "tema": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 50 200 ml",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-28 07:31",
      "img": "postagens/2026-11-28-story-470d5163/01.jpg"
     },
     {
@@ -1459,6 +1468,15 @@
      "status": "agendado",
      "publicado_em": null,
      "img": "postagens/2026-12-03-story-15813dd2/01.jpg"
+    },
+    {
+     "id": "2026-11-30-story-4e695a48",
+     "data": "2026-11-30",
+     "hora": "11:30",
+     "tema": "Jogo de Ferramentas Vonder 36 Peças com Bolsa",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-11-30-story-4e695a48/01.jpg"
     },
     {
      "id": "2026-11-22-story-d61d1607",
