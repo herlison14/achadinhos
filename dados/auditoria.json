@@ -1,23 +1,10 @@
 {
- "gerado": "2026-11-28 19:34",
+ "gerado": "2026-11-28 23:54",
  "contagem": {
-  "ALTO": 2,
   "INFO": 2,
   "MEDIO": 5
  },
  "achados": [
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-01-story-3b0e101f (2026-12-01 07:30) vai ser BLOQUEADO: preço de 3b0e101f conferido há 8 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-01-story-ef5cf06e (2026-12-01 08:45) vai ser BLOQUEADO: preço de ef5cf06e conferido há 8 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
   {
    "nivel": "INFO",
    "area": "telegram",
