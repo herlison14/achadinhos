@@ -2691,8 +2691,8 @@
     "470d5163"
    ],
    "tema": "Story: NIVEA SUN Protetor Solar Protect & Hidrata FPS 50 200 ml",
-   "lido_em": "2026-11-28 21:50",
-   "horas_no_ar": 14.3,
+   "lido_em": "2026-11-29 06:29",
+   "horas_no_ar": 23.0,
    "views": 8,
    "reach": 7,
    "replies": 0,
@@ -2714,18 +2714,18 @@
     "cafebb2b"
    ],
    "tema": "Story: Caixinha de Som USB para PC e Notebook Coolmusic 6W",
-   "lido_em": "2026-11-28 21:50",
-   "horas_no_ar": 13.0,
-   "views": 9,
-   "reach": 6,
+   "lido_em": "2026-11-29 06:29",
+   "horas_no_ar": 21.6,
+   "views": 10,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_back": 1,
-    "tap_forward": 7
+    "tap_forward": 8,
+    "tap_back": 1
    }
   },
   "2026-11-28-story-a82261f8": {
@@ -2737,17 +2737,18 @@
     "a82261f8"
    ],
    "tema": "Story: Máscara Madamelis We Love Hair Love Hydra Hidratação 200 ml",
-   "lido_em": "2026-11-28 21:50",
-   "horas_no_ar": 10.3,
-   "views": 6,
-   "reach": 6,
+   "lido_em": "2026-11-29 06:29",
+   "horas_no_ar": 19.0,
+   "views": 8,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 6
+    "tap_exit": 1,
+    "tap_forward": 7
    }
   },
   "2026-11-28-story-0049470d": {
@@ -2759,21 +2760,25 @@
     "0049470d"
    ],
    "tema": "Story: Chapinha Taiff Cerâmica 180",
-   "lido_em": "2026-11-28 21:50",
-   "horas_no_ar": 3.3,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-11-29 06:29",
+   "horas_no_ar": 12.0,
+   "views": 6,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_exit": 1,
+    "tap_forward": 3,
+    "swipe_forward": 2
+   }
   }
  },
- "atualizado": "2026-11-28 21:50",
+ "atualizado": "2026-11-29 06:29",
  "resumo": {
-  "stories_com_leitura_final": 94,
+  "stories_com_leitura_final": 97,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -2894,25 +2899,35 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 15.4
+   },
+   {
+    "nome": "2026-11-28",
+    "stories": 3,
+    "views_medio": 8.7,
+    "alcance_medio": 7.0,
+    "views_total": 26,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 12.5
    }
   ],
   "por_hora": [
    {
     "nome": "07:30",
-    "stories": 5,
-    "views_medio": 21.0,
-    "alcance_medio": 15.2,
-    "views_total": 105,
+    "stories": 6,
+    "views_medio": 18.8,
+    "alcance_medio": 13.8,
+    "views_total": 113,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.5
+    "saidas_pct": 10.6
    },
    {
     "nome": "08:45",
-    "stories": 7,
-    "views_medio": 15.0,
-    "alcance_medio": 10.6,
-    "views_total": 105,
+    "stories": 8,
+    "views_medio": 14.4,
+    "alcance_medio": 10.1,
+    "views_total": 115,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.1
@@ -2939,13 +2954,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 11,
-    "views_medio": 12.0,
-    "alcance_medio": 9.8,
-    "views_total": 132,
+    "stories": 12,
+    "views_medio": 11.7,
+    "alcance_medio": 9.6,
+    "views_total": 140,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 9.0
+    "saidas_pct": 9.3
    },
    {
     "nome": "13:15",
@@ -3031,23 +3046,13 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 9,
-    "views_medio": 21.0,
-    "alcance_medio": 15.1,
-    "views_total": 189,
+    "stories": 11,
+    "views_medio": 18.6,
+    "alcance_medio": 13.6,
+    "views_total": 205,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.3
-   },
-   {
-    "nome": "TECH",
-    "stories": 2,
-    "views_medio": 21.0,
-    "alcance_medio": 13.0,
-    "views_total": 21,
-    "respostas": 0,
-    "visitas_perfil": 0,
-    "saidas_pct": 4.8
+    "saidas_pct": 9.6
    },
    {
     "nome": "CASA",
@@ -3068,6 +3073,16 @@
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.6
+   },
+   {
+    "nome": "TECH",
+    "stories": 3,
+    "views_medio": 15.5,
+    "alcance_medio": 10.0,
+    "views_total": 31,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 4.8
    },
    {
     "nome": "MODA",
@@ -3093,13 +3108,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 89,
-    "views_medio": 14.0,
-    "alcance_medio": 10.6,
-    "views_total": 1191,
+    "stories": 92,
+    "views_medio": 13.8,
+    "alcance_medio": 10.5,
+    "views_total": 1217,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 9.1
+    "saidas_pct": 9.2
    },
    {
     "nome": "sem_preco",
