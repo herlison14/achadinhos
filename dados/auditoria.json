@@ -1,10 +1,23 @@
 {
- "gerado": "2026-11-28 23:54",
+ "gerado": "2026-11-29 07:55",
  "contagem": {
-  "INFO": 2,
-  "MEDIO": 5
+  "MEDIO": 6,
+  "ALTO": 2,
+  "INFO": 3
  },
  "achados": [
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "sem Story em 2026-12-01 às 11:30, 18:30",
+   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-02-story-ec36ab29 (2026-12-02 07:30) vai ser BLOQUEADO: preço de ec36ab29 conferido há 9 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -20,8 +33,14 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "29 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "1 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
+  },
+  {
+   "nivel": "INFO",
+   "area": "preços",
+   "texto": "28 itens já fora do site (mais de 30 dias)",
+   "acao": ""
   },
   {
    "nivel": "MEDIO",
@@ -32,12 +51,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-11-28 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-11-29 sem post de produto",
    "acao": "completar a programação"
   },
@@ -46,6 +59,18 @@
    "area": "calendário",
    "texto": "2026-11-30 sem post de Reel",
    "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-01 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
