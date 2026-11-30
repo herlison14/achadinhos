@@ -7,6 +7,7 @@ Comandos (tudo local, sem rede, sem preço):
                                  dias sem nenhum Reel e Reels por semana (meta: 5/semana, 20:00)
   checar   "tema" ["cena"]       compara uma ideia com tudo que já saiu; sai com código 1 se parecer repetida (>= 0,5)
   fila                           mostra dados/dreamina/fila.json (ideias esperando o vídeo do Herlison)
+  validar                        confere cada ideia aberta da fila (id, legenda, prompt, repetição entre elas); código 1 se algo falhar
   registrar ID --video ARQ.mp4 --data AAAA-MM-DD [--hora 20:00] --tema "..." --legenda ARQ_OU_TEXTO [--substitui ID_RESERVA]
                                  confere o mp4 (9:16, duração), valida a legenda e põe o Reel na fila de publicação.
                                  --substitui cancela o Reel de reserva do mesmo dia (para não sair 2 no mesmo horário).
@@ -139,6 +140,27 @@ def cmd_fila(a):
     return 0
 
 
+def cmd_validar(a):
+    erros = 0
+    abertas = [f for f in carregar(FILA, []) if f.get('status') in ('ideia', 'gerar')]
+    vistos = [(i, t) for i, t, o in conhecidos() if not o.startswith('fila')]
+    for n, f in enumerate(abertas):
+        e = []
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}-[a-z0-9-]+', f['id']): e.append('id fora do formato')
+        e += validar_legenda(f.get('legenda', ''))
+        if 'FIRST FRAME' not in f.get('prompt_dreamina', ''): e.append('prompt sem a imagem de referência (FIRST FRAME)')
+        if re.search(r'R\$|\d\s?%', json.dumps(f, ensure_ascii=False)): e.append('preço ou percentual na ideia')
+        texto = f.get('tema', '') + ' ' + f.get('cena', '')
+        for i, t in vistos:
+            if similar(texto, t) >= LIMIAR: e.append('parece com ' + i)
+        for g in abertas[n + 1:]:
+            if similar(texto, g.get('tema', '') + ' ' + g.get('cena', '')) >= LIMIAR: e.append('parece com a ideia ' + g['id'])
+        print('%s %s' % ('ERRO' if e else 'ok  ', f['id']))
+        for x in e: print('   - ' + x)
+        erros += bool(e)
+    return 1 if erros else 0
+
+
 def ffprobe(arq):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
                         'stream=width,height:format=duration,size', '-of', 'json', arq], capture_output=True, text=True)
@@ -199,6 +221,7 @@ def main():
     s = sp.add_parser('lacunas'); s.add_argument('--dias', type=int, default=7); s.add_argument('--desde'); s.set_defaults(f=cmd_lacunas)
     s = sp.add_parser('checar'); s.add_argument('tema'); s.add_argument('cena', nargs='?'); s.set_defaults(f=cmd_checar)
     s = sp.add_parser('fila'); s.set_defaults(f=cmd_fila)
+    s = sp.add_parser('validar'); s.set_defaults(f=cmd_validar)
     s = sp.add_parser('registrar'); s.add_argument('id'); s.add_argument('--video', required=True)
     s.add_argument('--data', required=True); s.add_argument('--hora', default='20:00'); s.add_argument('--tema', required=True)
     s.add_argument('--legenda', required=True); s.add_argument('--substitui'); s.set_defaults(f=cmd_registrar)

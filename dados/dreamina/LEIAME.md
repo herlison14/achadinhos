@@ -10,6 +10,7 @@ Dados reais de `dados/metricas.json` (30/11/2026, amostra pequena = pista, não 
 - `usados`: o que já saiu, com alcance, tempo assistido e % que pulou.
 - `lacunas`: dias sem Reel nos próximos 7 (meta: 5 por semana, 20:00).
 - `checar "tema" "cena"`: recusa ideia parecida com algo que já saiu (limiar 0,5). Rodar ANTES de pôr ideia na fila.
+- `validar`: confere cada ideia aberta (id, legenda, prompt com a imagem de referência, repetição). Rodar antes do commit.
 - `fila`: ideias em `dados/dreamina/fila.json` (status: ideia, gerar, agendado, descartada).
 - `registrar ID --video ARQ.mp4 --data AAAA-MM-DD --tema "..." --legenda ARQ_OU_TEXTO [--substitui ID_DA_RESERVA]`: confere 9:16 e duração (3 a 90 s), valida a legenda e agenda o Reel. Não publica: quem publica é o `instagram.py`.
 
@@ -17,7 +18,7 @@ Dados reais de `dados/metricas.json` (30/11/2026, amostra pequena = pista, não 
 1. **Agente (quarta e sábado, nuvem):** roda `lacunas`, completa a fila (até 5 ideias abertas, com `checar`) e escreve para cada uma: cena, prompt em inglês para o Dreamina, fala curta em português e legenda pronta. Ele me avisa (notificação) só quando há ideia nova para gerar.
 2. **Herlison:** no Dreamina, usa o prompt do `fila.json` com `binguinho_referencia.jpg` como primeiro quadro (regra do mascote, `dados/mascote/LEIAME.md`), baixa o `.mp4` e manda no chat.
 3. **Eu (no chat):** `registrar` com `--substitui` se já houver reserva no dia, depois `sincronia.py` e `instagram.py testar`, commit e push.
-4. **Reserva:** se um dia dos próximos 2 ainda estiver sem Reel e sem vídeo recebido, o agente cria um Reel temático sem preço (`dados/reels.json` + `tools/reels_tema.py`) com tema novo (`checar` antes). Quando o vídeo do Dreamina chegar depois, a reserva é cancelada pelo `--substitui`.
+4. **Reserva:** a tarefa "Reels da semana" (domingo 18:52) já completa 5 Reels por semana; por isso os 1 ou 2 dias livres são os que recebem o vídeo do Dreamina. Só se a janela dos próximos 7 dias tiver MENOS de 5 Reels e um dos próximos 2 dias estiver sem Reel e sem vídeo recebido, o agente cria um Reel temático sem preço (`dados/reels.json` + `tools/reels_tema.py`) com tema novo (`checar` antes). Quando o vídeo do Dreamina chegar depois, a reserva é cancelada pelo `--substitui`.
 
 ## Regras do vídeo e da legenda
 - Sem texto na imagem, sem logo ou nome de loja, sem preço, sem pessoa; só o mascote e cenário.
