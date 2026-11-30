@@ -1,24 +1,24 @@
 {
- "gerado_em": "2026-11-29",
+ "gerado_em": "2026-11-30",
  "datas_proximas": [
   {
    "nome": "Cyber Monday",
    "data": "2026-11-30",
-   "dias": 1,
-   "fase": "ultimos-dias",
+   "dias": 0,
+   "fase": "dia",
    "pauta": "tecnologia e eletrônicos"
   },
   {
    "nome": "Natal",
    "data": "2026-12-25",
-   "dias": 26,
+   "dias": 25,
    "fase": "esquenta",
    "pauta": "presentes, decoração, ceia, amigo secreto"
   },
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 33,
+   "dias": 32,
    "fase": "esquenta",
    "pauta": "organização, casa, virada, metas"
   }

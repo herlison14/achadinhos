@@ -1,55 +1,55 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-11-30",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "reel",
-   "posts": 10,
+   "posts": 11,
    "alcance_medio": 30.3,
-   "views_medio": 53.1,
-   "nota_media": 34.5,
+   "views_medio": 52.0,
+   "nota_media": 34.4,
    "confiavel": true
   },
   {
    "nome": "carrossel",
-   "posts": 20,
-   "alcance_medio": 16.2,
-   "views_medio": 57.8,
-   "nota_media": 16.8,
+   "posts": 19,
+   "alcance_medio": 16.6,
+   "views_medio": 58.1,
+   "nota_media": 17.2,
    "confiavel": true
   }
  ],
  "por_objetivo": [
   {
    "nome": "compartilhar",
-   "posts": 10,
+   "posts": 11,
    "alcance_medio": 30.3,
-   "views_medio": 53.1,
-   "nota_media": 34.5,
+   "views_medio": 52.0,
+   "nota_media": 34.4,
    "confiavel": true
   },
   {
    "nome": "produto",
-   "posts": 11,
-   "alcance_medio": 18.3,
-   "views_medio": 64.8,
-   "nota_media": 18.8,
-   "confiavel": true
-  },
-  {
-   "nome": "enviar",
-   "posts": 3,
-   "alcance_medio": 15.0,
-   "views_medio": 57.7,
-   "nota_media": 15.0,
+   "posts": 10,
+   "alcance_medio": 18.9,
+   "views_medio": 67.1,
+   "nota_media": 19.4,
    "confiavel": true
   },
   {
    "nome": "visita",
+   "posts": 3,
+   "alcance_medio": 15.0,
+   "views_medio": 49.3,
+   "nota_media": 15.3,
+   "confiavel": true
+  },
+  {
+   "nome": "enviar",
    "posts": 2,
-   "alcance_medio": 15.5,
-   "views_medio": 54.5,
-   "nota_media": 15.5,
+   "alcance_medio": 16.0,
+   "views_medio": 60.0,
+   "nota_media": 16.0,
    "confiavel": false
   },
   {
@@ -63,34 +63,26 @@
   {
    "nome": "salvar",
    "posts": 2,
-   "alcance_medio": 12.5,
-   "views_medio": 40.0,
-   "nota_media": 13.0,
+   "alcance_medio": 13.0,
+   "views_medio": 42.0,
+   "nota_media": 13.5,
    "confiavel": false
   }
  ],
  "por_hora": [
   {
    "nome": "20:00",
-   "posts": 9,
-   "alcance_medio": 16.7,
-   "views_medio": 33.1,
-   "nota_media": 18.0,
-   "confiavel": true
-  },
-  {
-   "nome": "10:30",
-   "posts": 3,
-   "alcance_medio": 15.3,
-   "views_medio": 51.7,
-   "nota_media": 15.7,
+   "posts": 10,
+   "alcance_medio": 18.0,
+   "views_medio": 33.8,
+   "nota_media": 19.5,
    "confiavel": true
   },
   {
    "nome": "14:30",
    "posts": 3,
    "alcance_medio": 13.7,
-   "views_medio": 49.0,
+   "views_medio": 49.7,
    "nota_media": 15.0,
    "confiavel": true
   },
@@ -98,8 +90,24 @@
    "nome": "21:57",
    "posts": 1,
    "alcance_medio": 153.0,
-   "views_medio": 233.0,
+   "views_medio": 234.0,
    "nota_media": 183.0,
+   "confiavel": false
+  },
+  {
+   "nome": "09:00",
+   "posts": 2,
+   "alcance_medio": 21.5,
+   "views_medio": 70.5,
+   "nota_media": 22.5,
+   "confiavel": false
+  },
+  {
+   "nome": "12:30",
+   "posts": 1,
+   "alcance_medio": 22.0,
+   "views_medio": 78.0,
+   "nota_media": 22.0,
    "confiavel": false
   },
   {
@@ -111,59 +119,51 @@
    "confiavel": false
   },
   {
-   "nome": "09:00",
-   "posts": 2,
-   "alcance_medio": 20.5,
-   "views_medio": 63.5,
-   "nota_media": 21.5,
-   "confiavel": false
-  },
-  {
-   "nome": "12:30",
-   "posts": 1,
-   "alcance_medio": 21.0,
-   "views_medio": 77.0,
-   "nota_media": 21.0,
-   "confiavel": false
-  },
-  {
    "nome": "19:00",
    "posts": 2,
-   "alcance_medio": 18.5,
-   "views_medio": 65.5,
-   "nota_media": 18.5,
+   "alcance_medio": 19.5,
+   "views_medio": 68.0,
+   "nota_media": 19.5,
    "confiavel": false
   },
   {
-   "nome": "12:00",
+   "nome": "10:30",
    "posts": 2,
-   "alcance_medio": 16.5,
-   "views_medio": 59.0,
-   "nota_media": 17.5,
-   "confiavel": false
-  },
-  {
-   "nome": "08:00",
-   "posts": 2,
-   "alcance_medio": 13.5,
-   "views_medio": 56.5,
-   "nota_media": 14.0,
+   "alcance_medio": 16.0,
+   "views_medio": 51.0,
+   "nota_media": 16.5,
    "confiavel": false
   },
   {
    "nome": "17:30",
    "posts": 2,
+   "alcance_medio": 16.0,
+   "views_medio": 58.5,
+   "nota_media": 16.0,
+   "confiavel": false
+  },
+  {
+   "nome": "08:00",
+   "posts": 2,
+   "alcance_medio": 14.5,
+   "views_medio": 58.5,
+   "nota_media": 15.0,
+   "confiavel": false
+  },
+  {
+   "nome": "12:00",
+   "posts": 1,
    "alcance_medio": 14.0,
-   "views_medio": 55.0,
-   "nota_media": 14.0,
+   "views_medio": 52.0,
+   "nota_media": 15.0,
    "confiavel": false
   },
   {
    "nome": "21:00",
-   "posts": 1,
-   "alcance_medio": 9.0,
-   "views_medio": 30.0,
-   "nota_media": 9.0,
+   "posts": 2,
+   "alcance_medio": 10.5,
+   "views_medio": 32.0,
+   "nota_media": 11.0,
    "confiavel": false
   }
  ],
@@ -177,6 +177,22 @@
    "nota": 183
   },
   {
+   "id": "2026-11-28-reel-mascote-natal-presente",
+   "formato": "reel",
+   "objetivo": "compartilhar",
+   "hora": "20:00",
+   "alcance": 27,
+   "nota": 30
+  },
+  {
+   "id": "2026-11-24-5-havaianas-pra-j-usar",
+   "formato": "carrossel",
+   "objetivo": "produto",
+   "hora": "09:00",
+   "alcance": 25,
+   "nota": 26
+  },
+  {
    "id": "2026-11-21-reel-natal-presente-crianca",
    "formato": "reel",
    "objetivo": "compartilhar",
@@ -185,40 +201,24 @@
    "nota": 25
   },
   {
-   "id": "2026-11-24-5-havaianas-pra-j-usar",
-   "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "09:00",
-   "alcance": 23,
-   "nota": 24
-  },
-  {
    "id": "2026-11-22-reel-mascote-natal-chegando",
    "formato": "reel",
    "objetivo": "compartilhar",
    "hora": "20:00",
    "alcance": 22,
    "nota": 22
-  },
-  {
-   "id": "2026-11-19-beleza-cea",
-   "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "16:00",
-   "alcance": 22,
-   "nota": 22
   }
  ],
  "seguidores": {
-  "hoje": 438,
-  "ontem": 441,
-  "variacao_dia": -3,
-  "variacao_7_dias": 21
+  "hoje": 482,
+  "ontem": 438,
+  "variacao_dia": 44,
+  "variacao_7_dias": 52
  },
  "dicas": [
-  "Melhor formato até agora: reel (nota média 34.5 em 10 posts).",
-  "Melhor objetivo até agora: compartilhar (nota média 34.5 em 10 posts).",
-  "Melhor horário até agora: 20:00 (nota média 18.0 em 9 posts)."
+  "Melhor formato até agora: reel (nota média 34.4 em 11 posts).",
+  "Melhor objetivo até agora: compartilhar (nota média 34.4 em 11 posts).",
+  "Melhor horário até agora: 20:00 (nota média 19.5 em 10 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }

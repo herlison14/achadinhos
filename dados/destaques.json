@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29 06:10",
+ "atualizado": "2026-11-30 07:21",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -126,6 +126,24 @@
   {
    "nome": "TECH",
    "stories": [
+    {
+     "id": "2026-12-07-story-30f6e7fd",
+     "data": "2026-12-07",
+     "hora": "08:45",
+     "tema": "Lanterna Recarregável Vonder 80 a 100 Lúmens",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-07-story-30f6e7fd/01.jpg"
+    },
+    {
+     "id": "2026-12-07-story-22f38da9",
+     "data": "2026-12-07",
+     "hora": "07:30",
+     "tema": "Celular Xiaomi Poco M8 5G 256GB 8GB RAM com NFC",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-07-story-22f38da9/01.jpg"
+    },
     {
      "id": "2026-12-04-story-603f1c0a",
      "data": "2026-12-04",
@@ -275,6 +293,15 @@
   {
    "nome": "MODA",
    "stories": [
+    {
+     "id": "2026-12-08-story-d99a3369",
+     "data": "2026-12-08",
+     "hora": "07:30",
+     "tema": "Duracell pilha recarregável AA 2500 mAh, 4 unidades",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-08-story-d99a3369/01.jpg"
+    },
     {
      "id": "2026-11-26-story-24cc9e6a",
      "data": "2026-11-27",
@@ -1005,8 +1032,8 @@
      "data": "2026-11-29",
      "hora": "18:30",
      "tema": "Máquina de Acabamento Kemei KM-2299 Profissional",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-29 18:31",
      "img": "postagens/2026-11-29-story-669494f8/01.jpg"
     },
     {
@@ -1014,8 +1041,8 @@
      "data": "2026-11-29",
      "hora": "08:45",
      "tema": "Aparador de Pelos Super Groom 10 Mondial Preto",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-29 08:51",
      "img": "postagens/2026-11-29-story-542da9bc/01.jpg"
     },
     {
@@ -1023,8 +1050,8 @@
      "data": "2026-11-29",
      "hora": "07:30",
      "tema": "Condicionador Madamelis We Love Hair Love Hydra Maciez 200 m",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-29 07:31",
      "img": "postagens/2026-11-29-story-6e9dbadd/01.jpg"
     },
     {
@@ -1213,12 +1240,21 @@
    "nome": "COZINHA",
    "stories": [
     {
+     "id": "2026-12-01-story-9fdc5812",
+     "data": "2026-12-01",
+     "hora": "18:30",
+     "tema": "Liquidificador Mondial Turbo Power 550 W com filtro",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-01-story-9fdc5812/01.jpg"
+    },
+    {
      "id": "2026-11-29-story-fae05098",
      "data": "2026-11-29",
      "hora": "11:30",
      "tema": "Jogo de Panelas Brinox Ceramic Life Easy 6 Peças",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-11-29 11:31",
      "img": "postagens/2026-11-29-story-fae05098/01.jpg"
     },
     {
@@ -1468,6 +1504,15 @@
      "status": "agendado",
      "publicado_em": null,
      "img": "postagens/2026-12-03-story-15813dd2/01.jpg"
+    },
+    {
+     "id": "2026-12-01-story-1e8701dd",
+     "data": "2026-12-01",
+     "hora": "11:30",
+     "tema": "LEGO Classic 10713 Maleta da Criatividade (213 peças)",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-01-story-1e8701dd/01.jpg"
     },
     {
      "id": "2026-11-30-story-4e695a48",
