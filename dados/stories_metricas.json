@@ -2878,16 +2878,19 @@
     "0b2e7141"
    ],
    "tema": "Story: Fone QCY Buds T43 TWS Bluetooth 5.3",
-   "lido_em": "2026-11-30 13:53",
-   "horas_no_ar": 6.4,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-11-30 20:45",
+   "horas_no_ar": 13.2,
+   "views": 11,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_exit": 1,
+    "tap_forward": 6
+   }
   },
   "2026-11-30-story-c5a3cf15": {
    "publicado_em": "2026-11-30 08:51",
@@ -2898,16 +2901,18 @@
     "c5a3cf15"
    ],
    "tema": "Story: Soundcore P20i da Anker Fone de Ouvido Bluetooth 5.3 Sem Fio",
-   "lido_em": "2026-11-30 13:53",
-   "horas_no_ar": 5.0,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-11-30 20:45",
+   "horas_no_ar": 11.9,
+   "views": 8,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_forward": 6
+   }
   },
   "2026-11-30-story-4e695a48": {
    "publicado_em": "2026-11-30 11:31",
@@ -2918,8 +2923,29 @@
     "4e695a48"
    ],
    "tema": "Story: Jogo de Ferramentas Vonder 36 Peças com Bolsa",
-   "lido_em": "2026-11-30 13:53",
-   "horas_no_ar": 2.4,
+   "lido_em": "2026-11-30 20:45",
+   "horas_no_ar": 9.2,
+   "views": 9,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "swipe_forward": 1,
+    "tap_forward": 5
+   }
+  },
+  "2026-11-30-story-site": {
+   "publicado_em": "2026-11-30 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-11-30 20:45",
+   "horas_no_ar": 2.2,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -2930,7 +2956,7 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-11-30 13:53",
+ "atualizado": "2026-11-30 20:45",
  "resumo": {
   "stories_com_leitura_final": 102,
   "por_dia": [
