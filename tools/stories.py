@@ -36,6 +36,14 @@ ROXO, AMARELO, VERM, LAV, ROXO2 = CD.ROXO, CD.AMARELO, CD.VERM, CD.LAV, CD.ROXO2
 HORAS = ['07:30', '08:45', '10:00', '11:30', '13:15', '15:15', '16:45', '18:30', '20:15', '22:00']
 # slots próprios de Story (não colidem com feed/Reels/crescimento); teste do Herlison (15/11/2026):
 # até 10/dia nessa lista, --por-dia controla quantos usar (2 é o padrão anterior, pra reverter o teste).
+# Horários do ritmo normal (2/dia), os mesmos que o auditor.py cobra (HORAS_STORY). Até 30/11/2026 o
+# --por-dia 2 usava os 2 primeiros de HORAS (07:30/08:45) e deixava 11:30/18:30 vazios (5 dias seguidos).
+HORAS_PADRAO = ['11:30', '18:30']
+
+def horas_do_dia(n):
+    """Horários usados com --por-dia n: até 2 = HORAS_PADRAO; mais que isso = os n primeiros de HORAS."""
+    return HORAS_PADRAO[:n] if n <= len(HORAS_PADRAO) else HORAS[:n]
+
 BRT = datetime.timezone(datetime.timedelta(hours=-3))
 MAX_IDADE = 3
 J = lambda *p: os.path.join(RAIZ, *p)
@@ -199,7 +207,7 @@ def main():
         slots.append((hoje, a.agora))
     for k in range(a.dias):
         d = ini + datetime.timedelta(days=k)
-        for h in HORAS[:a.por_dia]:
+        for h in horas_do_dia(a.por_dia):
             if (d.isoformat(), h) in ocupados: continue      # já tem Story nesse horário: não duplica
             slots.append((d, h))
     novos = []; prox = max([p.get('num') or 0 for p in posts] + [0]) + 1
@@ -207,7 +215,7 @@ def main():
     pi = iter(prod)
     for n, (dia, hora) in enumerate(slots):
         # o último slot de cada dia alterna para o Story do site (sem preço) a cada 3 dias
-        usa_site = (hora == HORAS[-1] and dia.toordinal() % 3 == 0)
+        usa_site = (hora == horas_do_dia(a.por_dia)[-1] and dia.toordinal() % 3 == 0)
         if usa_site:
             sid = '%s-story-site' % dia.isoformat(); tema = 'Story: preço com data de conferência'; prods = []
             ver = lambda: card_site(); leg = 'Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.'

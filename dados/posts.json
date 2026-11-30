@@ -7667,5 +7667,22 @@
   "status": "agendado",
   "video": "postagens/2026-12-13-reel-natal-ultima-semana/reel.mp4",
   "legenda": "Reta final do Natal 🎁\n\n1️⃣ Confira o prazo: A data de entrega aparece na página da loja antes de fechar\n2️⃣ Pense no embrulho: Reserve um tempinho pra embalar o presente quando chegar\n3️⃣ Tenha um plano B: Escolha uma segunda opção caso o prazo aperte\n\nQuem confere o prazo cedo não corre depois.\n\nGostou? Curte, salva e manda pra quem vai comprar. Link na bio 🔗\n\nOs preços podem mudar: confirme na loja antes de comprar.\n\nPublicidade: links de afiliado.\n\n#natal #presentesdenatal #achadinhos #dicasdecompra #comprasonline"
+ },
+ {
+  "id": "2026-12-03-story-site",
+  "data": "2026-12-03",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: preço com data de conferência",
+  "produtos": [],
+  "imagens": [
+   "postagens/2026-12-03-story-site/01.jpg"
+  ],
+  "legenda": "Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": true,
+  "area": "OFERTAS"
  }
 ]

@@ -40,7 +40,7 @@ correção nova, escreva aqui: a tarefa lê o arquivo inteiro antes de agir.
 | Sintoma | Correção automática |
 |---|---|
 | Dois Stories no mesmo horário | Mover um para o próximo horário livre de `HORAS`, sem apagar. |
-| Horários vazios nos próximos 2 dias | `FONTES=/tmp/f python3 -I tools/stories.py --dias 2 --por-dia N`, com N = quantidade de horários em `HORAS` durante o teste de 10/dia (16 a 22/11/2026) e 2 depois dele. Só cria em horário livre. |
+| Horários vazios nos próximos 2 dias | `FONTES=/tmp/f python3 -I tools/stories.py --dias 2 --por-dia N`, com N = 2 (desde 30/11/2026 o `--por-dia 2` usa 11:30 e 18:30, os mesmos que o auditor cobra; não precisa mais limitar `HORAS` na chamada). Só cria em horário livre. Sem item conferido há ≤ 3 dias, o horário fica vazio: avisar (precisa da conferência pelo Chrome). |
 
 ### 4. Fluxos do GitHub (Actions)
 | Sintoma no log | Correção automática |
