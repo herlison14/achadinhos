@@ -6575,11 +6575,13 @@
    "postagens/2026-11-30-story-c5a3cf15/01.jpg"
   ],
   "legenda": "Story: Soundcore P20i da Anker Fone de Ouvido Bluetooth 5.3 Sem Fio: R$ 114,00 (conferido em 28/11/2026) — antes R$ 118,75, queda de 4% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 200
+  "num": 200,
+  "ig_id": "17968897542215256",
+  "publicado_em": "2026-11-30 08:51"
  },
  {
   "id": "2026-11-30-casa-magalu",
