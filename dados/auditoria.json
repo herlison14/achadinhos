@@ -1,11 +1,17 @@
 {
- "gerado": "2026-11-29 19:50",
+ "gerado": "2026-11-30 09:12",
  "contagem": {
-  "ALTO": 4,
-  "INFO": 3,
-  "MEDIO": 4
+  "MEDIO": 6,
+  "ALTO": 6,
+  "INFO": 2
  },
  "achados": [
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "sem Story em 2026-12-02 às 11:30, 18:30",
+   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
+  },
   {
    "nivel": "ALTO",
    "area": "pré-voo",
@@ -25,6 +31,18 @@
    "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-03-story-f101c696 (2026-12-03 07:30) vai ser BLOQUEADO: preço de f101c696 conferido há 10 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-03-story-15813dd2 (2026-12-03 08:45) vai ser BLOQUEADO: preço de 15813dd2 conferido há 10 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
    "nivel": "INFO",
    "area": "telegram",
    "texto": "19 posts publicados durante o problema do token (05 a 12/11/2026) ficaram sem espelho no Telegram",
@@ -39,13 +57,13 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "1 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "3 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "28 itens já fora do site (mais de 30 dias)",
+   "texto": "29 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -55,21 +73,21 @@
    "acao": "incluir na próxima conferência"
   },
   {
-   "nivel": "INFO",
-   "area": "calendário",
-   "texto": "2026-11-29 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-01 sem post de produto",
    "acao": "completar a programação"
   },
   {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-02 sem post de Reel",
+   "acao": "completar a programação"
+  },
+  {
    "nivel": "ALTO",
    "area": "robôs",
-   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 2 vez(es) nas últimas 26 h",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
    "acao": "abrir o log da execução"
   }
  ]
