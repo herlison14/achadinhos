@@ -2784,18 +2784,18 @@
     "6e9dbadd"
    ],
    "tema": "Story: Condicionador Madamelis We Love Hair Love Hydra Maciez 200 m",
-   "lido_em": "2026-11-29 15:20",
-   "horas_no_ar": 7.8,
-   "views": 12,
-   "reach": 11,
+   "lido_em": "2026-11-29 21:52",
+   "horas_no_ar": 14.4,
+   "views": 14,
+   "reach": 13,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 3,
    "navegacao": {
     "swipe_forward": 2,
-    "tap_forward": 9,
+    "tap_forward": 11,
     "tap_exit": 1
    }
   },
@@ -2808,17 +2808,17 @@
     "542da9bc"
    ],
    "tema": "Story: Aparador de Pelos Super Groom 10 Mondial Preto",
-   "lido_em": "2026-11-29 15:20",
-   "horas_no_ar": 6.5,
-   "views": 10,
-   "reach": 10,
+   "lido_em": "2026-11-29 21:52",
+   "horas_no_ar": 13.0,
+   "views": 12,
+   "reach": 12,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 4,
    "navegacao": {
-    "tap_forward": 10
+    "tap_forward": 12
    }
   },
   "2026-11-29-story-fae05098": {
@@ -2830,22 +2830,46 @@
     "fae05098"
    ],
    "tema": "Story: Jogo de Panelas Brinox Ceramic Life Easy 6 Peças",
-   "lido_em": "2026-11-29 15:20",
-   "horas_no_ar": 3.8,
-   "views": 8,
-   "reach": 8,
+   "lido_em": "2026-11-29 21:52",
+   "horas_no_ar": 10.4,
+   "views": 12,
+   "reach": 11,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 4,
+   "navegacao": {
+    "tap_exit": 1,
+    "tap_forward": 9,
+    "swipe_forward": 1
+   }
+  },
+  "2026-11-29-story-669494f8": {
+   "publicado_em": "2026-11-29 18:31",
+   "hora": "18:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "669494f8"
+   ],
+   "tema": "Story: Máquina de Acabamento Kemei KM-2299 Profissional",
+   "lido_em": "2026-11-29 21:52",
+   "horas_no_ar": 3.4,
+   "views": 10,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
    "navegacao": {
     "tap_forward": 7,
-    "tap_exit": 1
+    "swipe_forward": 1
    }
   }
  },
- "atualizado": "2026-11-29 15:20",
+ "atualizado": "2026-11-29 21:52",
  "resumo": {
   "stories_com_leitura_final": 98,
   "por_dia": [
