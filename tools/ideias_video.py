@@ -8,8 +8,13 @@ Comandos (tudo local, sem rede, sem preço):
   checar   "tema" ["cena"]       compara uma ideia com tudo que já saiu; sai com código 1 se parecer repetida (>= 0,5)
   fila                           mostra dados/dreamina/fila.json (ideias esperando o vídeo do Herlison)
   validar                        confere cada ideia aberta da fila (id, legenda, prompt, repetição entre elas); código 1 se algo falhar
-  registrar ID --video ARQ.mp4 --data AAAA-MM-DD [--hora 20:00] --tema "..." --legenda ARQ_OU_TEXTO [--substitui ID_RESERVA]
-                                 confere o mp4 (9:16, duração), valida a legenda e põe o Reel na fila de publicação.
+  prompt   ID                    imprime os prompts em português do Brasil, prontos para colar no Dreamina (1 por clipe)
+  unir     A.mp4 B.mp4 --saida ARQ.mp4 [--texto "..."] [--ate 17.5]
+                                 junta os 2 clipes em 1080x1920/30 fps, corta em até 18 s e confere 16 a 18 s;
+                                 --texto escreve uma frase na tela (fonte da marca) em vez de depender da IA para escrever.
+  registrar ID --video ARQ.mp4 --data AAAA-MM-DD [--hora 20:00] --tema "..." --legenda ARQ_OU_TEXTO --audio ouvido|mudo [--substitui ID_RESERVA]
+                                 confere o mp4 (9:16, 16 a 18 s), valida a legenda e põe o Reel na fila de publicação.
+                                 --audio ouvido = o Herlison ouviu e a voz bate com a fala da ideia; mudo = sem voz (entra trilha).
                                  --substitui cancela o Reel de reserva do mesmo dia (para não sair 2 no mesmo horário).
 
 Regras que o agente segue (CLAUDE.md): nada de preço, desconto, sorteio, isca de engajamento ou "comenta QUERO";
@@ -30,6 +35,78 @@ PROIBIDO = [r'R\$', r'\d\s?%', r'curta se', r'marque \d', r'sorteio', r'ganhe', 
 PARADAS = set('''a o as os um uma uns umas de da do das dos em no na nos nas por para pra pro com sem e ou que se
 ao aos à às é ser tem tá ta vai vem como mais muito já so só te seu sua seus suas meu minha video vídeo reel
 reels story stories ia dreamina mascote binguinho voz crianca criança trilha gerado gerada'''.split())
+
+DUR_MIN, DUR_MAX = 16.0, 18.0          # duração final do vídeo (pedido do Herlison, 30/11/2026)
+CLIPE_MIN, CLIPE_MAX = 4, 15           # um clipe do Seedance 2.0 aceita de 4 a 15 s por geração
+FALA_MAX_PALAVRAS = 10
+INGLES = set('''the and with scene video link ok okay hello hi wow yeah yes shopping black friday sale click
+cool nice love now free'''.split())
+PREFIXO = ('Use a imagem de referência como PRIMEIRO QUADRO e mantenha exatamente o mesmo personagem: o Binguinho, '
+           'uma sacola de compras amarela com duas alças roxas, olhos grandes e redondos, bochechas rosadas, um pequeno b roxo '
+           'no peito, braços e pernas curtos e grossos. Formato vertical 9:16, animação 3D fofa, luz quente e aconchegante, '
+           'câmera suave.')
+PREFIXO_CONT = ('Continue a cena do clipe anterior: o PRIMEIRO QUADRO é o último quadro do clipe 1. Mantenha o mesmo cenário, '
+                'a mesma luz e exatamente o mesmo personagem, o Binguinho, uma sacola de compras amarela com duas alças roxas. '
+                'Formato vertical 9:16, animação 3D fofa, câmera suave.')
+SUFIXO = ('Áudio: uma única voz infantil brasileira, alegre e clara, falando português do Brasil, sem cantar, '
+          'devagar e bem articulada, dizendo somente a frase indicada. Trilha instrumental suave ao fundo, em volume baixo. '
+          'Efeitos sonoros leves e coerentes com a ação. Restrições: nenhum texto escrito na imagem, sem legendas, '
+          'sem letras, sem números, sem logotipos nem marcas, sem pessoas, nenhuma outra fala além da frase indicada.')
+
+
+def montar_prompt(f, n):
+    c = f['clipes'][n]
+    partes = [PREFIXO if n == 0 else PREFIXO_CONT,
+              'Duração: %d segundos.' % c['duracao_s'],
+              'Cenário: %s.' % c['cenario'],
+              'Ação: ' + ' '.join('De %s a %s s: %s.' % (a['de'], a['ate'], a['texto']) for a in c['acao']),
+              'Fala: aos %s s o Binguinho diz, em português do Brasil, exatamente: “%s”' % (c['fala_em_s'], c['fala']),
+              SUFIXO]
+    return '\n'.join(partes)
+
+
+def erros_clipes(f):
+    e = []
+    cl = f.get('clipes') or []
+    if len(cl) != 2: return ['precisa de exatamente 2 clipes (ex.: 9 s + 8 s)']
+    total = sum(c.get('duracao_s', 0) for c in cl)
+    if not DUR_MIN <= total <= DUR_MAX: e.append('clipes somam %s s (precisa de %d a %d s)' % (total, DUR_MIN, DUR_MAX))
+    for i, c in enumerate(cl, 1):
+        d = c.get('duracao_s', 0)
+        if not CLIPE_MIN <= d <= CLIPE_MAX: e.append('clipe %d com %s s (o Dreamina gera de %d a %d s por clipe)' % (i, d, CLIPE_MIN, CLIPE_MAX))
+        ac = c.get('acao') or []
+        if not ac: e.append('clipe %d sem ação por tempo' % i); continue
+        pos = 0
+        for a in ac:
+            if a.get('de') != pos or a.get('ate', 0) <= a.get('de', 0): e.append('clipe %d: tempos da ação com buraco ou fora de ordem' % i); break
+            pos = a['ate']
+        else:
+            if pos != d: e.append('clipe %d: a ação termina em %s s mas o clipe tem %s s' % (i, pos, d))
+        fala = c.get('fala', '')
+        if not fala: e.append('clipe %d sem fala (use fala vazia só se o clipe for mudo: informe "fala": "-")' % i); continue
+        if fala != '-':
+            if re.search(r'\d', fala): e.append('clipe %d: fala com número (escreva por extenso ou tire)' % i)
+            if not re.fullmatch(r"[A-Za-zÀ-ÿ ,.!?'-]+", fala): e.append('clipe %d: fala com caractere estranho' % i)
+            if len(fala.split()) > FALA_MAX_PALAVRAS: e.append('clipe %d: fala com mais de %d palavras' % (i, FALA_MAX_PALAVRAS))
+            if {w for w in re.findall(r'[a-z]+', norm(fala))} & INGLES: e.append('clipe %d: fala com palavra em inglês' % i)
+            if not 0 <= c.get('fala_em_s', -1) <= d - 2: e.append('clipe %d: a fala precisa começar até %s s (deixe 2 s para terminar)' % (i, d - 2))
+        for k in ('cenario',):
+            if not c.get(k): e.append('clipe %d sem %s' % (i, k))
+    return e
+
+
+def cmd_prompt(a):
+    f = [x for x in carregar(FILA, []) if x['id'] == a.id]
+    if not f: print('ideia não encontrada'); return 2
+    f = f[0]
+    erros = erros_clipes(f)
+    if erros: print('Ideia com erro, corrija antes de usar:'); [print('  - ' + e) for e in erros]; return 1
+    print('%s — %s (total %s s)\n' % (f['id'], f['tema'], sum(c['duracao_s'] for c in f['clipes'])))
+    for n in range(2):
+        print('===== CLIPE %d (%s s) =====' % (n + 1, f['clipes'][n]['duracao_s']))
+        print(montar_prompt(f, n)); print()
+    print('Depois: baixe os 2 clipes e mande aqui. Eu uno (16 a 18 s) e agendo. Ouça a voz antes de mandar.')
+    return 0
 
 
 def carregar(caminho, padrao):
@@ -148,7 +225,7 @@ def cmd_validar(a):
         e = []
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}-[a-z0-9-]+', f['id']): e.append('id fora do formato')
         e += validar_legenda(f.get('legenda', ''))
-        if 'FIRST FRAME' not in f.get('prompt_dreamina', ''): e.append('prompt sem a imagem de referência (FIRST FRAME)')
+        e += erros_clipes(f)
         if re.search(r'R\$|\d\s?%', json.dumps(f, ensure_ascii=False)): e.append('preço ou percentual na ideia')
         texto = f.get('tema', '') + ' ' + f.get('cena', '')
         for i, t in vistos:
@@ -161,12 +238,54 @@ def cmd_validar(a):
     return 1 if erros else 0
 
 
+def cmd_unir(a):
+    infos = [ffprobe_full(x) for x in (a.a, a.b)]
+    if any(not os.path.isfile(x) for x in (a.a, a.b)): print('clipe não encontrado'); return 2
+    if any(i['dur'] < 1 for i in infos): print('clipe ilegível'); return 2
+    soma = infos[0]['dur'] + infos[1]['dur']
+    if soma < DUR_MIN: print('os dois clipes somam %.1f s, menos que %d s: gere clipes mais longos' % (soma, DUR_MIN)); return 1
+    alvo = min(a.ate, DUR_MAX)
+    ent, fil = [], []
+    for k, (x, inf) in enumerate(zip((a.a, a.b), infos)):
+        ent += ['-i', x]
+        fil.append('[%d:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,format=yuv420p[v%d]' % (k, k))
+        if inf['audio']: fil.append('[%d:a]aresample=44100,aformat=channel_layouts=stereo[a%d]' % (k, k))
+        else: fil.append('anullsrc=r=44100:cl=stereo,atrim=duration=%.3f[a%d]' % (inf['dur'], k))
+    fil.append('[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]')
+    saida_v = '[v]'
+    if a.texto:
+        fonte = os.path.join(os.environ.get('FONTES', '/tmp/f'), 'baloo-2-latin-700-normal.ttf')
+        if not os.path.isfile(fonte): print('fonte da marca não encontrada em FONTES (rode tools/cards.py uma vez ou aponte FONTES)'); return 2
+        txt = os.path.join(os.path.dirname(os.path.abspath(a.saida)), '.texto_unir.txt')
+        open(txt, 'w', encoding='utf-8').write(a.texto)
+        fil.append("[v]drawtext=fontfile=%s:textfile=%s:fontsize=60:fontcolor=white:box=1:boxcolor=0x291258@0.85:boxborderw=28:x=(w-text_w)/2:y=200:enable='lt(t,4.5)'[vt]" % (fonte, txt))
+        saida_v = '[vt]'
+    cmd = ['ffmpeg', '-loglevel', 'error', '-y'] + ent + ['-filter_complex', ';'.join(fil), '-map', saida_v, '-map', '[a]',
+                                                          '-t', '%.3f' % alvo, '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
+                                                          '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', a.saida]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode: print('ffmpeg falhou:\n' + r.stderr[-600:]); return 1
+    w, h, dur, tam = ffprobe(a.saida)
+    print('OK: %s (%dx%d, %.1f s, %.1f MB)' % (a.saida, w, h, dur, tam / 1e6))
+    if not DUR_MIN - 0.05 <= dur <= DUR_MAX + 0.05: print('ATENÇÃO: fora de %d a %d s' % (DUR_MIN, DUR_MAX)); return 1
+    return 0
+
+
 def ffprobe(arq):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
                         'stream=width,height:format=duration,size', '-of', 'json', arq], capture_output=True, text=True)
     d = json.loads(r.stdout or '{}')
     s = (d.get('streams') or [{}])[0]
     return s.get('width', 0), s.get('height', 0), float(d.get('format', {}).get('duration', 0)), int(d.get('format', {}).get('size', 0))
+
+
+def ffprobe_full(arq):
+    if not os.path.isfile(arq): return {'dur': 0, 'audio': False}
+    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration:stream=codec_type', '-of', 'json', arq],
+                       capture_output=True, text=True)
+    d = json.loads(r.stdout or '{}')
+    return {'dur': float(d.get('format', {}).get('duration', 0) or 0),
+            'audio': any(s.get('codec_type') == 'audio' for s in d.get('streams', []))}
 
 
 def validar_legenda(l):
@@ -187,7 +306,9 @@ def cmd_registrar(a):
     erros = validar_legenda(legenda)
     w, h, dur, tam = ffprobe(a.video)
     if not (w and h and abs(w / h - 9 / 16) < 0.02): erros.append('vídeo precisa ser vertical 9:16 (veio %dx%d)' % (w, h))
-    if not 3 <= dur <= 90: erros.append('duração fora de 3 a 90 s (%.1f s)' % dur)
+    if not DUR_MIN - 0.05 <= dur <= DUR_MAX + 0.05: erros.append('duração fora de %d a %d s (veio %.1f s)' % (DUR_MIN, DUR_MAX, dur))
+    tem_audio = ffprobe_full(a.video)['audio']
+    if a.audio == 'ouvido' and not tem_audio: erros.append('--audio ouvido, mas o vídeo não tem faixa de áudio')
     if tam > 100 * 1024 * 1024: erros.append('arquivo acima de 100 MB')
     todos = posts()
     if any(p['id'] == a.id for p in todos): erros.append('já existe post com esse id')
@@ -197,7 +318,8 @@ def cmd_registrar(a):
     shutil.copyfile(a.video, os.path.join(pasta, 'reel.mp4'))
     novo = {'id': a.id, 'data': a.data, 'hora': a.hora, 'formato': 'reel', 'loja': 'todas',
             'tema': a.tema + ' (vídeo Dreamina)', 'canal': 'ig', 'produtos': [], 'sem_preco': True,
-            'objetivo': 'compartilhar', 'status': 'agendado', 'video': 'postagens/%s/reel.mp4' % a.id, 'legenda': legenda}
+            'objetivo': 'compartilhar', 'status': 'agendado', 'video': 'postagens/%s/reel.mp4' % a.id, 'legenda': legenda,
+            'audio': a.audio}
     raiz = carregar(POSTS, [])
     lista = raiz if isinstance(raiz, list) else raiz['posts']
     if a.substitui:
@@ -224,7 +346,11 @@ def main():
     s = sp.add_parser('validar'); s.set_defaults(f=cmd_validar)
     s = sp.add_parser('registrar'); s.add_argument('id'); s.add_argument('--video', required=True)
     s.add_argument('--data', required=True); s.add_argument('--hora', default='20:00'); s.add_argument('--tema', required=True)
-    s.add_argument('--legenda', required=True); s.add_argument('--substitui'); s.set_defaults(f=cmd_registrar)
+    s.add_argument('--legenda', required=True); s.add_argument('--substitui')
+    s.add_argument('--audio', required=True, choices=['ouvido', 'mudo']); s.set_defaults(f=cmd_registrar)
+    s = sp.add_parser('prompt'); s.add_argument('id'); s.set_defaults(f=cmd_prompt)
+    s = sp.add_parser('unir'); s.add_argument('a'); s.add_argument('b'); s.add_argument('--saida', required=True)
+    s.add_argument('--texto'); s.add_argument('--ate', type=float, default=17.5); s.set_defaults(f=cmd_unir)
     a = ap.parse_args()
     sys.exit(a.f(a) or 0)
 

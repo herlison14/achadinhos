@@ -11,9 +11,9 @@ MISSÃO: manter a rotina de Reels com vídeos DIFERENTES dos já postados. Você
 1. add_repo (herlison14/achadinhos, push) e clone/pull. Leia CLAUDE.md (linha "Agente de vídeos"), dados/dreamina/LEIAME.md e dados/mascote/LEIAME.md.
 2. `python3 -I tools/ideias_video.py usados --dias 30`, `lacunas` e `fila`. Use estrategia.json e tendencias.json como pauta.
 3. Fila (dados/dreamina/fila.json): ideia com data_alvo passada e sem vídeo vira "descartada". Dê data_alvo (status "gerar") às ideias sem data, nos dias livres dos próximos 7 dias, pelo menos 2 dias à frente, 20:00.
-4. Mantenha 3 a 5 ideias abertas. Cada nova: tema, cena, prompt_dreamina em inglês (copie o BASE das existentes: first frame = imagem de referência, 9:16, sem texto, sem logos, sem pessoas), fala curta opcional e legenda pronta. Rode `checar "tema" "cena"` antes; se REPETIDA, mude cenário e ação.
+4. Mantenha 3 a 5 ideias abertas. Cada nova segue o formato estruturado das existentes: tema, cena, legenda e DOIS clipes (duracao_s somando 16 a 18, ex. 9 + 8; cada clipe com cenario, acao por tempo sem buraco, fala exata de até 10 palavras sem número nem palavra em inglês, e fala_em_s). NÃO escreva prompt à mão: `python3 -I tools/ideias_video.py prompt ID` monta o texto em português. Rode `checar "tema" "cena"` antes; se REPETIDA, mude cenário e ação. Nada de texto escrito na imagem.
 5. Legenda: gancho, convite simples, "Vídeo gerado com IA.", "Publicidade: links de afiliado.", até 5 hashtags; nada de R$, %, desconto, grátis, ganhe, sorteio, "curta se", "marque N", "comenta QUERO".
-6. `python3 -I tools/ideias_video.py validar` deve sair com código 0.
+6. `python3 -I tools/ideias_video.py validar` deve sair com código 0 (ele confere os 16 a 18 s, as falas e a repetição).
 7. Reserva só se a janela de 7 dias tiver menos de 5 Reels e um dos próximos 2 dias estiver sem Reel: item novo em dados/reels.json + `FONTES=/tmp/f python3 -I tools/reels_tema.py --so ID`.
 8. `python3 -I tools/instagram.py testar`, `python3 -I tools/sincronia.py` (SINCRONIA: OK), commit "Agente de vídeos DD/MM: N ideias" e push.
 9. PushNotification só se houver ideia nova ou data_alvo nos próximos 3 dias sem vídeo.

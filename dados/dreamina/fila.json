@@ -6,8 +6,49 @@
   "status": "gerar",
   "tema": "Binguinho monta a árvore de Natal",
   "cena": "pendura bolas, coloca a estrela no topo e comemora",
-  "prompt_dreamina": "Use the reference image as the FIRST FRAME and keep the exact same character: a yellow shopping-bag mascot with two purple handles, big round eyes, rosy cheeks, a small purple 'b' logo on its chest, short thick arms and legs. Vertical 9:16, 3D animated style, warm cozy lighting, smooth camera, no on-screen text, no logos or brand names, no people. Scene: the mascot stands next to a small Christmas tree in a cozy living room, hangs a red ornament, jumps and places a golden star on top, then steps back, claps and smiles at the camera. Duration 8-10 seconds.",
-  "fala": "Árvore pronta! Agora é só escolher os presentes.",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma sala aconchegante à noite, com uma árvore de Natal pequena e luzinhas coloridas piscando, uma caixa de enfeites aberta no chão",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho olha a árvore ainda sem enfeites e coça a cabeça, curioso"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele pega uma bola vermelha da caixa e a pendura num galho, sorrindo"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele tira uma estrela dourada da caixa e a segura com as duas mãos"
+     }
+    ],
+    "fala": "Vamos enfeitar a nossa árvore!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma sala aconchegante e a mesma árvore de Natal, agora com a estrela dourada nas mãos do Binguinho",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele dá um pulinho e coloca a estrela dourada no topo da árvore, que brilha"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele dá um passo para trás, bate palmas e sorri para a câmera"
+     }
+    ],
+    "fala": "Pronto! Agora é escolher os presentes.",
+    "fala_em_s": 4
+   }
+  ],
   "legenda": "Árvore pronta! 🎄 Agora é só escolher os presentes com calma. Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #achadinhos #linknabio #presentedenatal #binguinho",
   "criado": "2026-11-30"
  },
@@ -18,8 +59,49 @@
   "status": "gerar",
   "tema": "Binguinho embrulha presentes",
   "cena": "se enrola na fita adesiva e acaba com o presente laçado",
-  "prompt_dreamina": "Use the reference image as the FIRST FRAME and keep the exact same character: a yellow shopping-bag mascot with two purple handles, big round eyes, rosy cheeks, a small purple 'b' logo on its chest, short thick arms and legs. Vertical 9:16, 3D animated style, warm cozy lighting, smooth camera, no on-screen text, no logos or brand names, no people. Scene: on a wooden table with wrapping paper, the mascot tries to wrap a small box, gets tangled in a roll of clear tape in a funny way, then frees itself and proudly shows a perfectly tied red ribbon bow. Duration 8-10 seconds.",
-  "fala": "Quase me embrulhei também! Mas o presente ficou lindo.",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma mesa de madeira com papel de presente vermelho, uma caixa pequena e um rolo de fita adesiva transparente",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho tenta embrulhar a caixa com o papel vermelho"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "a fita adesiva gruda nos braços e nas pernas dele, e ele se enrola de forma engraçada"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele tropeça, ri e fica de lado, ainda enrolado"
+     }
+    ],
+    "fala": "Ai, a fita grudou em mim!",
+    "fala_em_s": 3
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma mesa de madeira, com o papel vermelho e a caixa",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "o Binguinho se solta da fita e termina de embrulhar a caixa, fazendo um laço vermelho"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele levanta o presente bem embrulhado, orgulhoso, e sorri para a câmera"
+     }
+    ],
+    "fala": "Pronto! Presente embrulhado com carinho.",
+    "fala_em_s": 4
+   }
+  ],
   "legenda": "Embrulhar presente também é uma aventura 🎁 Esse é pra quem embrulha com você.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
   "criado": "2026-11-30"
  },
@@ -30,8 +112,49 @@
   "status": "gerar",
   "tema": "Binguinho no calendário de Advento",
   "cena": "abre a janelinha do dia e encontra uma estrela",
-  "prompt_dreamina": "Use the reference image as the FIRST FRAME and keep the exact same character: a yellow shopping-bag mascot with two purple handles, big round eyes, rosy cheeks, a small purple 'b' logo on its chest, short thick arms and legs. Vertical 9:16, 3D animated style, warm cozy lighting, smooth camera, no on-screen text, no logos or brand names, no people. Scene: the mascot stands in front of a large wooden advent calendar with small numbered-less doors, opens one little door, a warm golden star glows out, the mascot gasps happily and holds the star up, small sparkles around. Duration 8 seconds.",
-  "fala": "Cada dia mais perto do Natal!",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma parede de madeira com um grande calendário de Advento de madeira, com várias portinhas lisas, sem números e sem letras, enfeitado com luzinhas",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho caminha até o calendário e olha as portinhas, animado"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele abre uma portinha e uma luz dourada sai de dentro"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele espia lá dentro de olhos arregalados"
+     }
+    ],
+    "fala": "O que será que tem aqui dentro?",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo calendário de Advento de madeira, com a portinha aberta soltando brilho dourado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele tira uma estrela dourada brilhante de dentro da portinha"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele levanta a estrela com as duas mãos, faíscas brilham ao redor e ele sorri para a câmera"
+     }
+    ],
+    "fala": "Cada dia mais perto do Natal!",
+    "fala_em_s": 4
+   }
+  ],
   "legenda": "Cada dia mais perto do Natal ✨ Aproveita pra se organizar: a data de conferência do preço aparece em cada oferta no site. Link na bio.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #advento #achadinhos #linknabio #binguinho",
   "criado": "2026-11-30"
  },
@@ -40,11 +163,52 @@
   "data_alvo": null,
   "hora": "20:00",
   "status": "ideia",
-  "tema": "Binguinho no Natal no calor",
-  "cena": "óculos de sol e gorro de Noel na praia, bebendo água de coco",
-  "prompt_dreamina": "Use the reference image as the FIRST FRAME and keep the exact same character: a yellow shopping-bag mascot with two purple handles, big round eyes, rosy cheeks, a small purple 'b' logo on its chest, short thick arms and legs. Vertical 9:16, 3D animated style, warm cozy lighting, smooth camera, no on-screen text, no logos or brand names, no people. Scene: sunny Brazilian beach, the mascot wears round sunglasses and a Santa hat, sips from a green coconut with a straw, a small decorated palm tree behind, gentle waves, it waves at the camera. Duration 8 seconds.",
-  "fala": "Natal no Brasil é assim: com calor!",
-  "legenda": "Natal no Brasil é com calor e gorro de Noel 🏖️🎅 Já tem presente separado? Passa no link da bio.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #natalnocalor #achadinhos #linknabio #binguinho",
+  "tema": "Binguinho curte o Natal na praia",
+  "cena": "coco gelado e chapéu de palha sob um coqueiro enfeitado, no calor de dezembro",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma praia brasileira ensolarada, com areia clara, mar azul, um coqueiro pequeno enfeitado com bolas de Natal e uma cadeira de praia",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho, de óculos de sol redondos e chapéu de palha, anda pela areia"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele se senta na cadeira de praia e bebe água de um coco verde com canudo"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele suspira feliz, aproveitando o calor"
+     }
+    ],
+    "fala": "Natal no Brasil é com calor!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma praia ensolarada, com o coqueiro enfeitado ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "o Binguinho acena para a câmera, as bolas de Natal balançam no coqueiro e as ondas quebram ao fundo"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele levanta o coco verde, como num brinde, e sorri"
+     }
+    ],
+    "fala": "Já separou o presente de quem você ama?",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Natal no Brasil é com calor e coqueiro enfeitado 🏖️🎄 Já tem presente separado? Passa no link da bio.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #natalnocalor #achadinhos #linknabio #binguinho",
   "criado": "2026-11-30"
  },
  {
@@ -54,8 +218,49 @@
   "status": "ideia",
   "tema": "Binguinho entrega o presente na porta",
   "cena": "toca a campainha e deixa a caixa com laço",
-  "prompt_dreamina": "Use the reference image as the FIRST FRAME and keep the exact same character: a yellow shopping-bag mascot with two purple handles, big round eyes, rosy cheeks, a small purple 'b' logo on its chest, short thick arms and legs. Vertical 9:16, 3D animated style, warm cozy lighting, smooth camera, no on-screen text, no logos or brand names, no people. Scene: a house front door decorated with a Christmas wreath, the mascot carries a gift box with a bow, rings the doorbell, leaves the box on the doorstep and hides behind a plant peeking out with a big smile. Duration 8 seconds.",
-  "fala": "Surpresa! Presente a caminho.",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "a frente de uma casa, com uma porta de madeira enfeitada com uma guirlanda de Natal, um degrau na entrada e um vaso de planta ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho chega carregando uma caixa de presente com laço vermelho"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "ele toca a campainha, com som de ding-dong"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele coloca a caixa no degrau da porta e sorri"
+     }
+    ],
+    "fala": "Toc toc! Tem presente pra você.",
+    "fala_em_s": 3
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma porta com a guirlanda de Natal, a caixa de presente no degrau e o vaso de planta ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "o Binguinho corre e se esconde atrás do vaso de planta"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele espia sorrindo, enquanto a porta se entreabre devagar, sem mostrar ninguém"
+     }
+    ],
+    "fala": "Shh, é surpresa!",
+    "fala_em_s": 2
+   }
+  ],
   "legenda": "Surpresa na porta! 🎁 Quem gosta de dar presente e ver a cara de quem recebe? Link na bio pra achar uma ideia.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
   "criado": "2026-11-30"
  }
