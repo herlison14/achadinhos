@@ -2784,8 +2784,8 @@
     "6e9dbadd"
    ],
    "tema": "Story: Condicionador Madamelis We Love Hair Love Hydra Maciez 200 m",
-   "lido_em": "2026-11-29 21:52",
-   "horas_no_ar": 14.4,
+   "lido_em": "2026-11-30 07:39",
+   "horas_no_ar": 24,
    "views": 14,
    "reach": 13,
    "replies": 0,
@@ -2808,17 +2808,17 @@
     "542da9bc"
    ],
    "tema": "Story: Aparador de Pelos Super Groom 10 Mondial Preto",
-   "lido_em": "2026-11-29 21:52",
-   "horas_no_ar": 13.0,
-   "views": 12,
-   "reach": 12,
+   "lido_em": "2026-11-30 07:39",
+   "horas_no_ar": 22.8,
+   "views": 13,
+   "reach": 13,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 4,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 12
+    "tap_forward": 13
    }
   },
   "2026-11-29-story-fae05098": {
@@ -2830,18 +2830,18 @@
     "fae05098"
    ],
    "tema": "Story: Jogo de Panelas Brinox Ceramic Life Easy 6 Peças",
-   "lido_em": "2026-11-29 21:52",
-   "horas_no_ar": 10.4,
-   "views": 12,
-   "reach": 11,
+   "lido_em": "2026-11-30 07:39",
+   "horas_no_ar": 20.1,
+   "views": 13,
+   "reach": 13,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 4,
+   "total_interactions": 0,
    "navegacao": {
     "tap_exit": 1,
-    "tap_forward": 9,
+    "tap_forward": 11,
     "swipe_forward": 1
    }
   },
@@ -2854,24 +2854,45 @@
     "669494f8"
    ],
    "tema": "Story: Máquina de Acabamento Kemei KM-2299 Profissional",
-   "lido_em": "2026-11-29 21:52",
-   "horas_no_ar": 3.4,
-   "views": 10,
-   "reach": 6,
+   "lido_em": "2026-11-30 07:39",
+   "horas_no_ar": 13.1,
+   "views": 12,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 7,
-    "swipe_forward": 1
+    "tap_exit": 1,
+    "swipe_forward": 1,
+    "tap_forward": 8
    }
+  },
+  "2026-11-30-story-0b2e7141": {
+   "publicado_em": "2026-11-30 07:31",
+   "hora": "07:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "0b2e7141"
+   ],
+   "tema": "Story: Fone QCY Buds T43 TWS Bluetooth 5.3",
+   "lido_em": "2026-11-30 07:39",
+   "horas_no_ar": 0.1,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-11-29 21:52",
+ "atualizado": "2026-11-30 07:39",
  "resumo": {
-  "stories_com_leitura_final": 98,
+  "stories_com_leitura_final": 101,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3002,25 +3023,35 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 13.3
+   },
+   {
+    "nome": "2026-11-29",
+    "stories": 3,
+    "views_medio": 13.3,
+    "alcance_medio": 13.0,
+    "views_total": 40,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 7.4
    }
   ],
   "por_hora": [
    {
     "nome": "07:30",
-    "stories": 6,
-    "views_medio": 18.8,
-    "alcance_medio": 13.8,
-    "views_total": 113,
+    "stories": 7,
+    "views_medio": 18.1,
+    "alcance_medio": 13.7,
+    "views_total": 127,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.6
+    "saidas_pct": 10.2
    },
    {
     "nome": "08:45",
-    "stories": 8,
-    "views_medio": 14.4,
-    "alcance_medio": 10.1,
-    "views_total": 115,
+    "stories": 9,
+    "views_medio": 14.2,
+    "alcance_medio": 10.4,
+    "views_total": 128,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.1
@@ -3047,13 +3078,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 12,
-    "views_medio": 11.7,
-    "alcance_medio": 9.6,
-    "views_total": 140,
+    "stories": 13,
+    "views_medio": 11.8,
+    "alcance_medio": 9.8,
+    "views_total": 153,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 9.3
+    "saidas_pct": 9.1
    },
    {
     "nome": "13:15",
@@ -3138,16 +3169,6 @@
     "saidas_pct": 7.6
    },
    {
-    "nome": "BELEZA",
-    "stories": 12,
-    "views_medio": 18.2,
-    "alcance_medio": 13.5,
-    "views_total": 219,
-    "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 9.9
-   },
-   {
     "nome": "CASA",
     "stories": 6,
     "views_medio": 18.2,
@@ -3158,14 +3179,24 @@
     "saidas_pct": 5.2
    },
    {
-    "nome": "COZINHA",
-    "stories": 11,
-    "views_medio": 17.9,
-    "alcance_medio": 11.8,
-    "views_total": 197,
+    "nome": "BELEZA",
+    "stories": 14,
+    "views_medio": 17.6,
+    "alcance_medio": 13.4,
+    "views_total": 246,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.6
+    "saidas_pct": 9.7
+   },
+   {
+    "nome": "COZINHA",
+    "stories": 12,
+    "views_medio": 17.5,
+    "alcance_medio": 11.9,
+    "views_total": 210,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 9.4
    },
    {
     "nome": "TECH",
@@ -3201,13 +3232,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 93,
+    "stories": 96,
     "views_medio": 13.8,
-    "alcance_medio": 10.5,
-    "views_total": 1231,
+    "alcance_medio": 10.6,
+    "views_total": 1271,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 9.3
+    "saidas_pct": 9.2
    },
    {
     "nome": "sem_preco",
