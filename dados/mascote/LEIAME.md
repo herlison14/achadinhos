@@ -6,6 +6,7 @@ Gerado por IA (nenhum personagem de terceiro); nome dado pelo Herlison: **Bingui
 ## Imagens de referência (usar sempre, em qualquer ferramenta nova)
 - `binguinho_referencia.jpg` (716x1284) — pose neutra, de frente, braços relaxados. **Referência
   principal de identidade** (rosto, cores, proporções).
+- `binguinho_acenando.jpg` (962x1280, enviada pelo Herlison em 30/11/2026) — **melhor referência de ROSTO**: olhos abertos (castanhos com brilho branco), sobrancelhas arqueadas, boca aberta com língua rosa, bochechas rosadas, mão acenando, corações e brilhos no fundo roxo-escuro. A `binguinho_referencia.jpg` tem os olhos fechados (sorriso tranquilo); para vídeo novo, anexar PRIMEIRO esta.
 - `binguinho_comemorando.jpg` (720x1280) — pose animada (comemorando, confete). Referência
   secundária de expressão/pose.
 
@@ -87,3 +88,9 @@ cena final e saiu legível e bem posicionada — melhor do que a experiência an
 "agente" de primeiro/último frame (05/11/2026, que cortava letras em close). Mesmo assim, por
 segurança, textos de marca importantes (nome da loja, preço) continuam sendo sobrepostos depois
 via ffmpeg, não gerados pela IA.
+
+## Regras de fidelidade para vídeo novo (30/11/2026, pedido do Herlison: "manter a mesma personagem")
+- O texto de identidade vai em todo prompt do Dreamina (`IDENTIDADE` em `tools/ideias_video.py`): sacola amarela 3D, alças roxo-escuras, olhos castanhos grandes com brilho, sobrancelhas arqueadas, bochechas rosadas, boca aberta com língua rosa, "b" roxo arredondado no centro do peito, braços e pernas curtos amarelos, pés arredondados sem sapato.
+- Anexar `binguinho_acenando.jpg` no Dreamina como **referência de personagem** quando o cenário muda (sala, praia, porta). Só usar como primeiro quadro se o clipe começar no mesmo fundo roxo. O clipe 2 sempre começa no último quadro do clipe 1.
+- Acessório só se não cobrir os olhos, o rosto nem o "b" do peito (gorro, chapéu, laço podem; óculos, máscara e fantasia não). `ideias_video.py validar` recusa ideia com essas palavras.
+- Conferir o resultado contra a referência antes de agendar: cor do amarelo, alças, "b", olhos abertos. Personagem diferente = gerar de novo, nunca publicar.

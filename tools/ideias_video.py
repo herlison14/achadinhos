@@ -41,13 +41,17 @@ CLIPE_MIN, CLIPE_MAX = 4, 15           # um clipe do Seedance 2.0 aceita de 4 a 
 FALA_MAX_PALAVRAS = 10
 INGLES = set('''the and with scene video link ok okay hello hi wow yeah yes shopping black friday sale click
 cool nice love now free'''.split())
-PREFIXO = ('Use a imagem de referência como PRIMEIRO QUADRO e mantenha exatamente o mesmo personagem: o Binguinho, '
-           'uma sacola de compras amarela com duas alças roxas, olhos grandes e redondos, bochechas rosadas, um pequeno b roxo '
-           'no peito, braços e pernas curtos e grossos. Formato vertical 9:16, animação 3D fofa, luz quente e aconchegante, '
-           'câmera suave.')
+IDENTIDADE = ('o Binguinho: uma sacola de compras amarela, de acabamento 3D liso e brilhante, retangular e um pouco mais larga em cima, '
+              'com duas alças arredondadas roxo-escuras, olhos grandes e redondos castanhos com brilho branco, sobrancelhas finas e arqueadas, '
+              'bochechas rosadas, boca aberta sorrindo com a língua rosa, um b arredondado roxo-escuro no centro do peito, braços curtos '
+              'amarelos com mãos simples e pernas curtas amarelas com pés arredondados, sem sapatos')
+PREFIXO = ('Use a imagem anexada como referência do personagem e mantenha exatamente o mesmo personagem, ' + IDENTIDADE + '. '
+           'Nunca mude as cores, o formato, o rosto nem as proporções, e nunca cubra os olhos nem o b do peito. '
+           'Formato vertical 9:16, animação 3D fofa, luz quente e aconchegante, câmera suave.')
 PREFIXO_CONT = ('Continue a cena do clipe anterior: o PRIMEIRO QUADRO é o último quadro do clipe 1. Mantenha o mesmo cenário, '
-                'a mesma luz e exatamente o mesmo personagem, o Binguinho, uma sacola de compras amarela com duas alças roxas. '
+                'a mesma luz e exatamente o mesmo personagem, ' + IDENTIDADE + '. Nunca mude as cores, o formato, o rosto nem as proporções. '
                 'Formato vertical 9:16, animação 3D fofa, câmera suave.')
+PROIBIDO_NO_PERSONAGEM = ['óculos', 'oculos', 'máscara', 'mascara', 'capuz', 'fantasia', 'roupa', 'vestido', 'capacete', 'sapato', 'tênis']
 SUFIXO = ('Áudio: uma única voz infantil brasileira, alegre e clara, falando português do Brasil, sem cantar, '
           'devagar e bem articulada, dizendo somente a frase indicada. Trilha instrumental suave ao fundo, em volume baixo. '
           'Efeitos sonoros leves e coerentes com a ação. Restrições: nenhum texto escrito na imagem, sem legendas, '
@@ -92,6 +96,9 @@ def erros_clipes(f):
             if not 0 <= c.get('fala_em_s', -1) <= d - 2: e.append('clipe %d: a fala precisa começar até %s s (deixe 2 s para terminar)' % (i, d - 2))
         for k in ('cenario',):
             if not c.get(k): e.append('clipe %d sem %s' % (i, k))
+        texto_cena = norm(' '.join([c.get('cenario', '')] + [x.get('texto', '') for x in ac]))
+        for w in PROIBIDO_NO_PERSONAGEM:
+            if norm(w) in texto_cena: e.append('clipe %d: "%s" muda ou cobre o personagem (acessório só se não cobrir olhos, rosto nem o b do peito)' % (i, w))
     return e
 
 

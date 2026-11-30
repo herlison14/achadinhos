@@ -159,7 +159,7 @@ Pedido do Herlison: Reels de Black Friday com a marca animada "como um personage
 - **Ficha e imagens de referência do mascote (15/11/2026, pedido do Herlison):** não basta salvar o
   nome "Binguinho" — a estrutura visual completa (forma, cores, rosto, proporções) está documentada
   em `dados/mascote/LEIAME.md`, com 2 imagens de referência (`binguinho_referencia.jpg` pose neutra,
-  `binguinho_comemorando.jpg` pose animada) extraídas dos próprios clipes do Kairogen. **Regra:
+  `binguinho_comemorando.jpg` pose animada, `binguinho_acenando.jpg` rosto de olhos abertos, a melhor para vídeo novo, enviada em 30/11/2026) extraídas dos próprios clipes do Kairogen. **Regra:
   todo vídeo novo do mascote, em qualquer ferramenta, tem que partir de uma dessas imagens como
   referência** — nunca recriar só pelo nome ou por descrição em texto, pra não sair um "Binguinho"
   diferente a cada vídeo. Pesquisado (não só memória): Veo 3.1/Flow tem o recurso "Ingredients to
