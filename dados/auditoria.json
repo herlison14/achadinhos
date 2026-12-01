@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-01 04:13",
+ "gerado": "2026-12-01 16:51",
  "contagem": {
   "MEDIO": 15,
-  "ALTO": 7,
+  "ALTO": 10,
   "INFO": 3
  },
  "achados": [
@@ -46,6 +46,24 @@
    "nivel": "ALTO",
    "area": "pré-voo",
    "texto": "2026-12-03-story-15813dd2 (2026-12-03 08:45) vai ser BLOQUEADO: preço de 15813dd2 conferido há 10 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-04-story-603f1c0a (2026-12-04 07:30) vai ser BLOQUEADO: preço de 603f1c0a conferido há 11 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-04-story-8dd478f3 (2026-12-04 08:45) vai ser BLOQUEADO: preço de 8dd478f3 conferido há 11 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-04-masculino-cea (2026-12-04 12:30) vai ser BLOQUEADO: preço de 843ee78a conferido há 11 dias (máximo 7); preço de e8d1b283 conferido há 11 dias (máximo 7); preço de 1fb8dc60 conferido há 11 dias (máximo 7); preço de 6277768d conferido há 11 dias (máximo 7); preço de 936e771",
    "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
