@@ -7389,11 +7389,13 @@
    "postagens/2026-12-01-story-9fdc5812/01.jpg"
   ],
   "legenda": "Story: Liquidificador Mondial Turbo Power 550 W com filtro: R$ 79,99 (conferido em 28/11/2026) — antes R$ 99,38, queda de 20% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 225
+  "num": 225,
+  "ig_id": "18111120857355276",
+  "publicado_em": "2026-12-01 18:31"
  },
  {
   "id": "2026-12-07-natal-ceia-checklist-de-compras",
