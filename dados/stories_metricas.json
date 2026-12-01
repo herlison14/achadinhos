@@ -2878,8 +2878,8 @@
     "0b2e7141"
    ],
    "tema": "Story: Fone QCY Buds T43 TWS Bluetooth 5.3",
-   "lido_em": "2026-11-30 20:45",
-   "horas_no_ar": 13.2,
+   "lido_em": "2026-12-01 09:20",
+   "horas_no_ar": 24,
    "views": 11,
    "reach": 6,
    "replies": 0,
@@ -2901,8 +2901,8 @@
     "c5a3cf15"
    ],
    "tema": "Story: Soundcore P20i da Anker Fone de Ouvido Bluetooth 5.3 Sem Fio",
-   "lido_em": "2026-11-30 20:45",
-   "horas_no_ar": 11.9,
+   "lido_em": "2026-12-01 09:20",
+   "horas_no_ar": 24,
    "views": 8,
    "reach": 6,
    "replies": 0,
@@ -2923,18 +2923,20 @@
     "4e695a48"
    ],
    "tema": "Story: Jogo de Ferramentas Vonder 36 Peças com Bolsa",
-   "lido_em": "2026-11-30 20:45",
-   "horas_no_ar": 9.2,
-   "views": 9,
-   "reach": 6,
+   "lido_em": "2026-12-01 09:20",
+   "horas_no_ar": 21.8,
+   "views": 15,
+   "reach": 12,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 2,
+   "total_interactions": 3,
    "navegacao": {
-    "swipe_forward": 1,
-    "tap_forward": 5
+    "tap_exit": 2,
+    "tap_back": 2,
+    "tap_forward": 9,
+    "swipe_forward": 1
    }
   },
   "2026-11-30-story-site": {
@@ -2944,8 +2946,52 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-11-30 20:45",
-   "horas_no_ar": 2.2,
+   "lido_em": "2026-12-01 09:20",
+   "horas_no_ar": 14.8,
+   "views": 9,
+   "reach": 9,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_forward": 5,
+    "swipe_forward": 1,
+    "tap_exit": 3
+   }
+  },
+  "2026-12-01-story-3b0e101f": {
+   "publicado_em": "2026-12-01 07:31",
+   "hora": "07:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "3b0e101f"
+   ],
+   "tema": "Story: Fone de Ouvido Bluetooth Samsung Buds Core com Microfone",
+   "lido_em": "2026-12-01 09:20",
+   "horas_no_ar": 1.8,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
+  },
+  "2026-12-01-story-ef5cf06e": {
+   "publicado_em": "2026-12-01 08:51",
+   "hora": "08:45",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "ef5cf06e"
+   ],
+   "tema": "Story: Suporte para notebook e MacBook em alumínio com altura ajust",
+   "lido_em": "2026-12-01 09:20",
+   "horas_no_ar": 0.5,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -2956,9 +3002,9 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-11-30 20:45",
+ "atualizado": "2026-12-01 09:20",
  "resumo": {
-  "stories_com_leitura_final": 102,
+  "stories_com_leitura_final": 105,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3099,25 +3145,35 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 7.3
+   },
+   {
+    "nome": "2026-11-30",
+    "stories": 3,
+    "views_medio": 11.3,
+    "alcance_medio": 8.0,
+    "views_total": 34,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 11.5
    }
   ],
   "por_hora": [
    {
     "nome": "07:30",
-    "stories": 7,
-    "views_medio": 18.1,
-    "alcance_medio": 13.7,
-    "views_total": 127,
+    "stories": 8,
+    "views_medio": 17.2,
+    "alcance_medio": 12.8,
+    "views_total": 138,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.2
+    "saidas_pct": 10.1
    },
    {
     "nome": "08:45",
-    "stories": 9,
-    "views_medio": 14.2,
-    "alcance_medio": 10.4,
-    "views_total": 128,
+    "stories": 10,
+    "views_medio": 13.6,
+    "alcance_medio": 10.0,
+    "views_total": 136,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.1
@@ -3144,13 +3200,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 13,
-    "views_medio": 11.8,
-    "alcance_medio": 9.8,
-    "views_total": 153,
+    "stories": 14,
+    "views_medio": 12.0,
+    "alcance_medio": 10.0,
+    "views_total": 168,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 9.1
+    "saidas_pct": 9.6
    },
    {
     "nome": "13:15",
@@ -3236,13 +3292,13 @@
    },
    {
     "nome": "CASA",
-    "stories": 6,
-    "views_medio": 18.2,
+    "stories": 7,
+    "views_medio": 17.7,
     "alcance_medio": 12.0,
-    "views_total": 109,
+    "views_total": 124,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 5.2
+    "saidas_pct": 6.5
    },
    {
     "nome": "COZINHA",
@@ -3266,13 +3322,13 @@
    },
    {
     "nome": "TECH",
-    "stories": 3,
-    "views_medio": 15.5,
-    "alcance_medio": 10.0,
-    "views_total": 31,
+    "stories": 5,
+    "views_medio": 12.5,
+    "alcance_medio": 8.0,
+    "views_total": 50,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 4.8
+    "saidas_pct": 6.2
    },
    {
     "nome": "MODA",
@@ -3298,13 +3354,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 97,
-    "views_medio": 13.8,
-    "alcance_medio": 10.6,
-    "views_total": 1285,
+    "stories": 100,
+    "views_medio": 13.7,
+    "alcance_medio": 10.5,
+    "views_total": 1319,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 9.2
+    "saidas_pct": 9.3
    },
    {
     "nome": "sem_preco",
