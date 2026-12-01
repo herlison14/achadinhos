@@ -7364,11 +7364,13 @@
    "postagens/2026-12-01-story-1e8701dd/01.jpg"
   ],
   "legenda": "Story: LEGO Classic 10713 Maleta da Criatividade (213 peças): R$ 94,90 (conferido em 26/11/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 224
+  "num": 224,
+  "ig_id": "18034819535683516",
+  "publicado_em": "2026-12-01 11:31"
  },
  {
   "id": "2026-12-01-story-9fdc5812",
