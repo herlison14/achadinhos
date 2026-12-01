@@ -6629,11 +6629,13 @@
    "postagens/2026-12-01-story-3b0e101f/01.jpg"
   ],
   "legenda": "Story: Fone de Ouvido Bluetooth Samsung Buds Core com Microfone: R$ 214,00 (conferido em 28/11/2026) — antes R$ 228,60, queda de 6% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 201
+  "num": 201,
+  "ig_id": "18650797324035919",
+  "publicado_em": "2026-12-01 07:31"
  },
  {
   "id": "2026-12-01-story-ef5cf06e",
