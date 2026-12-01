@@ -163,7 +163,7 @@
  },
  {
   "id": "2026-12-14-reel-mascote-natal-calor",
-  "data_alvo": null,
+  "data_alvo": "2026-12-14",
   "hora": "20:00",
   "status": "ideia",
   "tema": "Binguinho curte o Natal na praia",
@@ -217,7 +217,7 @@
  },
  {
   "id": "2026-12-16-reel-mascote-campainha",
-  "data_alvo": null,
+  "data_alvo": "2026-12-16",
   "hora": "20:00",
   "status": "ideia",
   "tema": "Binguinho entrega o presente na porta",
@@ -268,5 +268,112 @@
   "legenda": "Surpresa na porta! 🎁 Quem gosta de dar presente e ver a cara de quem recebe? Link na bio pra achar uma ideia.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
   "criado": "2026-11-30",
   "enviado_em": "2026-11-30 20:26"
+ },
+ {
+  "id": "2026-12-05-reel-mascote-presente-espia",
+  "data_alvo": "2026-12-05",
+  "hora": "20:00",
+  "status": "gerar",
+  "tema": "Binguinho espia o presente embaixo da árvore",
+  "cena": "balança a caixa com laço para adivinhar o que tem dentro e decide esperar o Natal",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma sala aconchegante à noite, com uma árvore de Natal enfeitada, luzinhas coloridas piscando e uma caixa grande com laço vermelho embaixo da árvore",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho chega na pontinha dos pés e olha a caixa com laço, curioso"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele levanta a caixa com as duas mãos e a balança de leve perto da orelha"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele inclina a cabeça, pensando, ainda segurando a caixa"
+     }
+    ],
+    "fala": "Será que é pra mim?",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma sala aconchegante, a mesma árvore de Natal e a mesma caixa com laço vermelho nas mãos do Binguinho",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele devolve a caixa com cuidado para baixo da árvore e se afasta um passo"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele dá uma piscadinha para a câmera e sorri"
+     }
+    ],
+    "fala": "Melhor esperar até o Natal!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Quem nunca balançou a caixa pra tentar adivinhar? 🎁 Escolha os presentes com calma: passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentedenatal #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-01",
+  "enviado_em": "2026-12-01 20:26"
+ },
+ {
+  "id": "2026-12-18-reel-mascote-meia-natal",
+  "data_alvo": "2026-12-18",
+  "hora": "20:00",
+  "status": "gerar",
+  "tema": "Binguinho pendura a meia de Natal",
+  "cena": "prende a meia vermelha na lareira e espera sentado",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma sala aconchegante à noite, com uma lareira acesa, uma árvore de Natal ao fundo e uma meia vermelha grande de Natal em cima de um banquinho",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho pega a meia vermelha do banquinho e a segura aberta, sorrindo"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele pula, prende a meia na beirada da lareira e a ajeita com as mãos"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele se afasta um passo e olha a meia pendurada, satisfeito"
+     }
+    ],
+    "fala": "Minha meia está pronta!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma sala aconchegante, a mesma lareira acesa e a mesma meia vermelha pendurada",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele senta no tapete em frente à lareira, abraça os joelhos e olha a meia"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele boceja, esfrega os olhos e sorri para a câmera"
+     }
+    ],
+    "fala": "Agora é só esperar o Natal.",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Meia pendurada, coração quentinho 🧦🎄 Se ainda falta presente, passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #lareira #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-01"
  }
 ]
