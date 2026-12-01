@@ -6651,11 +6651,13 @@
    "postagens/2026-12-01-story-ef5cf06e/01.jpg"
   ],
   "legenda": "Story: Suporte para notebook e MacBook em alumínio com altura ajustável: R$ 15,00 (conferido em 28/11/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 202
+  "num": 202,
+  "ig_id": "17888762979512216",
+  "publicado_em": "2026-12-01 08:51"
  },
  {
   "id": "2026-12-01-reel-natal-lista-ceia",
