@@ -7758,11 +7758,13 @@
    "postagens/2026-12-02-story-de9e78e5/01.jpg"
   ],
   "legenda": "Story: Mor Tábua Retangular de Bambu 35 x 25 cm: R$ 33,90 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 230
+  "num": 230,
+  "ig_id": "18179235340454943",
+  "publicado_em": "2026-12-02 18:31"
  },
  {
   "id": "2026-12-03-story-ba4554ba",
