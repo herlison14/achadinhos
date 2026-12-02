@@ -374,6 +374,166 @@
    }
   ],
   "legenda": "Meia pendurada, coração quentinho 🧦🎄 Se ainda falta presente, passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #lareira #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-01"
+  "criado": "2026-12-01",
+  "enviado_em": "2026-12-02 20:28"
+ },
+ {
+  "id": "2026-12-22-reel-mascote-biscoitos",
+  "data_alvo": "2026-12-22",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho assa biscoitos de gengibre",
+  "cena": "tira a forma de biscoitos do forno e confere",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma cozinha aconchegante à noite, com uma bancada de madeira, uma forma de biscoitos em formato de estrela e de árvore, um forno aceso e um enfeite de Natal na janela",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho abre a porta do forno com as duas mãos e espia lá dentro, curioso"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele tira a forma com biscoitos dourados, equilibrando com cuidado, e a apoia na bancada"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele respira o cheirinho de olhos fechados e sorri"
+     }
+    ],
+    "fala": "Que cheirinho gostoso de Natal!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma cozinha aconchegante, a mesma bancada com a forma de biscoitos dourados",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pega um biscoito em formato de estrela, assopra e dá uma mordidinha"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele sorri de bochechas cheias e faz um sinal de joinha para a câmera"
+     }
+    ],
+    "fala": "Ficou perfeito!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Cheirinho de biscoito saindo do forno 🍪🎄 Enquanto a casa se prepara para o Natal, passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #biscoitos #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-02"
+ },
+ {
+  "id": "2026-12-24-reel-mascote-vespera",
+  "data_alvo": "2026-12-24",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho olha o céu na véspera de Natal",
+  "cena": "na varanda, vê uma estrela cadente",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma varanda aconchegante à noite, com pisca-pisca dourado no parapeito, um céu estrelado lá fora e uma luz quente vinda da casa",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho caminha devagar até o parapeito e apoia os bracinhos nele, olhando para cima"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "uma estrela cadente cruza o céu e o brilho dela reflete nos olhos dele"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele abre a boca encantado e sorri"
+     }
+    ],
+    "fala": "Olha, uma estrela cadente!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma varanda à noite, o mesmo céu estrelado e o mesmo pisca-pisca dourado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele fecha os olhos por um instante, de mãos juntas, fazendo um pedido"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele abre os olhos, sorri com carinho e acena para o céu"
+     }
+    ],
+    "fala": "Feliz Natal para todo mundo!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Véspera de Natal, céu estrelado e coração quentinho ⭐🎄 Feliz Natal! Se ainda falta algo para a ceia ou para a troca de presentes, passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #vesperadenatal #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-02"
+ },
+ {
+  "id": "2026-12-30-reel-mascote-virada",
+  "data_alvo": "2026-12-30",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho espera a virada do ano",
+  "cena": "olha os fogos coloridos pela janela e solta confete no sofá",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma sala aconchegante à noite, com um sofá, almofadas, uma janela grande mostrando o céu escuro e um tubo de confete em cima do sofá",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho sobe no sofá e se ajoelha de frente para a janela, esperando animado"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "fogos de artifício coloridos explodem no céu lá fora e iluminam o rosto dele"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele pula de alegria no sofá, de braços para cima"
+     }
+    ],
+    "fala": "Olha só que lindo!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma sala aconchegante, o mesmo sofá, a mesma janela com fogos coloridos ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pega o tubo de confete, aponta para cima e estoura, e o confete colorido cai ao redor dele"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele gira de braços abertos sob o confete e sorri para a câmera"
+     }
+    ],
+    "fala": "Que venha o ano novo!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Virada chegando, casa pronta e esperança nova 🎆 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #virada #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-02"
  }
 ]
