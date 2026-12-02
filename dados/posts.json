@@ -6712,11 +6712,13 @@
    "postagens/2026-12-02-story-a35e5966/01.jpg"
   ],
   "legenda": "Story: Caixa de Som Torre Aiwa AWS-T2W-02 Bluetooth 2300W: R$ 1.804,05 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 204
+  "num": 204,
+  "ig_id": "17910105195674559",
+  "publicado_em": "2026-12-02 08:51"
  },
  {
   "id": "2026-12-02-ate-25-amazon",
