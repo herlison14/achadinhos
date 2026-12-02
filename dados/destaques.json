@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01 14:55",
+ "atualizado": "2026-12-01 21:11",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -310,6 +310,15 @@
      "status": "agendado",
      "publicado_em": null,
      "img": "postagens/2026-12-08-story-d99a3369/01.jpg"
+    },
+    {
+     "id": "2026-12-04-story-8e001448",
+     "data": "2026-12-04",
+     "hora": "18:30",
+     "tema": "Garrafa Squeeze TIBA Infinity 1000 ml Preta",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-04-story-8e001448/01.jpg"
     },
     {
      "id": "2026-11-26-story-24cc9e6a",
@@ -1037,6 +1046,24 @@
      "img": "postagens/2026-12-05-story-aa0401d5/01.jpg"
     },
     {
+     "id": "2026-12-03-story-ba4554ba",
+     "data": "2026-12-03",
+     "hora": "11:30",
+     "tema": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 unidades d",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-03-story-ba4554ba/01.jpg"
+    },
+    {
+     "id": "2026-12-02-story-df555e5e",
+     "data": "2026-12-02",
+     "hora": "11:30",
+     "tema": "Creme Dental Colgate Sensitive Pro Alívio Imediato",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-02-story-df555e5e/01.jpg"
+    },
+    {
      "id": "2026-11-29-story-669494f8",
      "data": "2026-11-29",
      "hora": "18:30",
@@ -1249,12 +1276,30 @@
    "nome": "COZINHA",
    "stories": [
     {
+     "id": "2026-12-04-story-5de24db0",
+     "data": "2026-12-04",
+     "hora": "11:30",
+     "tema": "Organizador de tampas de panela com 7 divisórias",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-04-story-5de24db0/01.jpg"
+    },
+    {
+     "id": "2026-12-02-story-de9e78e5",
+     "data": "2026-12-02",
+     "hora": "18:30",
+     "tema": "Mor Tábua Retangular de Bambu 35 x 25 cm",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-02-story-de9e78e5/01.jpg"
+    },
+    {
      "id": "2026-12-01-story-9fdc5812",
      "data": "2026-12-01",
      "hora": "18:30",
      "tema": "Liquidificador Mondial Turbo Power 550 W com filtro",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-01 18:31",
      "img": "postagens/2026-12-01-story-9fdc5812/01.jpg"
     },
     {
