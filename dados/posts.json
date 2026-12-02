@@ -7736,11 +7736,13 @@
    "postagens/2026-12-02-story-df555e5e/01.jpg"
   ],
   "legenda": "Story: Creme Dental Colgate Sensitive Pro Alívio Imediato: R$ 25,40 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 229
+  "num": 229,
+  "ig_id": "18456516577192089",
+  "publicado_em": "2026-12-02 11:31"
  },
  {
   "id": "2026-12-02-story-de9e78e5",
