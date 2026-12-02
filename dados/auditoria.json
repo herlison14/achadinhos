@@ -1,70 +1,16 @@
 {
- "gerado": "2026-12-01 16:51",
+ "gerado": "2026-12-01 23:52",
  "contagem": {
-  "MEDIO": 15,
-  "ALTO": 10,
-  "INFO": 3
+  "MEDIO": 14,
+  "INFO": 3,
+  "ALTO": 1
  },
  "achados": [
   {
    "nivel": "MEDIO",
    "area": "publicação",
-   "texto": "sem Story em 2026-12-02 às 11:30, 18:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-03 às 11:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-02-story-ec36ab29 (2026-12-02 07:30) vai ser BLOQUEADO: preço de ec36ab29 conferido há 9 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-02-story-a35e5966 (2026-12-02 08:45) vai ser BLOQUEADO: preço de a35e5966 conferido há 9 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-02-ate-25-amazon (2026-12-02 19:00) vai ser BLOQUEADO: preço de 8e001448 conferido há 9 dias (máximo 7); preço de ba4554ba conferido há 9 dias (máximo 7); preço de de9e78e5 conferido há 9 dias (máximo 7); preço de df555e5e conferido há 9 dias (máximo 7); preço de 5de24db0 co",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-03-story-f101c696 (2026-12-03 07:30) vai ser BLOQUEADO: preço de f101c696 conferido há 10 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-03-story-15813dd2 (2026-12-03 08:45) vai ser BLOQUEADO: preço de 15813dd2 conferido há 10 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-04-story-603f1c0a (2026-12-04 07:30) vai ser BLOQUEADO: preço de 603f1c0a conferido há 11 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-04-story-8dd478f3 (2026-12-04 08:45) vai ser BLOQUEADO: preço de 8dd478f3 conferido há 11 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-04-masculino-cea (2026-12-04 12:30) vai ser BLOQUEADO: preço de 843ee78a conferido há 11 dias (máximo 7); preço de e8d1b283 conferido há 11 dias (máximo 7); preço de 1fb8dc60 conferido há 11 dias (máximo 7); preço de 6277768d conferido há 11 dias (máximo 7); preço de 936e771",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+   "texto": "2026-12-02-ate-25-amazon está só 'planejado' para 2026-12-02 19:00 (não vai sair sozinho)",
+   "acao": "aprovar (agendado) ou cancelar"
   },
   {
    "nivel": "INFO",
@@ -75,7 +21,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "405 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "389 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -159,7 +105,7 @@
   {
    "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-12-02 sem post de Reel",
+   "texto": "2026-12-02 sem post de produto",
    "acao": "completar a programação"
   },
   {
@@ -167,12 +113,6 @@
    "area": "calendário",
    "texto": "2026-12-03 sem post de produto",
    "acao": "completar a programação"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "robôs",
-   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
-   "acao": "abrir o log da execução"
   }
  ]
 }
