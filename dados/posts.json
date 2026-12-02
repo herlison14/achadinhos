@@ -6690,11 +6690,13 @@
    "postagens/2026-12-02-story-ec36ab29/01.jpg"
   ],
   "legenda": "Story: Carregador Turbo 30W com Cabo para iPhone: R$ 44,00 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 203
+  "num": 203,
+  "ig_id": "17947070397395408",
+  "publicado_em": "2026-12-02 07:31"
  },
  {
   "id": "2026-12-02-story-a35e5966",
