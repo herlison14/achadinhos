@@ -2970,8 +2970,8 @@
     "3b0e101f"
    ],
    "tema": "Story: Fone de Ouvido Bluetooth Samsung Buds Core com Microfone",
-   "lido_em": "2026-12-01 23:53",
-   "horas_no_ar": 16.4,
+   "lido_em": "2026-12-02 08:22",
+   "horas_no_ar": 24,
    "views": 14,
    "reach": 10,
    "replies": 0,
@@ -2994,15 +2994,15 @@
     "ef5cf06e"
    ],
    "tema": "Story: Suporte para notebook e MacBook em alumínio com altura ajust",
-   "lido_em": "2026-12-01 23:53",
-   "horas_no_ar": 15.0,
+   "lido_em": "2026-12-02 08:22",
+   "horas_no_ar": 23.5,
    "views": 12,
    "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 2,
+   "total_interactions": 0,
    "navegacao": {
     "tap_back": 1,
     "tap_forward": 10
@@ -3017,15 +3017,15 @@
     "1e8701dd"
    ],
    "tema": "Story: LEGO Classic 10713 Maleta da Criatividade (213 peças)",
-   "lido_em": "2026-12-01 23:53",
-   "horas_no_ar": 12.4,
+   "lido_em": "2026-12-02 08:22",
+   "horas_no_ar": 20.9,
    "views": 12,
    "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
     "tap_forward": 9,
     "tap_back": 1,
@@ -3041,8 +3041,32 @@
     "9fdc5812"
    ],
    "tema": "Story: Liquidificador Mondial Turbo Power 550 W com filtro",
-   "lido_em": "2026-12-01 23:53",
-   "horas_no_ar": 5.4,
+   "lido_em": "2026-12-02 08:22",
+   "horas_no_ar": 13.9,
+   "views": 6,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 4,
+    "swipe_forward": 1,
+    "tap_back": 1
+   }
+  },
+  "2026-12-02-story-ec36ab29": {
+   "publicado_em": "2026-12-02 07:31",
+   "hora": "07:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "ec36ab29"
+   ],
+   "tema": "Story: Carregador Turbo 30W com Cabo para iPhone",
+   "lido_em": "2026-12-02 08:22",
+   "horas_no_ar": 0.9,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -3053,9 +3077,9 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-12-01 23:53",
+ "atualizado": "2026-12-02 08:22",
  "resumo": {
-  "stories_com_leitura_final": 105,
+  "stories_com_leitura_final": 108,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3206,25 +3230,35 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 11.5
+   },
+   {
+    "nome": "2026-12-01",
+    "stories": 3,
+    "views_medio": 12.7,
+    "alcance_medio": 9.0,
+    "views_total": 38,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": null
    }
   ],
   "por_hora": [
    {
     "nome": "07:30",
-    "stories": 8,
-    "views_medio": 17.2,
-    "alcance_medio": 12.8,
-    "views_total": 138,
+    "stories": 9,
+    "views_medio": 16.9,
+    "alcance_medio": 12.4,
+    "views_total": 152,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 10.1
    },
    {
     "nome": "08:45",
-    "stories": 10,
-    "views_medio": 13.6,
+    "stories": 11,
+    "views_medio": 13.5,
     "alcance_medio": 10.0,
-    "views_total": 136,
+    "views_total": 148,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.1
@@ -3251,10 +3285,10 @@
    },
    {
     "nome": "11:30",
-    "stories": 14,
+    "stories": 15,
     "views_medio": 12.0,
-    "alcance_medio": 10.0,
-    "views_total": 168,
+    "alcance_medio": 9.8,
+    "views_total": 180,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.6
@@ -3342,16 +3376,6 @@
     "saidas_pct": 7.6
    },
    {
-    "nome": "CASA",
-    "stories": 7,
-    "views_medio": 17.7,
-    "alcance_medio": 12.0,
-    "views_total": 124,
-    "respostas": 0,
-    "visitas_perfil": 0,
-    "saidas_pct": 6.5
-   },
-   {
     "nome": "COZINHA",
     "stories": 12,
     "views_medio": 17.5,
@@ -3372,11 +3396,21 @@
     "saidas_pct": 9.6
    },
    {
+    "nome": "CASA",
+    "stories": 8,
+    "views_medio": 17.0,
+    "alcance_medio": 11.4,
+    "views_total": 136,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 6.5
+   },
+   {
     "nome": "TECH",
-    "stories": 5,
-    "views_medio": 12.5,
-    "alcance_medio": 8.0,
-    "views_total": 50,
+    "stories": 7,
+    "views_medio": 12.7,
+    "alcance_medio": 8.7,
+    "views_total": 76,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 6.2
@@ -3405,10 +3439,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 100,
+    "stories": 103,
     "views_medio": 13.7,
-    "alcance_medio": 10.5,
-    "views_total": 1319,
+    "alcance_medio": 10.4,
+    "views_total": 1357,
     "respostas": 0,
     "visitas_perfil": 4,
     "saidas_pct": 9.3
