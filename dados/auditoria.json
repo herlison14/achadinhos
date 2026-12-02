@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-01 23:52",
+ "gerado": "2026-12-02 11:05",
  "contagem": {
-  "MEDIO": 14,
-  "INFO": 3,
-  "ALTO": 1
+  "MEDIO": 13,
+  "ALTO": 4,
+  "INFO": 3
  },
  "achados": [
   {
@@ -11,6 +11,18 @@
    "area": "publicação",
    "texto": "2026-12-02-ate-25-amazon está só 'planejado' para 2026-12-02 19:00 (não vai sair sozinho)",
    "acao": "aprovar (agendado) ou cancelar"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-05-story-aa0401d5 (2026-12-05 07:30) vai ser BLOQUEADO: preço de aa0401d5 conferido há 12 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-05-story-d9eda127 (2026-12-05 08:45) vai ser BLOQUEADO: preço de d9eda127 conferido há 12 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
    "nivel": "INFO",
@@ -21,7 +33,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "389 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "438 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -99,12 +111,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-01 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-12-02 sem post de produto",
    "acao": "completar a programação"
   },
@@ -113,6 +119,12 @@
    "area": "calendário",
    "texto": "2026-12-03 sem post de produto",
    "acao": "completar a programação"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 2 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
