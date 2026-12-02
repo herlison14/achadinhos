@@ -2970,16 +2970,20 @@
     "3b0e101f"
    ],
    "tema": "Story: Fone de Ouvido Bluetooth Samsung Buds Core com Microfone",
-   "lido_em": "2026-12-01 09:20",
-   "horas_no_ar": 1.8,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-01 23:53",
+   "horas_no_ar": 16.4,
+   "views": 14,
+   "reach": 10,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 11,
+    "swipe_forward": 1
+   }
   },
   "2026-12-01-story-ef5cf06e": {
    "publicado_em": "2026-12-01 08:51",
@@ -2990,8 +2994,55 @@
     "ef5cf06e"
    ],
    "tema": "Story: Suporte para notebook e MacBook em alumínio com altura ajust",
-   "lido_em": "2026-12-01 09:20",
-   "horas_no_ar": 0.5,
+   "lido_em": "2026-12-01 23:53",
+   "horas_no_ar": 15.0,
+   "views": 12,
+   "reach": 10,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 10
+   }
+  },
+  "2026-12-01-story-1e8701dd": {
+   "publicado_em": "2026-12-01 11:31",
+   "hora": "11:30",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "1e8701dd"
+   ],
+   "tema": "Story: LEGO Classic 10713 Maleta da Criatividade (213 peças)",
+   "lido_em": "2026-12-01 23:53",
+   "horas_no_ar": 12.4,
+   "views": 12,
+   "reach": 7,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 9,
+    "tap_back": 1,
+    "swipe_forward": 1
+   }
+  },
+  "2026-12-01-story-9fdc5812": {
+   "publicado_em": "2026-12-01 18:31",
+   "hora": "18:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "9fdc5812"
+   ],
+   "tema": "Story: Liquidificador Mondial Turbo Power 550 W com filtro",
+   "lido_em": "2026-12-01 23:53",
+   "horas_no_ar": 5.4,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -3002,7 +3053,7 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-12-01 09:20",
+ "atualizado": "2026-12-01 23:53",
  "resumo": {
   "stories_com_leitura_final": 105,
   "por_dia": [
