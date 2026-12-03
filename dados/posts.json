@@ -6785,11 +6785,13 @@
    "postagens/2026-12-03-story-15813dd2/01.jpg"
   ],
   "legenda": "Story: Tramontina Trena com Fita de Aço 5 Metros: R$ 23,92 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 206
+  "num": 206,
+  "ig_id": "18092958164252281",
+  "publicado_em": "2026-12-03 08:51"
  },
  {
   "id": "2026-12-03-reel-natal-decoracao",
