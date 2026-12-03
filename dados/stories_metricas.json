@@ -3113,18 +3113,18 @@
     "df555e5e"
    ],
    "tema": "Story: Creme Dental Colgate Sensitive Pro Alívio Imediato",
-   "lido_em": "2026-12-02 23:53",
-   "horas_no_ar": 12.4,
-   "views": 12,
-   "reach": 9,
+   "lido_em": "2026-12-03 10:54",
+   "horas_no_ar": 23.4,
+   "views": 15,
+   "reach": 12,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 3,
+   "total_interactions": 4,
    "navegacao": {
-    "tap_back": 1,
-    "tap_forward": 10
+    "tap_forward": 13,
+    "tap_back": 1
    }
   },
   "2026-12-02-story-de9e78e5": {
@@ -3136,24 +3136,66 @@
     "de9e78e5"
    ],
    "tema": "Story: Mor Tábua Retangular de Bambu 35 x 25 cm",
-   "lido_em": "2026-12-02 23:53",
-   "horas_no_ar": 5.4,
-   "views": 5,
-   "reach": 5,
+   "lido_em": "2026-12-03 10:54",
+   "horas_no_ar": 16.4,
+   "views": 8,
+   "reach": 8,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "swipe_forward": 1,
+    "tap_forward": 7
+   }
+  },
+  "2026-12-03-story-f101c696": {
+   "publicado_em": "2026-12-03 07:31",
+   "hora": "07:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "f101c696"
+   ],
+   "tema": "Story: Carregador de Parede Rápido Tipo C Baseus",
+   "lido_em": "2026-12-03 10:54",
+   "horas_no_ar": 3.4,
+   "views": 6,
+   "reach": 6,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 4,
-    "swipe_forward": 1
+    "tap_forward": 6
    }
+  },
+  "2026-12-03-story-15813dd2": {
+   "publicado_em": "2026-12-03 08:51",
+   "hora": "08:45",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "15813dd2"
+   ],
+   "tema": "Story: Tramontina Trena com Fita de Aço 5 Metros",
+   "lido_em": "2026-12-03 10:54",
+   "horas_no_ar": 2.1,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-02 23:53",
+ "atualizado": "2026-12-03 10:54",
  "resumo": {
-  "stories_com_leitura_final": 108,
+  "stories_com_leitura_final": 109,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3314,6 +3356,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": null
+   },
+   {
+    "nome": "2026-12-02",
+    "stories": 1,
+    "views_medio": 15.0,
+    "alcance_medio": 12.0,
+    "views_total": 15,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": null
    }
   ],
   "por_hora": [
@@ -3359,10 +3411,10 @@
    },
    {
     "nome": "11:30",
-    "stories": 15,
-    "views_medio": 12.0,
-    "alcance_medio": 9.8,
-    "views_total": 180,
+    "stories": 16,
+    "views_medio": 12.2,
+    "alcance_medio": 9.9,
+    "views_total": 195,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.6
@@ -3461,10 +3513,10 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 15,
-    "views_medio": 17.3,
+    "stories": 16,
+    "views_medio": 17.2,
     "alcance_medio": 13.1,
-    "views_total": 260,
+    "views_total": 275,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.6
@@ -3513,10 +3565,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 103,
+    "stories": 104,
     "views_medio": 13.7,
     "alcance_medio": 10.4,
-    "views_total": 1357,
+    "views_total": 1372,
     "respostas": 0,
     "visitas_perfil": 4,
     "saidas_pct": 9.3
