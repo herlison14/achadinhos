@@ -1,17 +1,11 @@
 {
- "gerado": "2026-12-02 13:53",
+ "gerado": "2026-12-02 22:00",
  "contagem": {
-  "MEDIO": 13,
-  "ALTO": 3,
-  "INFO": 3
+  "ALTO": 4,
+  "INFO": 3,
+  "MEDIO": 12
  },
  "achados": [
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "2026-12-02-ate-25-amazon está só 'planejado' para 2026-12-02 19:00 (não vai sair sozinho)",
-   "acao": "aprovar (agendado) ou cancelar"
-  },
   {
    "nivel": "ALTO",
    "area": "pré-voo",
@@ -119,6 +113,12 @@
    "area": "calendário",
    "texto": "2026-12-03 sem post de produto",
    "acao": "completar a programação"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 2 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
