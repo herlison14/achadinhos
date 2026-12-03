@@ -1,11 +1,17 @@
 {
- "gerado": "2026-12-02 23:55",
+ "gerado": "2026-12-03 15:26",
  "contagem": {
-  "ALTO": 3,
-  "INFO": 3,
-  "MEDIO": 12
+  "MEDIO": 13,
+  "ALTO": 6,
+  "INFO": 3
  },
  "achados": [
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "sem Story em 2026-12-05 às 11:30, 18:30",
+   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
+  },
   {
    "nivel": "ALTO",
    "area": "pré-voo",
@@ -16,6 +22,18 @@
    "nivel": "ALTO",
    "area": "pré-voo",
    "texto": "2026-12-05-story-d9eda127 (2026-12-05 08:45) vai ser BLOQUEADO: preço de d9eda127 conferido há 12 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-06-story-60c6c3c2 (2026-12-06 07:30) vai ser BLOQUEADO: preço de 60c6c3c2 conferido há 13 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-06-story-dce4ccf5 (2026-12-06 08:45) vai ser BLOQUEADO: preço de dce4ccf5 conferido há 13 dias (máximo 7)",
    "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
@@ -105,14 +123,20 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-02 sem post de produto",
+   "texto": "2026-12-03 sem post de produto",
    "acao": "completar a programação"
   },
   {
    "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-12-03 sem post de produto",
+   "texto": "2026-12-05 sem post de produto, Reel",
    "acao": "completar a programação"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
