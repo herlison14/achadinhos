@@ -7840,5 +7840,20 @@
   "sem_preco": false,
   "area": "MODA",
   "num": 233
+ },
+ {
+  "id": "2026-12-05-reel-natal-estoque",
+  "data": "2026-12-05",
+  "hora": "20:00",
+  "formato": "reel",
+  "loja": "todas",
+  "tema": "Natal: confira o estoque antes de pagar",
+  "canal": "ig",
+  "produtos": [],
+  "sem_preco": true,
+  "objetivo": "salvar",
+  "status": "agendado",
+  "video": "postagens/2026-12-05-reel-natal-estoque/reel.mp4",
+  "legenda": "Antes de pagar o presente 🎁\n\n1️⃣ Veja a disponibilidade: Confira se o produto está disponível antes de fechar o pedido\n2️⃣ Leia o prazo: Compare a data de entrega com o dia da festa\n3️⃣ Tenha um plano B: Deixe uma segunda opção salva caso o item acabe\n\nPresente garantido é presente sem susto.\n\nGostou? Curte, salva e manda pra quem vai comprar. Link na bio 🔗\n\nOs preços podem mudar: confirme na loja antes de comprar.\n\nPublicidade: links de afiliado.\n\n#natal #presentesdenatal #achadinhos #dicasdecompra #comprasonline"
  }
 ]

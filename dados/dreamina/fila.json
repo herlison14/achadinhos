@@ -428,7 +428,8 @@
    }
   ],
   "legenda": "Cheirinho de biscoito saindo do forno 🍪🎄 Enquanto a casa se prepara para o Natal, passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #biscoitos #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-02"
+  "criado": "2026-12-02",
+  "enviado_em": "2026-12-03 20:26"
  },
  {
   "id": "2026-12-24-reel-mascote-vespera",
@@ -535,5 +536,164 @@
   ],
   "legenda": "Virada chegando, casa pronta e esperança nova 🎆 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #virada #achadinhos #linknabio #binguinho",
   "criado": "2026-12-02"
+ },
+ {
+  "id": "2026-12-26-reel-mascote-enfeites",
+  "data_alvo": "2026-12-26",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho guarda os enfeites de Natal",
+  "cena": "guarda as bolinhas numa caixa de papelão e fecha a tampa",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma sala aconchegante à noite, com uma árvore de Natal já meio vazia, bolinhas coloridas penduradas e uma caixa grande de papelão lisa e aberta no chão",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho tira uma bolinha vermelha da árvore com cuidado, com as duas mãos"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele coloca as bolinhas na caixa de papelão, uma por uma, devagar"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele olha a árvore mais vazia e dá um sorrisinho de saudade"
+     }
+    ],
+    "fala": "Foi um Natal lindo!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma sala aconchegante, a mesma árvore mais vazia e a mesma caixa de papelão lisa",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele fecha a tampa da caixa e a empurra devagar para o canto da sala"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele dá um tapinha na caixa e acena para a câmera, sorrindo"
+     }
+    ],
+    "fala": "Até o ano que vem!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Natal passou, hora de guardar tudo com carinho 🎄📦 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #organizacao #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-03"
+ },
+ {
+  "id": "2026-12-28-reel-mascote-armario",
+  "data_alvo": "2026-12-28",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho organiza o armário para o ano novo",
+  "cena": "empilha caixas lisas e arruma as prateleiras",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um quarto claro com um armário aberto, prateleiras de madeira, caixas lisas de vários tamanhos fora do lugar e cestos de vime no chão",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho abre as portas do armário e olha as caixas bagunçadas, surpreso"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele empilha as caixas lisas por tamanho nas prateleiras, uma por uma"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele dá um passo para trás e olha tudo arrumado, orgulhoso"
+     }
+    ],
+    "fala": "Hora de arrumar tudo!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo quarto claro, o mesmo armário agora arrumado, com as caixas lisas empilhadas e os cestos de vime no lugar",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele passa a mão numa prateleira arrumada e sorri satisfeito"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele pula de alegria diante do armário, de braços para cima"
+     }
+    ],
+    "fala": "Agora sim, ano novo!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Ano novo pede casa em ordem ✨ Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-03"
+ },
+ {
+  "id": "2027-01-02-reel-mascote-planta",
+  "data_alvo": "2027-01-02",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho cuida da planta nova da casa",
+  "cena": "rega a planta e descobre uma folhinha nova",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma sala clara e ensolarada, com uma janela grande, uma mesinha de madeira e um vaso pequeno de barro com uma plantinha, ao lado de um regador azul",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho chega segurando o regador azul com as duas mãos, animado"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele rega a plantinha com cuidado, gotinhas brilhando no sol"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele olha de perto e arregala os olhos ao ver uma folhinha nova"
+     }
+    ],
+    "fala": "Olha, uma folhinha nova!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma sala clara e ensolarada, a mesma mesinha com o vaso de barro e a plantinha",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele se abaixa perto do vaso e acena para a plantinha, sorrindo"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele gira de alegria ao lado do vaso, sob o sol da janela"
+     }
+    ],
+    "fala": "Ano novo, vida nova!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Ano novo, casa com vida nova 🌱 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #casa #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-03"
  }
 ]
