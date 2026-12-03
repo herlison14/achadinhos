@@ -3065,19 +3065,93 @@
     "ec36ab29"
    ],
    "tema": "Story: Carregador Turbo 30W com Cabo para iPhone",
-   "lido_em": "2026-12-02 08:22",
-   "horas_no_ar": 0.9,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-02 23:53",
+   "horas_no_ar": 16.4,
+   "views": 15,
+   "reach": 11,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 11,
+    "swipe_forward": 2
+   }
+  },
+  "2026-12-02-story-a35e5966": {
+   "publicado_em": "2026-12-02 08:51",
+   "hora": "08:45",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "a35e5966"
+   ],
+   "tema": "Story: Caixa de Som Torre Aiwa AWS-T2W-02 Bluetooth 2300W",
+   "lido_em": "2026-12-02 23:53",
+   "horas_no_ar": 15.0,
+   "views": 13,
+   "reach": 10,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "swipe_forward": 1,
+    "tap_forward": 11,
+    "tap_back": 1
+   }
+  },
+  "2026-12-02-story-df555e5e": {
+   "publicado_em": "2026-12-02 11:31",
+   "hora": "11:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "df555e5e"
+   ],
+   "tema": "Story: Creme Dental Colgate Sensitive Pro Alívio Imediato",
+   "lido_em": "2026-12-02 23:53",
+   "horas_no_ar": 12.4,
+   "views": 12,
+   "reach": 9,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 3,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 10
+   }
+  },
+  "2026-12-02-story-de9e78e5": {
+   "publicado_em": "2026-12-02 18:31",
+   "hora": "18:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "de9e78e5"
+   ],
+   "tema": "Story: Mor Tábua Retangular de Bambu 35 x 25 cm",
+   "lido_em": "2026-12-02 23:53",
+   "horas_no_ar": 5.4,
+   "views": 5,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 4,
+    "swipe_forward": 1
+   }
   }
  },
- "atualizado": "2026-12-02 08:22",
+ "atualizado": "2026-12-02 23:53",
  "resumo": {
   "stories_com_leitura_final": 108,
   "por_dia": [
