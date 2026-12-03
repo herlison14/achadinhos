@@ -6763,11 +6763,13 @@
    "postagens/2026-12-03-story-f101c696/01.jpg"
   ],
   "legenda": "Story: Carregador de Parede Rápido Tipo C Baseus: R$ 78,90 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 205
+  "num": 205,
+  "ig_id": "18378901822209792",
+  "publicado_em": "2026-12-03 07:31"
  },
  {
   "id": "2026-12-03-story-15813dd2",
