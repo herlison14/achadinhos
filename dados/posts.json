@@ -7786,11 +7786,13 @@
    "postagens/2026-12-03-story-ba4554ba/01.jpg"
   ],
   "legenda": "Story: Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 unidades de 70 g: R$ 16,99 (conferido em 01/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 231
+  "num": 231,
+  "ig_id": "18139391695662557",
+  "publicado_em": "2026-12-03 11:31"
  },
  {
   "id": "2026-12-04-story-5de24db0",
