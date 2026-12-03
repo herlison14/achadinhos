@@ -7709,10 +7709,12 @@
    "postagens/2026-12-03-story-site/01.jpg"
   ],
   "legenda": "Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": true,
-  "area": "OFERTAS"
+  "area": "OFERTAS",
+  "ig_id": "18108471098566915",
+  "publicado_em": "2026-12-03 18:31"
  },
  {
   "id": "2026-12-02-reel-natal-troca-garantia",
