@@ -7932,5 +7932,25 @@
   "objetivo": "story",
   "sem_preco": true,
   "area": "OFERTAS"
+ },
+ {
+  "id": "2026-12-04-achadinhos-da-semana",
+  "data": "2026-12-04",
+  "hora": "12:30",
+  "formato": "reel",
+  "loja": "misto",
+  "tema": "3 achadinhos até R$ 100",
+  "canal": "ig",
+  "produtos": [
+   "dce4ccf5",
+   "8dd478f3",
+   "e8d1b283"
+  ],
+  "status": "planejado",
+  "num": 237,
+  "video": "postagens/2026-12-04-achadinhos-da-semana/reel.mp4",
+  "objetivo": "descoberta",
+  "legenda": "3 achadinhos até R$ 100 🛍️\n\n1. Kit chaves com catraca reversível e soquetes, 46 peças e maleta: R$ 23,49 (Magalu, conferido em 03/12/2026)\n2. Ferro de passar a vapor Electrolux Efficient ESI10: R$ 89,90 (Magalu, conferido em 03/12/2026)\n3. Bermuda Masculina Reta Chino, bege: R$ 99,99 (C&A, conferido em 03/12/2026)\n\nO preço pode mudar: confirme na loja antes de comprar.\nTodas as ofertas, com preço e data, no site: link na bio 🔗\nGostou? Curte, salva e manda pra quem compra online.\n\n🔗 Link na bio → produto Nº 237\nPublicidade: links de afiliado.\n\n#achadinhos #ofertas #comprasonline #achadinhosdobinga",
+  "nota": "Reel Remotion com trilha sintetizada (tools/reel_remotion.py). Ouvir o áudio antes de agendar: o Claude não escuta."
  }
 ]
