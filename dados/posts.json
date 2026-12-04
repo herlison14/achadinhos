@@ -6846,11 +6846,13 @@
    "postagens/2026-12-04-story-8dd478f3/01.jpg"
   ],
   "legenda": "Story: Ferro de passar a vapor Electrolux Efficient ESI10: R$ 89,90 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 208
+  "num": 208,
+  "ig_id": "17927076069222710",
+  "publicado_em": "2026-12-04 08:51"
  },
  {
   "id": "2026-12-04-masculino-cea",
