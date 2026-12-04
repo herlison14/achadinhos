@@ -3159,17 +3159,17 @@
     "f101c696"
    ],
    "tema": "Story: Carregador de Parede Rápido Tipo C Baseus",
-   "lido_em": "2026-12-03 10:54",
-   "horas_no_ar": 3.4,
-   "views": 6,
-   "reach": 6,
+   "lido_em": "2026-12-03 23:53",
+   "horas_no_ar": 16.4,
+   "views": 10,
+   "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 6
+    "tap_forward": 10
    }
   },
   "2026-12-03-story-15813dd2": {
@@ -3181,19 +3181,65 @@
     "15813dd2"
    ],
    "tema": "Story: Tramontina Trena com Fita de Aço 5 Metros",
-   "lido_em": "2026-12-03 10:54",
-   "horas_no_ar": 2.1,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-03 23:53",
+   "horas_no_ar": 15.0,
+   "views": 12,
+   "reach": 10,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 1,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 8,
+    "tap_exit": 3
+   }
+  },
+  "2026-12-03-story-site": {
+   "publicado_em": "2026-12-03 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-03 23:53",
+   "horas_no_ar": 5.4,
+   "views": 7,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 4,
+    "swipe_forward": 2
+   }
+  },
+  "2026-12-03-story-ba4554ba": {
+   "publicado_em": "2026-12-03 11:31",
+   "hora": "11:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "ba4554ba"
+   ],
+   "tema": "Story: Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 unidades d",
+   "lido_em": "2026-12-03 23:53",
+   "horas_no_ar": 12.4,
+   "views": 10,
+   "reach": 9,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 10
+   }
   }
  },
- "atualizado": "2026-12-03 10:54",
+ "atualizado": "2026-12-03 23:53",
  "resumo": {
   "stories_com_leitura_final": 109,
   "por_dia": [
