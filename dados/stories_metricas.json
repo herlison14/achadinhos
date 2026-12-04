@@ -3202,18 +3202,18 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-04 05:41",
-   "horas_no_ar": 11.2,
-   "views": 7,
-   "reach": 7,
+   "lido_em": "2026-12-04 13:54",
+   "horas_no_ar": 19.4,
+   "views": 9,
+   "reach": 9,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
     "swipe_forward": 2,
-    "tap_forward": 5
+    "tap_forward": 7
    }
   },
   "2026-12-03-story-ba4554ba": {
@@ -3237,11 +3237,81 @@
    "navegacao": {
     "tap_forward": 10
    }
+  },
+  "2026-12-04-story-603f1c0a": {
+   "publicado_em": "2026-12-04 07:31",
+   "hora": "07:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "603f1c0a"
+   ],
+   "tema": "Story: Mouse sem fio Logitech M170 com receptor USB",
+   "lido_em": "2026-12-04 13:54",
+   "horas_no_ar": 6.4,
+   "views": 9,
+   "reach": 8,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "swipe_forward": 1,
+    "tap_exit": 2,
+    "tap_forward": 6
+   }
+  },
+  "2026-12-04-story-8dd478f3": {
+   "publicado_em": "2026-12-04 08:51",
+   "hora": "08:45",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "8dd478f3"
+   ],
+   "tema": "Story: Ferro de passar a vapor Electrolux Efficient ESI10",
+   "lido_em": "2026-12-04 13:54",
+   "horas_no_ar": 5.1,
+   "views": 7,
+   "reach": 7,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_forward": 5,
+    "swipe_forward": 1,
+    "tap_exit": 1
+   }
+  },
+  "2026-12-04-story-5de24db0": {
+   "publicado_em": "2026-12-04 11:31",
+   "hora": "11:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "5de24db0"
+   ],
+   "tema": "Story: Organizador de tampas de panela com 7 divisórias",
+   "lido_em": "2026-12-04 13:54",
+   "horas_no_ar": 2.4,
+   "views": 6,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 5
+   }
   }
  },
- "atualizado": "2026-12-04 05:41",
+ "atualizado": "2026-12-04 13:54",
  "resumo": {
-  "stories_com_leitura_final": 112,
+  "stories_com_leitura_final": 113,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3415,10 +3485,10 @@
    },
    {
     "nome": "2026-12-03",
-    "stories": 3,
-    "views_medio": 11.0,
-    "alcance_medio": 9.7,
-    "views_total": 33,
+    "stories": 4,
+    "views_medio": 10.5,
+    "alcance_medio": 9.5,
+    "views_total": 42,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 25.0
@@ -3507,10 +3577,10 @@
    },
    {
     "nome": "18:30",
-    "stories": 10,
-    "views_medio": 12.3,
+    "stories": 11,
+    "views_medio": 12.0,
     "alcance_medio": 9.3,
-    "views_total": 111,
+    "views_total": 120,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 8.1
@@ -3549,10 +3619,10 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 5,
-    "views_medio": 45.4,
-    "alcance_medio": 29.4,
-    "views_total": 227,
+    "stories": 6,
+    "views_medio": 39.3,
+    "alcance_medio": 26.0,
+    "views_total": 236,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 7.6
@@ -3631,10 +3701,10 @@
    },
    {
     "nome": "sem_preco",
-    "stories": 2,
-    "views_medio": 10.0,
-    "alcance_medio": 9.5,
-    "views_total": 20,
+    "stories": 3,
+    "views_medio": 9.7,
+    "alcance_medio": 9.3,
+    "views_total": 29,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": null
