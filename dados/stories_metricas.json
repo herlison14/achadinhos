@@ -3159,15 +3159,15 @@
     "f101c696"
    ],
    "tema": "Story: Carregador de Parede Rápido Tipo C Baseus",
-   "lido_em": "2026-12-03 23:53",
-   "horas_no_ar": 16.4,
-   "views": 10,
+   "lido_em": "2026-12-04 05:41",
+   "horas_no_ar": 22.2,
+   "views": 11,
    "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
     "tap_forward": 10
    }
@@ -3181,15 +3181,15 @@
     "15813dd2"
    ],
    "tema": "Story: Tramontina Trena com Fita de Aço 5 Metros",
-   "lido_em": "2026-12-03 23:53",
-   "horas_no_ar": 15.0,
+   "lido_em": "2026-12-04 05:41",
+   "horas_no_ar": 20.8,
    "views": 12,
    "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 1,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
     "tap_forward": 8,
     "tap_exit": 3
@@ -3202,18 +3202,18 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-03 23:53",
-   "horas_no_ar": 5.4,
+   "lido_em": "2026-12-04 05:41",
+   "horas_no_ar": 11.2,
    "views": 7,
-   "reach": 6,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 4,
-    "swipe_forward": 2
+    "swipe_forward": 2,
+    "tap_forward": 5
    }
   },
   "2026-12-03-story-ba4554ba": {
@@ -3225,23 +3225,23 @@
     "ba4554ba"
    ],
    "tema": "Story: Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 unidades d",
-   "lido_em": "2026-12-03 23:53",
-   "horas_no_ar": 12.4,
+   "lido_em": "2026-12-04 05:41",
+   "horas_no_ar": 18.2,
    "views": 10,
    "reach": 9,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
     "tap_forward": 10
    }
   }
  },
- "atualizado": "2026-12-03 23:53",
+ "atualizado": "2026-12-04 05:41",
  "resumo": {
-  "stories_com_leitura_final": 109,
+  "stories_com_leitura_final": 112,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3412,28 +3412,38 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": null
+   },
+   {
+    "nome": "2026-12-03",
+    "stories": 3,
+    "views_medio": 11.0,
+    "alcance_medio": 9.7,
+    "views_total": 33,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 25.0
    }
   ],
   "por_hora": [
    {
     "nome": "07:30",
-    "stories": 9,
-    "views_medio": 16.9,
-    "alcance_medio": 12.4,
-    "views_total": 152,
+    "stories": 10,
+    "views_medio": 16.3,
+    "alcance_medio": 12.2,
+    "views_total": 163,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 10.1
    },
    {
     "nome": "08:45",
-    "stories": 11,
-    "views_medio": 13.5,
+    "stories": 12,
+    "views_medio": 13.3,
     "alcance_medio": 10.0,
-    "views_total": 148,
+    "views_total": 160,
     "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 9.1
+    "visitas_perfil": 2,
+    "saidas_pct": 11.5
    },
    {
     "nome": "09:30",
@@ -3457,10 +3467,10 @@
    },
    {
     "nome": "11:30",
-    "stories": 16,
-    "views_medio": 12.2,
+    "stories": 17,
+    "views_medio": 12.1,
     "alcance_medio": 9.9,
-    "views_total": 195,
+    "views_total": 205,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.6
@@ -3559,30 +3569,30 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 16,
-    "views_medio": 17.2,
-    "alcance_medio": 13.1,
-    "views_total": 275,
+    "stories": 17,
+    "views_medio": 16.8,
+    "alcance_medio": 12.8,
+    "views_total": 285,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.6
    },
    {
     "nome": "CASA",
-    "stories": 8,
-    "views_medio": 17.0,
-    "alcance_medio": 11.4,
-    "views_total": 136,
+    "stories": 9,
+    "views_medio": 16.4,
+    "alcance_medio": 11.2,
+    "views_total": 148,
     "respostas": 0,
-    "visitas_perfil": 0,
-    "saidas_pct": 6.5
+    "visitas_perfil": 1,
+    "saidas_pct": 8.7
    },
    {
     "nome": "TECH",
-    "stories": 7,
-    "views_medio": 12.7,
-    "alcance_medio": 8.7,
-    "views_total": 76,
+    "stories": 8,
+    "views_medio": 12.4,
+    "alcance_medio": 8.9,
+    "views_total": 87,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 6.2
@@ -3611,13 +3621,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 104,
-    "views_medio": 13.7,
+    "stories": 107,
+    "views_medio": 13.6,
     "alcance_medio": 10.4,
-    "views_total": 1372,
+    "views_total": 1405,
     "respostas": 0,
-    "visitas_perfil": 4,
-    "saidas_pct": 9.3
+    "visitas_perfil": 5,
+    "saidas_pct": 9.5
    },
    {
     "nome": "sem_preco",
