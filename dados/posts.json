@@ -7847,11 +7847,13 @@
    "postagens/2026-12-04-story-8e001448/01.jpg"
   ],
   "legenda": "Story: Garrafa Squeeze TIBA Infinity 1000 ml Preta: R$ 17,50 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 233
+  "num": 233,
+  "ig_id": "18081377378725699",
+  "publicado_em": "2026-12-04 18:31"
  },
  {
   "id": "2026-12-05-reel-natal-estoque",
