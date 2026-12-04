@@ -1,16 +1,25 @@
 {
- "atualizado": "2026-12-02 20:11",
+ "atualizado": "2026-12-03 21:11",
  "areas": [
   {
    "nome": "OFERTAS",
    "stories": [
     {
-     "id": "2026-12-03-story-site",
-     "data": "2026-12-03",
+     "id": "2026-12-06-story-site",
+     "data": "2026-12-06",
      "hora": "18:30",
      "tema": "preço com data de conferência",
      "status": "agendado",
      "publicado_em": null,
+     "img": "postagens/2026-12-06-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-03-story-site",
+     "data": "2026-12-03",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "publicado",
+     "publicado_em": "2026-12-03 18:31",
      "img": "postagens/2026-12-03-story-site/01.jpg"
     },
     {
@@ -167,8 +176,8 @@
      "data": "2026-12-03",
      "hora": "07:30",
      "tema": "Carregador de Parede Rápido Tipo C Baseus",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-03 07:31",
      "img": "postagens/2026-12-03-story-f101c696/01.jpg"
     },
     {
@@ -1050,8 +1059,8 @@
      "data": "2026-12-03",
      "hora": "11:30",
      "tema": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 unidades d",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-03 11:31",
      "img": "postagens/2026-12-03-story-ba4554ba/01.jpg"
     },
     {
@@ -1275,6 +1284,24 @@
   {
    "nome": "COZINHA",
    "stories": [
+    {
+     "id": "2026-12-06-story-ce46f4cc",
+     "data": "2026-12-06",
+     "hora": "11:30",
+     "tema": "Garrafa Térmica MODUS 1,7 L Aço Inox com Canudo",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-06-story-ce46f4cc/01.jpg"
+    },
+    {
+     "id": "2026-12-05-story-5decfec6",
+     "data": "2026-12-05",
+     "hora": "18:30",
+     "tema": "Kit 4 Potes Herméticos Electrolux com Vedação de Silicone",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-05-story-5decfec6/01.jpg"
+    },
     {
      "id": "2026-12-04-story-5de24db0",
      "data": "2026-12-04",
@@ -1533,6 +1560,15 @@
      "img": "postagens/2026-12-06-story-dce4ccf5/01.jpg"
     },
     {
+     "id": "2026-12-05-story-fbd5debb",
+     "data": "2026-12-05",
+     "hora": "11:30",
+     "tema": "Árvore de Natal Grande Pinheiro Luxo 1,80 m com 750 Galhos",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-05-story-fbd5debb/01.jpg"
+    },
+    {
      "id": "2026-12-05-story-d9eda127",
      "data": "2026-12-05",
      "hora": "08:45",
@@ -1555,8 +1591,8 @@
      "data": "2026-12-03",
      "hora": "08:45",
      "tema": "Tramontina Trena com Fita de Aço 5 Metros",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-03 08:51",
      "img": "postagens/2026-12-03-story-15813dd2/01.jpg"
     },
     {
