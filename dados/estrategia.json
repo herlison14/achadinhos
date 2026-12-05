@@ -1,105 +1,113 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-05",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "carrossel",
    "posts": 18,
-   "alcance_medio": 16.7,
-   "views_medio": 58.9,
-   "nota_media": 17.8,
+   "alcance_medio": 17.4,
+   "views_medio": 61.1,
+   "nota_media": 18.7,
    "confiavel": true
   },
   {
    "nome": "reel",
    "posts": 12,
-   "alcance_medio": 16.2,
+   "alcance_medio": 16.5,
    "views_medio": 31.5,
-   "nota_media": 17.5,
+   "nota_media": 18.0,
    "confiavel": true
   }
  ],
  "por_objetivo": [
   {
    "nome": "produto",
-   "posts": 6,
+   "posts": 7,
    "alcance_medio": 19.3,
-   "views_medio": 66.2,
+   "views_medio": 67.1,
    "nota_media": 20.0,
    "confiavel": true
   },
   {
    "nome": "compartilhar",
    "posts": 9,
-   "alcance_medio": 18.1,
-   "views_medio": 35.8,
-   "nota_media": 19.7,
-   "confiavel": true
-  },
-  {
-   "nome": "enviar",
-   "posts": 3,
-   "alcance_medio": 16.0,
-   "views_medio": 57.3,
-   "nota_media": 18.7,
-   "confiavel": true
-  },
-  {
-   "nome": "visita",
-   "posts": 3,
-   "alcance_medio": 16.3,
-   "views_medio": 54.7,
-   "nota_media": 17.0,
+   "alcance_medio": 17.3,
+   "views_medio": 33.6,
+   "nota_media": 19.1,
    "confiavel": true
   },
   {
    "nome": "comentar",
    "posts": 3,
-   "alcance_medio": 14.7,
-   "views_medio": 53.3,
-   "nota_media": 16.0,
+   "alcance_medio": 16.7,
+   "views_medio": 57.7,
+   "nota_media": 18.0,
    "confiavel": true
   },
   {
    "nome": "salvar",
-   "posts": 6,
-   "alcance_medio": 12.7,
-   "views_medio": 37.3,
-   "nota_media": 13.2,
+   "posts": 7,
+   "alcance_medio": 13.9,
+   "views_medio": 41.0,
+   "nota_media": 14.4,
    "confiavel": true
+  },
+  {
+   "nome": "enviar",
+   "posts": 2,
+   "alcance_medio": 19.0,
+   "views_medio": 65.0,
+   "nota_media": 23.5,
+   "confiavel": false
+  },
+  {
+   "nome": "visita",
+   "posts": 2,
+   "alcance_medio": 18.0,
+   "views_medio": 58.0,
+   "nota_media": 19.5,
+   "confiavel": false
   }
  ],
  "por_hora": [
   {
-   "nome": "20:00",
-   "posts": 12,
-   "alcance_medio": 16.2,
-   "views_medio": 31.5,
-   "nota_media": 17.5,
+   "nome": "17:30",
+   "posts": 3,
+   "alcance_medio": 15.3,
+   "views_medio": 54.3,
+   "nota_media": 18.3,
    "confiavel": true
   },
   {
-   "nome": "14:30",
-   "posts": 4,
-   "alcance_medio": 14.8,
-   "views_medio": 59.0,
-   "nota_media": 16.0,
+   "nome": "20:00",
+   "posts": 12,
+   "alcance_medio": 16.5,
+   "views_medio": 31.5,
+   "nota_media": 18.0,
    "confiavel": true
   },
   {
    "nome": "10:30",
-   "posts": 4,
-   "alcance_medio": 15.5,
-   "views_medio": 52.8,
-   "nota_media": 15.8,
+   "posts": 3,
+   "alcance_medio": 17.3,
+   "views_medio": 57.0,
+   "nota_media": 17.7,
+   "confiavel": true
+  },
+  {
+   "nome": "14:30",
+   "posts": 3,
+   "alcance_medio": 15.3,
+   "views_medio": 61.3,
+   "nota_media": 17.0,
    "confiavel": true
   },
   {
    "nome": "09:00",
    "posts": 1,
-   "alcance_medio": 26.0,
-   "views_medio": 80.0,
-   "nota_media": 27.0,
+   "alcance_medio": 27.0,
+   "views_medio": 85.0,
+   "nota_media": 29.0,
    "confiavel": false
   },
   {
@@ -119,42 +127,34 @@
    "confiavel": false
   },
   {
-   "nome": "17:30",
+   "nome": "21:00",
    "posts": 2,
-   "alcance_medio": 15.5,
-   "views_medio": 54.5,
-   "nota_media": 19.5,
+   "alcance_medio": 17.5,
+   "views_medio": 56.0,
+   "nota_media": 19.0,
    "confiavel": false
   },
   {
    "nome": "08:00",
    "posts": 1,
-   "alcance_medio": 17.0,
-   "views_medio": 72.0,
-   "nota_media": 18.0,
-   "confiavel": false
-  },
-  {
-   "nome": "21:00",
-   "posts": 2,
-   "alcance_medio": 16.5,
-   "views_medio": 54.0,
-   "nota_media": 17.5,
+   "alcance_medio": 18.0,
+   "views_medio": 77.0,
+   "nota_media": 19.0,
    "confiavel": false
   },
   {
    "nome": "12:00",
    "posts": 1,
-   "alcance_medio": 16.0,
-   "views_medio": 59.0,
-   "nota_media": 17.0,
+   "alcance_medio": 17.0,
+   "views_medio": 61.0,
+   "nota_media": 18.0,
    "confiavel": false
   },
   {
    "nome": "12:30",
-   "posts": 1,
+   "posts": 2,
    "alcance_medio": 16.0,
-   "views_medio": 59.0,
+   "views_medio": 60.0,
    "nota_media": 16.0,
    "confiavel": false
   }
@@ -165,52 +165,52 @@
    "formato": "reel",
    "objetivo": "compartilhar",
    "hora": "20:00",
-   "alcance": 30,
-   "nota": 33
-  },
-  {
-   "id": "2026-11-24-5-havaianas-pra-j-usar",
-   "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "09:00",
-   "alcance": 26,
-   "nota": 27
-  },
-  {
-   "id": "2026-11-29-natal-monte-lista-por-categoria",
-   "formato": "carrossel",
-   "objetivo": "visita",
-   "hora": "21:00",
-   "alcance": 22,
-   "nota": 24
+   "alcance": 31,
+   "nota": 34
   },
   {
    "id": "2026-12-03-amigo-secreto-combine-com-o-grupo",
    "formato": "carrossel",
    "objetivo": "enviar",
    "hora": "17:30",
-   "alcance": 14,
-   "nota": 22
+   "alcance": 21,
+   "nota": 30
   },
   {
-   "id": "2026-11-22-beleza-amazon",
+   "id": "2026-11-24-5-havaianas-pra-j-usar",
    "formato": "carrossel",
    "objetivo": "produto",
-   "hora": "16:00",
-   "alcance": 21,
+   "hora": "09:00",
+   "alcance": 27,
+   "nota": 29
+  },
+  {
+   "id": "2026-11-29-natal-monte-lista-por-categoria",
+   "formato": "carrossel",
+   "objetivo": "visita",
+   "hora": "21:00",
+   "alcance": 24,
+   "nota": 27
+  },
+  {
+   "id": "2026-12-02-natal-qual-categoria-primeiro",
+   "formato": "carrossel",
+   "objetivo": "comentar",
+   "hora": "10:30",
+   "alcance": 22,
    "nota": 22
   }
  ],
  "seguidores": {
-  "hoje": 492,
-  "ontem": 490,
+  "hoje": 494,
+  "ontem": 492,
   "variacao_dia": 2,
   "variacao_7_dias": 54
  },
  "dicas": [
-  "Melhor formato até agora: carrossel (nota média 17.8 em 18 posts).",
-  "Melhor objetivo até agora: produto (nota média 20.0 em 6 posts).",
-  "Melhor horário até agora: 20:00 (nota média 17.5 em 12 posts)."
+  "Melhor formato até agora: carrossel (nota média 18.7 em 18 posts).",
+  "Melhor objetivo até agora: produto (nota média 20.0 em 7 posts).",
+  "Melhor horário até agora: 17:30 (nota média 18.3 em 3 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }

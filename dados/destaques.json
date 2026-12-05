@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03 23:24",
+ "atualizado": "2026-12-05 06:38",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -167,8 +167,8 @@
      "data": "2026-12-04",
      "hora": "07:30",
      "tema": "Mouse sem fio Logitech M170 com receptor USB",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-04 07:31",
      "img": "postagens/2026-12-04-story-603f1c0a/01.jpg"
     },
     {
@@ -325,8 +325,8 @@
      "data": "2026-12-04",
      "hora": "18:30",
      "tema": "Garrafa Squeeze TIBA Infinity 1000 ml Preta",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-04 18:31",
      "img": "postagens/2026-12-04-story-8e001448/01.jpg"
     },
     {
@@ -1307,8 +1307,8 @@
      "data": "2026-12-04",
      "hora": "11:30",
      "tema": "Organizador de tampas de panela com 7 divisórias",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-04 11:31",
      "img": "postagens/2026-12-04-story-5de24db0/01.jpg"
     },
     {
@@ -1582,8 +1582,8 @@
      "data": "2026-12-04",
      "hora": "08:45",
      "tema": "Ferro de passar a vapor Electrolux Efficient ESI10",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-04 08:51",
      "img": "postagens/2026-12-04-story-8dd478f3/01.jpg"
     },
     {
