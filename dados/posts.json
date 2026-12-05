@@ -7890,11 +7890,13 @@
    "postagens/2026-12-05-story-fbd5debb/01.jpg"
   ],
   "legenda": "Story: Árvore de Natal Grande Pinheiro Luxo 1,80 m com 750 Galhos: R$ 213,89 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 234
+  "num": 234,
+  "ig_id": "18103117829423370",
+  "publicado_em": "2026-12-05 11:31"
  },
  {
   "id": "2026-12-05-story-5decfec6",
