@@ -7915,11 +7915,13 @@
    "postagens/2026-12-05-story-5decfec6/01.jpg"
   ],
   "legenda": "Story: Kit 4 Potes Herméticos Electrolux com Vedação de Silicone: R$ 53,90 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 235
+  "num": 235,
+  "ig_id": "17897146962654059",
+  "publicado_em": "2026-12-05 18:31"
  },
  {
   "id": "2026-12-06-story-ce46f4cc",
