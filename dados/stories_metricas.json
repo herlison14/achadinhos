@@ -3247,19 +3247,19 @@
     "603f1c0a"
    ],
    "tema": "Story: Mouse sem fio Logitech M170 com receptor USB",
-   "lido_em": "2026-12-04 21:15",
-   "horas_no_ar": 13.7,
-   "views": 11,
-   "reach": 9,
+   "lido_em": "2026-12-05 05:30",
+   "horas_no_ar": 22.0,
+   "views": 12,
+   "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 2,
    "navegacao": {
-    "tap_forward": 6,
+    "swipe_forward": 1,
     "tap_exit": 3,
-    "swipe_forward": 1
+    "tap_forward": 7
    }
   },
   "2026-12-04-story-8dd478f3": {
@@ -3271,19 +3271,19 @@
     "8dd478f3"
    ],
    "tema": "Story: Ferro de passar a vapor Electrolux Efficient ESI10",
-   "lido_em": "2026-12-04 21:15",
-   "horas_no_ar": 12.4,
-   "views": 9,
-   "reach": 9,
+   "lido_em": "2026-12-05 05:30",
+   "horas_no_ar": 20.7,
+   "views": 10,
+   "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 2,
    "navegacao": {
-    "tap_forward": 7,
+    "tap_exit": 1,
     "swipe_forward": 1,
-    "tap_exit": 1
+    "tap_forward": 8
    }
   },
   "2026-12-04-story-5de24db0": {
@@ -3295,17 +3295,17 @@
     "5de24db0"
    ],
    "tema": "Story: Organizador de tampas de panela com 7 divisórias",
-   "lido_em": "2026-12-04 21:15",
-   "horas_no_ar": 9.7,
-   "views": 8,
-   "reach": 7,
+   "lido_em": "2026-12-05 05:30",
+   "horas_no_ar": 18.0,
+   "views": 10,
+   "reach": 8,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 2,
    "navegacao": {
-    "tap_forward": 7
+    "tap_forward": 8
    }
   },
   "2026-12-04-story-8e001448": {
@@ -3317,23 +3317,23 @@
     "8e001448"
    ],
    "tema": "Story: Garrafa Squeeze TIBA Infinity 1000 ml Preta",
-   "lido_em": "2026-12-04 21:15",
-   "horas_no_ar": 2.7,
-   "views": 6,
-   "reach": 5,
+   "lido_em": "2026-12-05 05:30",
+   "horas_no_ar": 11.0,
+   "views": 8,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 4
+    "tap_forward": 6
    }
   }
  },
- "atualizado": "2026-12-04 21:15",
+ "atualizado": "2026-12-05 05:30",
  "resumo": {
-  "stories_com_leitura_final": 113,
+  "stories_com_leitura_final": 116,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3514,28 +3514,38 @@
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 25.0
+   },
+   {
+    "nome": "2026-12-04",
+    "stories": 3,
+    "views_medio": 10.7,
+    "alcance_medio": 9.3,
+    "views_total": 32,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 18.2
    }
   ],
   "por_hora": [
    {
     "nome": "07:30",
-    "stories": 10,
-    "views_medio": 16.3,
-    "alcance_medio": 12.2,
-    "views_total": 163,
+    "stories": 11,
+    "views_medio": 15.9,
+    "alcance_medio": 12.0,
+    "views_total": 175,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.1
+    "saidas_pct": 11.3
    },
    {
     "nome": "08:45",
-    "stories": 12,
-    "views_medio": 13.3,
+    "stories": 13,
+    "views_medio": 13.1,
     "alcance_medio": 10.0,
-    "views_total": 160,
+    "views_total": 170,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 11.5
+    "saidas_pct": 11.4
    },
    {
     "nome": "09:30",
@@ -3559,10 +3569,10 @@
    },
    {
     "nome": "11:30",
-    "stories": 17,
-    "views_medio": 12.1,
-    "alcance_medio": 9.9,
-    "views_total": 205,
+    "stories": 18,
+    "views_medio": 11.9,
+    "alcance_medio": 9.8,
+    "views_total": 215,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.6
@@ -3651,10 +3661,10 @@
    },
    {
     "nome": "COZINHA",
-    "stories": 12,
-    "views_medio": 17.5,
-    "alcance_medio": 11.9,
-    "views_total": 210,
+    "stories": 13,
+    "views_medio": 16.9,
+    "alcance_medio": 11.6,
+    "views_total": 220,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.4
@@ -3671,23 +3681,23 @@
    },
    {
     "nome": "CASA",
-    "stories": 9,
-    "views_medio": 16.4,
-    "alcance_medio": 11.2,
-    "views_total": 148,
+    "stories": 10,
+    "views_medio": 15.8,
+    "alcance_medio": 11.1,
+    "views_total": 158,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 8.7
+    "saidas_pct": 8.8
    },
    {
     "nome": "TECH",
-    "stories": 8,
+    "stories": 9,
     "views_medio": 12.4,
-    "alcance_medio": 8.9,
-    "views_total": 87,
+    "alcance_medio": 9.0,
+    "views_total": 99,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 6.2
+    "saidas_pct": 11.4
    },
    {
     "nome": "MODA",
@@ -3713,13 +3723,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 107,
+    "stories": 110,
     "views_medio": 13.6,
     "alcance_medio": 10.4,
-    "views_total": 1405,
+    "views_total": 1437,
     "respostas": 0,
     "visitas_perfil": 5,
-    "saidas_pct": 9.5
+    "saidas_pct": 9.7
    },
    {
     "nome": "sem_preco",
