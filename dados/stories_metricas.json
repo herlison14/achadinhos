@@ -3317,8 +3317,8 @@
     "8e001448"
    ],
    "tema": "Story: Garrafa Squeeze TIBA Infinity 1000 ml Preta",
-   "lido_em": "2026-12-05 14:31",
-   "horas_no_ar": 20.0,
+   "lido_em": "2026-12-05 20:29",
+   "horas_no_ar": 24,
    "views": 11,
    "reach": 9,
    "replies": 0,
@@ -3340,17 +3340,18 @@
     "aa0401d5"
    ],
    "tema": "Story: Pantene Pro-V Science Molecular Bond Repair Shampoo 510 ml",
-   "lido_em": "2026-12-05 14:31",
-   "horas_no_ar": 7.0,
-   "views": 7,
-   "reach": 5,
+   "lido_em": "2026-12-05 20:29",
+   "horas_no_ar": 13.0,
+   "views": 10,
+   "reach": 7,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 5
+    "tap_forward": 8,
+    "tap_exit": 1
    }
   },
   "2026-12-05-story-d9eda127": {
@@ -3362,16 +3363,20 @@
     "d9eda127"
    ],
    "tema": "Story: Ferro de passar a vapor Black+Decker FX1050",
-   "lido_em": "2026-12-05 14:31",
-   "horas_no_ar": 5.7,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-05 20:29",
+   "horas_no_ar": 11.6,
+   "views": 7,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_exit": 1,
+    "tap_forward": 5,
+    "tap_back": 1
+   }
   },
   "2026-12-05-story-fbd5debb": {
    "publicado_em": "2026-12-05 11:31",
@@ -3382,8 +3387,28 @@
     "fbd5debb"
    ],
    "tema": "Story: Árvore de Natal Grande Pinheiro Luxo 1,80 m com 750 Galhos",
-   "lido_em": "2026-12-05 14:31",
-   "horas_no_ar": 3.0,
+   "lido_em": "2026-12-05 20:29",
+   "horas_no_ar": 9.0,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
+  },
+  "2026-12-05-story-5decfec6": {
+   "publicado_em": "2026-12-05 18:31",
+   "hora": "18:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "5decfec6"
+   ],
+   "tema": "Story: Kit 4 Potes Herméticos Electrolux com Vedação de Silicone",
+   "lido_em": "2026-12-05 20:29",
+   "horas_no_ar": 2.0,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -3394,7 +3419,7 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-12-05 14:31",
+ "atualizado": "2026-12-05 20:29",
  "resumo": {
   "stories_com_leitura_final": 117,
   "por_dia": [
