@@ -6900,11 +6900,13 @@
    "postagens/2026-12-05-story-aa0401d5/01.jpg"
   ],
   "legenda": "Story: Pantene Pro-V Science Molecular Bond Repair Shampoo 510 ml: R$ 33,48 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 209
+  "num": 209,
+  "ig_id": "18125301655947687",
+  "publicado_em": "2026-12-05 07:31"
  },
  {
   "id": "2026-12-05-story-d9eda127",
