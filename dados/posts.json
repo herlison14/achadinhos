@@ -6922,11 +6922,13 @@
    "postagens/2026-12-05-story-d9eda127/01.jpg"
   ],
   "legenda": "Story: Ferro de passar a vapor Black+Decker FX1050: R$ 79,00 (conferido em 03/12/2026) — antes R$ 89,00, queda de 11% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 210
+  "num": 210,
+  "ig_id": "17914101003604818",
+  "publicado_em": "2026-12-05 08:51"
  },
  {
   "id": "2026-12-06-story-60c6c3c2",
