@@ -3387,19 +3387,19 @@
     "fbd5debb"
    ],
    "tema": "Story: Árvore de Natal Grande Pinheiro Luxo 1,80 m com 750 Galhos",
-   "lido_em": "2026-12-06 01:19",
-   "horas_no_ar": 13.8,
-   "views": 7,
-   "reach": 6,
+   "lido_em": "2026-12-06 10:59",
+   "horas_no_ar": 23.5,
+   "views": 10,
+   "reach": 8,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "navegacao": {
-    "tap_exit": 2,
+    "tap_forward": 7,
     "tap_back": 1,
-    "tap_forward": 4
+    "tap_exit": 2
    }
   },
   "2026-12-05-story-5decfec6": {
@@ -3411,24 +3411,64 @@
     "5decfec6"
    ],
    "tema": "Story: Kit 4 Potes Herméticos Electrolux com Vedação de Silicone",
-   "lido_em": "2026-12-06 01:19",
-   "horas_no_ar": 6.8,
-   "views": 5,
-   "reach": 5,
+   "lido_em": "2026-12-06 10:59",
+   "horas_no_ar": 16.5,
+   "views": 9,
+   "reach": 8,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
     "tap_exit": 1,
-    "tap_forward": 4
+    "tap_forward": 8
    }
+  },
+  "2026-12-06-story-60c6c3c2": {
+   "publicado_em": "2026-12-06 07:31",
+   "hora": "07:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "60c6c3c2"
+   ],
+   "tema": "Story: SKIN1004 Madagascar Centella Kit de Viagem",
+   "lido_em": "2026-12-06 10:59",
+   "horas_no_ar": 3.5,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
+  },
+  "2026-12-06-story-dce4ccf5": {
+   "publicado_em": "2026-12-06 08:51",
+   "hora": "08:45",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "dce4ccf5"
+   ],
+   "tema": "Story: Kit chaves com catraca reversível e soquetes, 46 peças e mal",
+   "lido_em": "2026-12-06 10:59",
+   "horas_no_ar": 2.1,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-06 01:19",
+ "atualizado": "2026-12-06 10:59",
  "resumo": {
-  "stories_com_leitura_final": 117,
+  "stories_com_leitura_final": 118,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3619,6 +3659,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 15.2
+   },
+   {
+    "nome": "2026-12-05",
+    "stories": 1,
+    "views_medio": 10.0,
+    "alcance_medio": 8.0,
+    "views_total": 10,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 20.0
    }
   ],
   "por_hora": [
@@ -3664,13 +3714,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 18,
-    "views_medio": 11.9,
-    "alcance_medio": 9.8,
-    "views_total": 215,
+    "stories": 19,
+    "views_medio": 11.8,
+    "alcance_medio": 9.7,
+    "views_total": 225,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 9.6
+    "saidas_pct": 10.5
    },
    {
     "nome": "13:15",
@@ -3776,13 +3826,13 @@
    },
    {
     "nome": "CASA",
-    "stories": 10,
-    "views_medio": 15.8,
-    "alcance_medio": 11.1,
-    "views_total": 158,
+    "stories": 11,
+    "views_medio": 15.3,
+    "alcance_medio": 10.8,
+    "views_total": 168,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 8.8
+    "saidas_pct": 9.7
    },
    {
     "nome": "TECH",
@@ -3818,13 +3868,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 111,
+    "stories": 112,
     "views_medio": 13.5,
     "alcance_medio": 10.4,
-    "views_total": 1448,
+    "views_total": 1458,
     "respostas": 0,
     "visitas_perfil": 5,
-    "saidas_pct": 9.7
+    "saidas_pct": 9.8
    },
    {
     "nome": "sem_preco",
