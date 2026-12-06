@@ -3411,8 +3411,8 @@
     "5decfec6"
    ],
    "tema": "Story: Kit 4 Potes Herméticos Electrolux com Vedação de Silicone",
-   "lido_em": "2026-12-06 10:59",
-   "horas_no_ar": 16.5,
+   "lido_em": "2026-12-06 19:06",
+   "horas_no_ar": 24,
    "views": 9,
    "reach": 8,
    "replies": 0,
@@ -3434,16 +3434,18 @@
     "60c6c3c2"
    ],
    "tema": "Story: SKIN1004 Madagascar Centella Kit de Viagem",
-   "lido_em": "2026-12-06 10:59",
-   "horas_no_ar": 3.5,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-06 19:06",
+   "horas_no_ar": 11.6,
+   "views": 13,
+   "reach": 12,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 12
+   }
   },
   "2026-12-06-story-dce4ccf5": {
    "publicado_em": "2026-12-06 08:51",
@@ -3454,8 +3456,51 @@
     "dce4ccf5"
    ],
    "tema": "Story: Kit chaves com catraca reversível e soquetes, 46 peças e mal",
-   "lido_em": "2026-12-06 10:59",
-   "horas_no_ar": 2.1,
+   "lido_em": "2026-12-06 19:06",
+   "horas_no_ar": 10.3,
+   "views": 13,
+   "reach": 12,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 12
+   }
+  },
+  "2026-12-06-story-ce46f4cc": {
+   "publicado_em": "2026-12-06 11:31",
+   "hora": "11:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "ce46f4cc"
+   ],
+   "tema": "Story: Garrafa Térmica MODUS 1,7 L Aço Inox com Canudo",
+   "lido_em": "2026-12-06 19:06",
+   "horas_no_ar": 7.6,
+   "views": 12,
+   "reach": 11,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 10,
+    "tap_exit": 2
+   }
+  },
+  "2026-12-06-story-site": {
+   "publicado_em": "2026-12-06 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-06 19:06",
+   "horas_no_ar": 0.6,
    "views": "menos de 5",
    "reach": "menos de 5",
    "replies": "menos de 5",
@@ -3466,9 +3511,9 @@
    "navegacao": null
   }
  },
- "atualizado": "2026-12-06 10:59",
+ "atualizado": "2026-12-06 19:06",
  "resumo": {
-  "stories_com_leitura_final": 118,
+  "stories_com_leitura_final": 119,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3662,13 +3707,13 @@
    },
    {
     "nome": "2026-12-05",
-    "stories": 1,
-    "views_medio": 10.0,
+    "stories": 2,
+    "views_medio": 9.5,
     "alcance_medio": 8.0,
-    "views_total": 10,
+    "views_total": 19,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 20.0
+    "saidas_pct": 15.8
    }
   ],
   "por_hora": [
@@ -3754,13 +3799,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 12,
-    "views_medio": 11.9,
-    "alcance_medio": 9.3,
-    "views_total": 131,
+    "stories": 13,
+    "views_medio": 11.7,
+    "alcance_medio": 9.2,
+    "views_total": 140,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 8.2
+    "saidas_pct": 8.5
    },
    {
     "nome": "20:15",
@@ -3805,16 +3850,6 @@
     "saidas_pct": 7.6
    },
    {
-    "nome": "COZINHA",
-    "stories": 13,
-    "views_medio": 16.9,
-    "alcance_medio": 11.6,
-    "views_total": 220,
-    "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 9.4
-   },
-   {
     "nome": "BELEZA",
     "stories": 17,
     "views_medio": 16.8,
@@ -3823,6 +3858,16 @@
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.6
+   },
+   {
+    "nome": "COZINHA",
+    "stories": 14,
+    "views_medio": 16.4,
+    "alcance_medio": 11.4,
+    "views_total": 229,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 9.5
    },
    {
     "nome": "CASA",
@@ -3868,10 +3913,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 112,
+    "stories": 113,
     "views_medio": 13.5,
-    "alcance_medio": 10.4,
-    "views_total": 1458,
+    "alcance_medio": 10.3,
+    "views_total": 1467,
     "respostas": 0,
     "visitas_perfil": 5,
     "saidas_pct": 9.8
