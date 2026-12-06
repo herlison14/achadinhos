@@ -6944,11 +6944,13 @@
    "postagens/2026-12-06-story-60c6c3c2/01.jpg"
   ],
   "legenda": "Story: SKIN1004 Madagascar Centella Kit de Viagem: R$ 248,89 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 211
+  "num": 211,
+  "ig_id": "18037232786910871",
+  "publicado_em": "2026-12-06 07:31"
  },
  {
   "id": "2026-12-06-story-dce4ccf5",
