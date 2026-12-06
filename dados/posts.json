@@ -6966,11 +6966,13 @@
    "postagens/2026-12-06-story-dce4ccf5/01.jpg"
   ],
   "legenda": "Story: Kit chaves com catraca reversível e soquetes, 46 peças e maleta: R$ 23,49 (conferido em 03/12/2026) — antes R$ 32,99, queda de 29% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 212
+  "num": 212,
+  "ig_id": "17963048706016327",
+  "publicado_em": "2026-12-06 08:51"
  },
  {
   "id": "2026-12-06-reel-natal-amigo-secreto",
