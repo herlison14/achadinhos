@@ -7966,10 +7966,12 @@
    "postagens/2026-12-06-story-site/01.jpg"
   ],
   "legenda": "Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": true,
-  "area": "OFERTAS"
+  "area": "OFERTAS",
+  "ig_id": "18122810611787697",
+  "publicado_em": "2026-12-06 18:31"
  },
  {
   "id": "2026-12-04-achadinhos-da-semana",
