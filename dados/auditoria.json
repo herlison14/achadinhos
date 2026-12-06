@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-05 19:47",
+ "gerado": "2026-12-06 07:48",
  "contagem": {
-  "MEDIO": 17,
+  "MEDIO": 18,
   "ALTO": 5,
   "INFO": 3
  },
@@ -10,6 +10,12 @@
    "nivel": "MEDIO",
    "area": "publicação",
    "texto": "sem Story em 2026-12-07 às 18:30",
+   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "sem Story em 2026-12-08 às 11:30, 18:30",
    "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
   },
   {
@@ -39,19 +45,19 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "447 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "457 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "12 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "18 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "29 itens já fora do site (mais de 30 dias)",
+   "texto": "32 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -135,25 +141,25 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-05 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-12-06 sem post de produto",
    "acao": "completar a programação"
   },
   {
    "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-12-07 sem post de produto, Reel",
+   "texto": "2026-12-07 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-08 sem post de produto",
    "acao": "completar a programação"
   },
   {
    "nivel": "ALTO",
    "area": "robôs",
-   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 2 vez(es) nas últimas 26 h",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
    "acao": "abrir o log da execução"
   }
  ]
