@@ -7946,11 +7946,13 @@
    "postagens/2026-12-06-story-ce46f4cc/01.jpg"
   ],
   "legenda": "Story: Garrafa Térmica MODUS 1,7 L Aço Inox com Canudo: R$ 94,05 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 236
+  "num": 236,
+  "ig_id": "17954940276306159",
+  "publicado_em": "2026-12-06 11:31"
  },
  {
   "id": "2026-12-06-story-site",
