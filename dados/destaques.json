@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05 06:38",
+ "atualizado": "2026-12-06 06:17",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -1037,6 +1037,15 @@
    "nome": "BELEZA",
    "stories": [
     {
+     "id": "2026-12-07-story-ccac0f35",
+     "data": "2026-12-07",
+     "hora": "11:30",
+     "tema": "Kit Spa para os Pés Granado Pink",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-07-story-ccac0f35/01.jpg"
+    },
+    {
      "id": "2026-12-06-story-60c6c3c2",
      "data": "2026-12-06",
      "hora": "07:30",
@@ -1050,8 +1059,8 @@
      "data": "2026-12-05",
      "hora": "07:30",
      "tema": "Pantene Pro-V Science Molecular Bond Repair Shampoo 510 ml",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-05 07:31",
      "img": "postagens/2026-12-05-story-aa0401d5/01.jpg"
     },
     {
@@ -1298,8 +1307,8 @@
      "data": "2026-12-05",
      "hora": "18:30",
      "tema": "Kit 4 Potes Herméticos Electrolux com Vedação de Silicone",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-05 18:31",
      "img": "postagens/2026-12-05-story-5decfec6/01.jpg"
     },
     {
@@ -1564,8 +1573,8 @@
      "data": "2026-12-05",
      "hora": "11:30",
      "tema": "Árvore de Natal Grande Pinheiro Luxo 1,80 m com 750 Galhos",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-05 11:31",
      "img": "postagens/2026-12-05-story-fbd5debb/01.jpg"
     },
     {
@@ -1573,8 +1582,8 @@
      "data": "2026-12-05",
      "hora": "08:45",
      "tema": "Ferro de passar a vapor Black+Decker FX1050",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-05 08:51",
      "img": "postagens/2026-12-05-story-d9eda127/01.jpg"
     },
     {
