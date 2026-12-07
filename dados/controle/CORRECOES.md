@@ -48,7 +48,7 @@ correção nova, escreva aqui: a tarefa lê o arquivo inteiro antes de agir.
 | `rejected`/`non-fast-forward`/`cannot lock ref` no push, `Connection reset`, `timed out`, HTTP 5xx, `rate limit`, runner cancelado | Reexecutar só os jobs que falharam, uma vez: `gh api -X POST repos/herlison14/achadinhos/actions/runs/<id>/rerun-failed-jobs`. |
 | Fluxo "Instagram (métricas dos Stories)" sem rodar há mais de 6 h (o GitHub pula execuções agendadas; recorrente desde 17/11/2026) | Disparar uma vez à mão: `gh api -X POST repos/herlison14/achadinhos/actions/workflows/stories-metricas.yml/dispatches -f ref=main`, conferir após 2 min e registrar. Não conta como problema recorrente para push (já tem conserto definitivo: cron de hora em hora no minuto 47, desde 26/11/2026); só avisar se passar de 12 h ou o disparo falhar. |
 | Erro de código Python (Traceback) | Não muda código sozinho: avisar com arquivo, linha e a causa. |
-| `SINCRONIA` falhou | Rodar `python3 -I tools/sincronia.py` local; corrigir só o que estiver nas tabelas 2 e 3; o resto avisar. |
+| `SINCRONIA` falhou | Rodar `python3 -I tools/sincronia.py` local; corrigir só o que estiver nas tabelas 2 e 3; o resto avisar. Desde 07/12/2026: item com 30+ dias sem conferência fora da página é AVISO (regra do build), não erro; e o fluxo adiciona `ig/ lojas/ ofertas/ sitemap.xml` antes do `pull --rebase`. Se voltar a falhar por um desses dois motivos, é regressão: avisar. |
 
 ### 5. Canais (Telegram e WhatsApp)
 | Sintoma | Correção automática |
@@ -61,6 +61,12 @@ correção nova, escreva aqui: a tarefa lê o arquivo inteiro antes de agir.
 ### 6. Calendário e catálogo
 Dia sem post de produto, itens sem conferência, loja sem conferência: **só avisar** (precisa do Chrome
 dele para conferir preço). Sugerir qual loja/área conferir primeiro.
+
+**Aviso antecipado (07/12/2026, aprovado pelo Herlison):** se a última conferência de preço
+(maior `conferido` em `dados/itens.json`) tiver 3 dias ou mais, mandar push já na execução das 13:52,
+mesmo sem outra correção ("Conferência parada há N dias: ligue o Chrome para as 11:07"). Motivo: no 4º dia
+os Stories começam a ficar sem item (precisam de conferência há ≤ 3 dias) e, no 8º, o pré-voo bloqueia os
+já agendados. Avisar uma vez por execução, sem repetir se nada mudou desde o último aviso do mesmo dia.
 
 ## Nunca (vale para todos os especialistas)
 Publicar por conta própria; digitar, ler ou gravar senha/token/chave; inventar preço; apagar arquivo ou

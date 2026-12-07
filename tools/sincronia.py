@@ -8,7 +8,7 @@ posts agendados no Instagram (preço da legenda) e itens sem conferência recent
 O painel (/painel/), o canal do Telegram, os textos do WhatsApp e o Instagram leem
 dados/itens.json na hora de rodar; por isso o que importa é a página estar gerada e os
 dados coerentes. Sem dependências."""
-import html, json, os, re, sys
+import datetime, html, json, os, re, sys
 from urllib.parse import urlsplit, parse_qs
 
 
@@ -22,6 +22,7 @@ def loja_awin(href):
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda *p: os.path.join(RAIZ, *p)
+OMITIR_APOS_DIAS = 30   # igual a tools/vigia.py: item sem conferência há mais de N dias sai da página
 
 
 def ler(p, padrao=None):
@@ -87,12 +88,24 @@ def main():
             lis.append((mh.group(1), mp.group(1)))
     na_pag = {h: p for h, p in lis}
     ids_ok = {}
+    hoje = datetime.date.today()
+    presentes, omitidos = 0, 0
     for i in itens:
         h = html.escape(i['href'], quote=True)
         ids_ok[i['id']] = i
         if h not in na_pag and i['href'] not in na_pag:
-            erros.append('fora da página: %s (%s)' % (i['nome'][:40], i['loja']))
+            try:
+                idade = (hoje - datetime.date.fromisoformat(i.get('conferido', ''))).days
+            except ValueError:
+                idade = 0
+            # o build (vigia.py) tira da página, de propósito, o item sem conferência há mais de
+            # OMITIR_APOS_DIAS; com 1 dia de folga porque a página pode ter sido gerada em outra data/fuso
+            if idade >= OMITIR_APOS_DIAS:
+                omitidos += 1
+            else:
+                erros.append('fora da página: %s (%s)' % (i['nome'][:40], i['loja']))
             continue
+        presentes += 1
         pr = na_pag.get(h) or na_pag.get(i['href'])
         if 'R$ ' + i['preco'] not in pr:
             erros.append('preço diferente na página: %s (itens.json R$ %s, página %s)' % (i['nome'][:40], i['preco'], pr))
@@ -101,8 +114,10 @@ def main():
         if h not in hrefs:
             erros.append('na página mas não em itens.json: ' + h[:60])
     m = re.search(r'id="n-of">(\d+)<', pagina)
-    if m and int(m.group(1)) != len(itens):
-        erros.append('contador da página (%s) diferente de itens.json (%d)' % (m.group(1), len(itens)))
+    if m and int(m.group(1)) != presentes:
+        erros.append('contador da página (%s) diferente das ofertas na página (%d de %d em itens.json)' % (m.group(1), presentes, len(itens)))
+    if omitidos:
+        avisos.append('%d item(ns) fora da página por estar(em) há %d+ dias sem conferência (regra do build; reconferir para voltar)' % (omitidos, OMITIR_APOS_DIAS))
 
     # 1b) link de afiliado em todo item (existente ou novo)
     for i in itens:
@@ -152,7 +167,6 @@ def main():
                     avisos.append('legenda do post %s sem o preço atual de %s (R$ %s): atualize antes de agendar' % (p['id'], it['nome'][:30], it['preco']))
 
     # 5) idade da conferência
-    import datetime
     hoje = datetime.date.today()
     velhos = [i for i in itens if (hoje - datetime.date.fromisoformat(i['conferido'])).days > 7]
     if velhos:

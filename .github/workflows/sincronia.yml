@@ -30,12 +30,14 @@ jobs:
         run: |
           git config user.name "sincronia"
           git config user.email "actions@users.noreply.github.com"
-          git add index.html dados/quedas.json
+          # o build também regrava ig/, lojas/, ofertas/ e sitemap.xml; sem adicioná-los o pull --rebase
+          # abaixo recusava ("You have unstaged changes") e o fluxo falhava (28/11 a 06/12/2026)
+          git add index.html dados/quedas.json sitemap.xml ig lojas ofertas
           if git diff --cached --quiet; then
             echo "Página já estava em dia."
           else
             git commit -m "Sincronia: página regenerada a partir de dados/itens.json"
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push origin main
           fi
       - name: Conferir a sincronia entre site, histórico, calendário e Instagram
