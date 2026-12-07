@@ -145,6 +145,18 @@ a{color:var(--roxo)}
 @keyframes rb-cai{0%{opacity:0;translate:0 -3px}15%{opacity:1}75%{opacity:1}100%{opacity:0;translate:0 10px}}
 @keyframes rb-brilha{0%,100%{transform:scale(.6) rotate(0);opacity:.4}17%{transform:scale(1.1) rotate(20deg);opacity:1}35%{transform:scale(.8) rotate(0);opacity:.7}}
 @keyframes rb-pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+#robos .rb-acoes{width:100%;margin-top:6px;text-align:left}
+#robos .rb-sub{font-size:11px;color:var(--mut);margin:8px 0 4px;text-transform:uppercase;letter-spacing:.04em}
+#robos .rb-fila{display:flex;flex-wrap:wrap;gap:6px}
+#robos .rb-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--roxo);font:600 13px/1.2 system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center;flex:1 1 auto}
+#robos .rb-btn:hover{border-color:var(--roxo)}
+#robos .rb-btn:focus-visible{outline:3px solid var(--roxo);outline-offset:2px}
+#robos .rb-claude{background:var(--roxo);border-color:var(--roxo);color:var(--card);width:100%}
+#robos .rb-geral{margin:6px 0 10px}
+#robos .rb-geral .rb-claude{width:auto}
+#robos .rb-txt{width:100%;margin-top:4px;font:12px/1.4 system-ui,sans-serif;color:var(--txt);background:var(--lav);border:1px solid var(--bd);border-radius:10px;padding:8px}
+#robos .rb-aviso{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(92vw,420px);padding:10px 16px;border-radius:12px;background:var(--roxo);color:var(--card);font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:50}
+#robos .rb-aviso[hidden]{display:none}
 @media (prefers-reduced-motion:reduce){#robos *{animation:none!important}}
 </style>
 </head>
@@ -193,11 +205,13 @@ a{color:var(--roxo)}
 <section id="robos" hidden>
   <div class="card rb-topo">
     <h2>Equipe de robôs</h2>
-    <p class="sub" id="rb-sub">Cada slime é um robô do Achadinhos. O humor dele vem dos arquivos reais do projeto (auditoria, calendário, preços, anúncios), nada de enfeite. Toque num slime para ele pular.</p>
+    <p class="sub" id="rb-sub">Cada slime é um robô do Achadinhos. O humor dele vem dos arquivos reais do projeto (auditoria, calendário, preços, anúncios), nada de enfeite. Toque num slime para ele pular. Botões com ↗ abrem a página do GitHub (onde você toca em Run workflow); "Copiar" deixa o comando pronto para colar; o que não der para resolver aqui vai para o Claude com o contexto pronto.</p>
     <div class="rb-resumo" id="rb-resumo"></div>
+    <div class="rb-geral" id="rb-geral"></div>
     <div class="ctl"><button type="button" id="rb-atualizar">Atualizar agora</button><span class="sub" id="rb-hora"></span></div>
   </div>
   <div class="rb-grid" id="rb-grid"></div>
+  <div class="rb-aviso" id="rb-aviso" role="status" aria-live="polite" hidden></div>
 </section>
 
 <section id="controle" hidden>
@@ -879,7 +893,67 @@ function rbMontar(D){
   B.push({id:'respostas',nome:'Respostas',papel:'Responde DMs e comentários com ofertas reais',forma:'quad',cor:'#a3e635',estado:'atencao',
     fala:'No Telegram atendo todo mundo. No Instagram só contas com função no app (Meta em modo desenvolvimento).',
     det:['Liberar para o público depende da Revisão do App da Meta, adiada até ter CNPJ.','Por isso as legendas ainda não pedem "comenta QUERO".'],fonte:'informação fixa do CLAUDE.md (04/11/2026), sem leitura automática'});
+  var AC={
+    publicador:[rbAba('calendario','Ver calendário'),rbGh('instagram.yml','Abrir publicador')],
+    stories:[rbAba('destaques','Ver Stories'),rbGh('stories-metricas.yml','Atualizar leitura')],
+    precos:[rbAba('ofertas','Ver itens sem conferência')],
+    celular:[rbCopia('/teste','Copiar /teste','Cole no bot de controle do Redmi, no Telegram.'),rbCopia('/status','Copiar /status','Cole no bot de controle do Redmi, no Telegram.')],
+    auditor:[rbGh('auditoria.yml','Rodar auditoria'),rbAba('controle','Ver achados')],
+    analista:[rbGh('metricas.yml','Atualizar métricas'),rbAba('instagram','Ver dashboard')],
+    binguinho:[rbLink(RB_REPO+'/blob/main/dados/dreamina/LEIAME.md','Manual do Dreamina')],
+    anuncios:[rbGh('anuncios.yml','Atualizar anúncios')],
+    canais:[rbGh('canal-telegram.yml','Abrir envio ao Telegram')],
+    respostas:[rbLink(RB_REPO+'/blob/main/worker/bot/LEIAME.md','Ver passo a passo')]};
+  var PED={
+    publicador:'Complete o calendário que está faltando (posts de produto e Reels), confira posts bloqueados e me diga o que precisa de mim.',
+    stories:'Preencha os Stories que estão sem agendamento e reconfira os preços que estão vencendo, para os Stories não serem bloqueados.',
+    precos:'Reconfira os preços vencidos, começando pelos itens de posts agendados, e atualize o site. Diga se precisa do meu computador ou do Chrome ligado.',
+    celular:'Vou colar abaixo o resumo por loja do /teste do Redmi. Valide e, se estiver bom, ligue o agendamento do conferidor (07:30 e 17:30).\n\nRESUMO DO /teste:\n(cole aqui)',
+    auditor:'Investigue o que o auditor achou, corrija o que for seguro e me diga o que só eu posso fazer.',
+    analista:'Atualize a leitura de estratégia e sugira a pauta da semana com base nas métricas reais.',
+    binguinho:'Gere o prompt do Dreamina do dia (ideias_video.py prompt) e a legenda do Reel do Binguinho.',
+    anuncios:'Leia o desempenho dos anúncios e diga se vale ajustar. Não mexa em verba sem eu confirmar valor e campanha.',
+    canais:'Confira se o espelho do Telegram e as rodadas do WhatsApp estão em dia e corrija o que faltar.',
+    respostas:'Me diga o que falta para liberar o robô de respostas para todo o público (Revisão do App da Meta) e o próximo passo.'};
+  B.forEach(function(b){b.acoes=AC[b.id]||[];b.pedido=PED[b.id]||'Me ajude a resolver isso.'});
   return B}
+
+var RB_REPO='https://github.com/herlison14/achadinhos';
+function rbGh(arq,r){return {t:'gh',r:r,u:RB_REPO+'/actions/workflows/'+arq}}
+function rbLink(u,r){return {t:'gh',r:r,u:u}}
+function rbAba(n,r){return {t:'aba',r:r,a:n}}
+function rbCopia(x,r,m){return {t:'copia',r:r,x:x,m:m}}
+
+var rbT=0;
+function rbAviso(msg){var e=document.getElementById('rb-aviso');if(!e)return;e.textContent=msg;e.hidden=false;clearTimeout(rbT);rbT=setTimeout(function(){e.hidden=true},5000)}
+function rbCopiar(txt){
+  var p=(navigator.clipboard&&navigator.clipboard.writeText)?navigator.clipboard.writeText(txt):Promise.reject();
+  return p.catch(function(){var t=document.createElement('textarea');t.value=txt;t.setAttribute('readonly','');t.style.cssText='position:fixed;opacity:0;left:-9999px';document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(t);if(!ok)throw new Error('sem cópia')})}
+function rbAgora(){var d=new Date(),z=function(n){return ('0'+n).slice(-2)};return z(d.getDate())+'/'+z(d.getMonth()+1)+'/'+d.getFullYear()+' '+z(d.getHours())+':'+z(d.getMinutes())}
+function rbPrompt(b){
+  var t='Oi, Claude. Vi no painel dos robôs do Achadinhos do Binga ('+rbAgora()+') que o robô «'+b.nome+'» está em «'+RB_ESTADO[b.estado]+'».\n\nO que o painel mostra: '+b.fala+'\n';
+  if(b.det&&b.det.length)t+='\nDetalhes:\n'+b.det.slice(0,5).map(function(x){return '- '+x}).join('\n')+'\n';
+  t+='\nFonte: '+b.fonte+'.\n\nO que eu preciso: '+b.pedido+'\n\nProjeto: repositório herlison14/achadinhos (siga o CLAUDE.md). Se algo só eu puder fazer (Chrome, Redmi, conta da Meta), me diga o passo exato, curto.';
+  return t.length>1500?t.slice(0,1499)+'…':t}
+function rbPromptGeral(B){
+  var l=B.filter(function(b){return b.estado!=='ok'});
+  var t='Oi, Claude. Vi no painel dos robôs do Achadinhos do Binga ('+rbAgora()+') estes robôs fora do normal:\n\n'+l.map(function(b){return '- '+b.nome+' ('+RB_ESTADO[b.estado]+'): '+b.fala}).join('\n')+'\n\nResolva o que der agora, na ordem do que mais atrapalha os posts e as vendas, e me diga só o que depende de mim (Chrome, Redmi, conta da Meta), com o passo exato.\n\nProjeto: repositório herlison14/achadinhos (siga o CLAUDE.md).';
+  return t.length>1500?t.slice(0,1499)+'…':t}
+function rbLinkClaude(txt,rot,cl){
+  var a=rbEl('a','rb-btn '+(cl||'rb-claude'),rot);a.href='https://claude.ai/new?q='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener noreferrer';
+  a.addEventListener('click',function(){rbCopiar(txt).then(function(){rbAviso('Pedido copiado. Se o Claude abrir vazio, é só colar.')},function(){rbAviso('Abrindo o Claude. Se vier vazio, copie o texto em "Ver detalhes".')})});
+  return a}
+function rbBotoes(b){
+  var box=rbEl('div','rb-acoes'),q=(b.acoes||[]).filter(function(a){return a.t!=='aba'||typeof aba==='function'});
+  if(q.length){box.appendChild(rbEl('div','rb-sub','Resolver rápido'));
+    var fila=rbEl('div','rb-fila');
+    q.forEach(function(a){
+      if(a.t==='gh'){var l=rbEl('a','rb-btn',a.r+' ↗');l.href=a.u;l.target='_blank';l.rel='noopener noreferrer';fila.appendChild(l)}
+      else if(a.t==='copia'){var c=rbEl('button','rb-btn',a.r);c.type='button';c.addEventListener('click',function(){rbCopiar(a.x).then(function(){rbAviso('Copiado: '+a.x+'. '+(a.m||''))},function(){rbAviso('Não consegui copiar. Digite '+a.x+' no Telegram.')})});fila.appendChild(c)}
+      else{var n=rbEl('button','rb-btn',a.r);n.type='button';n.addEventListener('click',function(){var t=document.querySelector('nav button[data-aba="'+a.a+'"]');if(t){t.click();window.scrollTo(0,0)}});fila.appendChild(n)}});
+    box.appendChild(fila)}
+  if(b.estado!=='ok'){box.appendChild(rbEl('div','rb-sub','Não deu por aqui?'));box.appendChild(rbLinkClaude(rbPrompt(b),'Pedir ao Claude'))}
+  return box}
 
 function rbCard(b,i){
   var c=rbEl('article','rb-card rb-'+b.estado);c.style.setProperty('--c',b.cor);c.style.setProperty('--d',(-i*0.37).toFixed(2)+'s');
@@ -887,9 +961,10 @@ function rbCard(b,i){
   bt.addEventListener('click',function(){var s=bt.firstChild;s.classList.remove('rb-pula');void s.getBoundingClientRect();s.classList.add('rb-pula');setTimeout(function(){s.classList.remove('rb-pula')},760)});
   c.appendChild(bt);c.appendChild(rbEl('h3',0,b.nome));c.appendChild(rbEl('p','rb-papel',b.papel));
   c.appendChild(rbEl('div','rb-fala',b.fala));c.appendChild(rbEl('span','rb-chip',RB_ESTADO[b.estado]));
+  c.appendChild(rbBotoes(b));
   if(b.det&&b.det.length){var d=document.createElement('details'),s=rbEl('summary',0,'Ver detalhes'),ul=rbEl('ul');d.appendChild(s);
     b.det.slice(0,7).forEach(function(t){ul.appendChild(rbEl('li',0,t))});if(b.det.length>7)ul.appendChild(rbEl('li',0,'…e mais '+(b.det.length-7)));
-    d.appendChild(ul);d.appendChild(rbEl('div','rb-fonte','Fonte: '+b.fonte));c.appendChild(d)}
+    d.appendChild(ul);d.appendChild(rbEl('div','rb-fonte','Fonte: '+b.fonte));if(b.estado!=='ok'){var tx=document.createElement('textarea');tx.className='rb-txt';tx.readOnly=true;tx.rows=6;tx.value=rbPrompt(b);tx.setAttribute('aria-label','Texto do pedido ao Claude para o robô '+b.nome);d.appendChild(rbEl('div','rb-fonte','Texto do pedido ao Claude:'));d.appendChild(tx)}c.appendChild(d)}
   else c.appendChild(rbEl('div','rb-fonte','Fonte: '+b.fonte));
   return c}
 
@@ -899,7 +974,8 @@ function robos(){
   var arqs=['auditoria.json','posts.json','stories_metricas.json','estrategia.json','tendencias.json','dreamina/fila.json','anuncios.json','canais.json','celular.json'],D={};
   Promise.all(arqs.map(function(a){return rbJson(a).then(function(v){D[a]=v})}).concat([rbJson('controle/correcoes.jsonl',true).then(function(v){D['correcoes.jsonl']=v})])).then(function(){
     var B=rbMontar(D),g=document.getElementById('rb-grid'),r=document.getElementById('rb-resumo'),n={ok:0,atencao:0,alerta:0,dorme:0};
-    g.textContent='';r.textContent='';B.forEach(function(b,i){n[b.estado]++;g.appendChild(rbCard(b,i))});
+    g.textContent='';r.textContent='';
+    var ge=document.getElementById('rb-geral');ge.textContent='';if(B.some(function(b){return b.estado!=='ok'}))ge.appendChild(rbLinkClaude(rbPromptGeral(B),'Pedir ao Claude: resolver tudo o que está fora do normal','rb-claude'));B.forEach(function(b,i){n[b.estado]++;g.appendChild(rbCard(b,i))});
     ['ok','atencao','alerta','dorme'].forEach(function(k){if(!n[k])return;var s=rbEl('span','rb-n');s.appendChild(rbEl('b',0,String(n[k])));s.appendChild(document.createTextNode(' '+RB_ESTADO[k].toLowerCase()));r.appendChild(s)});
     var h=new Date();document.getElementById('rb-hora').textContent=(window.__RETRATO?window.__RETRATO+' · ':'')+'Lido às '+('0'+h.getHours()).slice(-2)+':'+('0'+h.getMinutes()).slice(-2)}).then(function(){rbOcupado=false},function(){rbOcupado=false})}
 (function(){var b=document.getElementById('rb-atualizar');if(b)b.addEventListener('click',robos)})();
