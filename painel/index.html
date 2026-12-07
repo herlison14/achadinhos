@@ -82,6 +82,70 @@ a{color:var(--roxo)}
 .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:0 0 6px}.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .dk .d{font-size:12px;margin-top:2px}.dk .d.pos{color:var(--verde)}.dk .d.neg{color:var(--verm)}
 .sec{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:18px 0 8px}
+/* ---- Robôs (slimes) ---- */
+#robos .rb-resumo{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#robos .rb-n{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--bd);border-radius:999px;padding:4px 12px;font-size:13px;background:var(--lav)}
+#robos .rb-n b{font-size:16px}
+#robos .rb-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));margin-bottom:16px}
+@media (min-width:640px){#robos .rb-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+#robos .rb-card{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:12px 12px 10px;text-align:center;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:4px}
+#robos .rb-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 22%,var(--c) 0,transparent 62%);opacity:.16;pointer-events:none}
+#robos .rb-card>*{position:relative}
+#robos .rb-slime{border:0;background:none;padding:0;cursor:pointer;width:112px;height:112px;line-height:0;border-radius:24px}
+#robos .rb-slime:focus-visible{outline:3px solid var(--roxo);outline-offset:2px}
+#robos .rb-slime svg{width:100%;height:100%;overflow:visible}
+#robos .rb-forma{fill:var(--c);stroke:var(--c);stroke-width:14;stroke-linejoin:round}
+#robos .rb-poca{fill:var(--c)}
+#robos .rb-olho{transform-box:fill-box;transform-origin:50% 50%;animation:rb-pisca 5s infinite;animation-delay:var(--d,0s)}
+#robos .rb-pula{animation:rb-pula .7s cubic-bezier(.3,.7,.4,1) 1;transform-origin:50% 88%}
+#robos h3{font-size:15px;margin:2px 0 0;color:var(--roxo)}
+#robos .rb-papel{font-size:12px;color:var(--mut);margin:0}
+#robos .rb-fala{position:relative;margin:8px 0 2px;padding:8px 10px;border-radius:14px;background:var(--lav);border:1px solid var(--bd);font-size:13px;line-height:1.35;color:var(--txt);width:100%;text-align:left}
+#robos .rb-fala::before{content:"";position:absolute;left:50%;top:-6px;width:10px;height:10px;background:var(--lav);border-left:1px solid var(--bd);border-top:1px solid var(--bd);transform:translateX(-50%) rotate(45deg)}
+#robos .rb-chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;border:1px solid currentColor;margin-top:4px}
+#robos .rb-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+#robos .rb-ok .rb-chip{color:var(--verde)}
+#robos .rb-atencao .rb-chip{color:#9a6700}
+#robos .rb-atencao .rb-chip::before{border-radius:2px;transform:rotate(45deg)}
+#robos .rb-alerta .rb-chip{color:var(--verm)}
+#robos .rb-alerta .rb-chip::before{border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+#robos .rb-dorme .rb-chip{color:var(--mut)}
+@media (prefers-color-scheme:dark){#robos .rb-atencao .rb-chip{color:#ffd166}}
+#robos details{width:100%;text-align:left;margin-top:4px;font-size:12px}
+#robos summary{cursor:pointer;color:var(--roxo);text-align:center;padding:6px;min-height:32px}
+#robos details ul{margin:6px 0 0;padding-left:16px;color:var(--txt)}
+#robos details li{margin-bottom:4px}
+#robos .rb-fonte{color:var(--mut);margin-top:6px;font-size:11px}
+@keyframes rb-pula{0%{transform:translateY(0) scale(1,1)}22%{transform:translateY(0) scale(1.16,.78)}55%{transform:translateY(-22px) scale(.9,1.12)}82%{transform:translateY(0) scale(1.12,.86)}100%{transform:translateY(0) scale(1,1)}}
+@keyframes rb-pisca{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+#robos .rb-sombra{fill:#000;opacity:.14;transform-box:fill-box;transform-origin:50% 50%;animation:rb-sombra-parada 3s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-corpo{transform-box:view-box;transform-origin:60px 104px;animation:rb-respira 3s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-ok .rb-corpo{animation:rb-saltinho 3.4s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-ok .rb-sombra{animation:rb-sombra-salto 3.4s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-atencao .rb-corpo{animation:rb-nervoso 3.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-alerta .rb-corpo{animation:rb-nervoso-forte 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-dorme .rb-corpo{animation:rb-treme .13s linear infinite alternate,rb-susto 5.2s ease-in-out infinite;animation-delay:0s,var(--d,0s)}
+#robos .rb-dorme .rb-sombra{animation:rb-sombra-parada 5.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-brilho{fill:#fff;stroke:var(--c);stroke-width:1.5;transform-box:fill-box;transform-origin:50% 50%;animation:rb-brilha 3.4s ease-in-out infinite;animation-delay:var(--d,0s)}
+#robos .rb-atencao .rb-pupila{animation:rb-olha 2.6s ease-in-out infinite}
+#robos .rb-alerta .rb-pupila{animation:rb-olha 1.3s ease-in-out infinite}
+#robos .rb-gota{transform-box:fill-box;animation:rb-cai 2.4s ease-in infinite;animation-delay:var(--d,0s)}
+#robos .rb-alerta .rb-gota{animation-duration:1.6s}
+#robos .rb-gota2{animation-delay:calc(var(--d,0s) - 1s)}
+#robos .rb-badge{transform-box:fill-box;transform-origin:50% 50%;animation:rb-pulsa 1s ease-in-out infinite}
+@keyframes rb-respira{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.97)}}
+@keyframes rb-saltinho{0%{transform:translateY(0) scale(1,1)}6%{transform:translateY(0) scale(1.07,.92)}17%{transform:translateY(-9px) scale(.95,1.07)}27%{transform:translateY(0) scale(1.07,.93)}33%{transform:translateY(0) scale(1,1)}40%{transform:translateY(0) scale(1.05,.95)}48%{transform:translateY(-5px) scale(.97,1.04)}57%{transform:translateY(0) scale(1.05,.95)}63%{transform:translateY(0) scale(1,1)}80%{transform:translateY(0) scale(1.02,.98)}100%{transform:translateY(0) scale(1,1)}}
+@keyframes rb-sombra-salto{0%,100%{transform:scaleX(1);opacity:.14}17%{transform:scaleX(.75);opacity:.08}27%,33%{transform:scaleX(1.08);opacity:.16}48%{transform:scaleX(.85);opacity:.1}57%{transform:scaleX(1.05)}}
+@keyframes rb-sombra-parada{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.05)}}
+@keyframes rb-nervoso{0%,55%,100%{translate:0 0;transform:scale(1,1)}25%{transform:scale(1.02,.98)}60%{translate:-1.6px 0}64%{translate:1.6px 0}68%{translate:-1.6px 0}72%{translate:1.6px 0}76%{translate:-1px 0}80%{translate:0 0}}
+@keyframes rb-nervoso-forte{0%,100%{translate:0 0;transform:scale(1,1)}10%{translate:-2.2px 0}20%{translate:2.2px 0}30%{translate:-2.2px 0}40%{translate:2.2px 0}50%{translate:0 0;transform:scale(1.04,.96)}}
+@keyframes rb-treme{from{translate:-1.3px 0}to{translate:1.3px 0}}
+@keyframes rb-susto{0%,86%,100%{transform:scale(.96,.97)}90%{transform:translateY(-7px) scale(.9,1.1)}94%{transform:translateY(0) scale(1.05,.92)}}
+@keyframes rb-olha{0%,100%{translate:-2px 0}50%{translate:2px 0}}
+@keyframes rb-cai{0%{opacity:0;translate:0 -3px}15%{opacity:1}75%{opacity:1}100%{opacity:0;translate:0 10px}}
+@keyframes rb-brilha{0%,100%{transform:scale(.6) rotate(0);opacity:.4}17%{transform:scale(1.1) rotate(20deg);opacity:1}35%{transform:scale(.8) rotate(0);opacity:.7}}
+@keyframes rb-pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){#robos *{animation:none!important}}
 </style>
 </head>
 <body>
@@ -93,6 +157,7 @@ a{color:var(--roxo)}
 <main>
 <nav role="tablist">
   <button role="tab" aria-selected="true" data-aba="geral">Visão geral</button>
+  <button role="tab" aria-selected="false" data-aba="robos">Robôs</button>
   <button role="tab" aria-selected="false" data-aba="funil">Funil</button>
   <button role="tab" aria-selected="false" data-aba="controle">Controle</button>
   <button role="tab" aria-selected="false" data-aba="ofertas">Ofertas</button>
@@ -123,6 +188,16 @@ a{color:var(--roxo)}
     <div class="card"><h2>Ofertas por categoria</h2><div id="b-cat"></div></div>
     <div class="card"><h2>Idade da conferência</h2><div id="b-idade"></div></div>
   </div>
+</section>
+
+<section id="robos" hidden>
+  <div class="card rb-topo">
+    <h2>Equipe de robôs</h2>
+    <p class="sub" id="rb-sub">Cada slime é um robô do Achadinhos. O humor dele vem dos arquivos reais do projeto (auditoria, calendário, preços, anúncios), nada de enfeite. Toque num slime para ele pular.</p>
+    <div class="rb-resumo" id="rb-resumo"></div>
+    <div class="ctl"><button type="button" id="rb-atualizar">Atualizar agora</button><span class="sub" id="rb-hora"></span></div>
+  </div>
+  <div class="rb-grid" id="rb-grid"></div>
 </section>
 
 <section id="controle" hidden>
@@ -568,7 +643,7 @@ Promise.all([fetch('../dados/itens.json',{cache:'no-store'}).then(function(r){re
   geral();tabelaVar();lista();calendario();hojePub();rotular('tab');rotular('tvar');rotular('tcal');
 },function(){$('#fonte').textContent='Não consegui carregar os dados.'}).catch(function(){$('#fonte').textContent='Não consegui carregar os dados.'});
 
-document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){aba(b.dataset.aba);if(b.dataset.aba==='instagram')igCarrega();if(b.dataset.aba==='destaques')dsCarrega();if(b.dataset.aba==='controle')controle()})});
+document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){aba(b.dataset.aba);if(b.dataset.aba==='instagram')igCarrega();if(b.dataset.aba==='destaques')dsCarrega();if(b.dataset.aba==='controle')controle();if(b.dataset.aba==='robos')robos()})});
 ['#f-q','#f-loja','#f-cat','#f-sit'].forEach(function(s){$(s).addEventListener('input',lista)});
 $('#c-st').addEventListener('input',calendario);
 $('#h-ver').addEventListener('click',hojeVer);
@@ -651,6 +726,183 @@ function controle(){
     d.achados.forEach(function(a){var li=el('li');var b=el('b',0,(a.nivel==='MEDIO'?'MÉDIO':a.nivel)+' · '+a.area+': ');li.appendChild(b);li.appendChild(document.createTextNode(a.texto+(a.acao?' → '+a.acao:'')));li.style.marginBottom='6px';ul.appendChild(li)});
     out.appendChild(ul)})
    .catch(function(){$('#au-out').appendChild(el('div','msg','O retrato aparece aqui depois da primeira auditoria.'))})}
+/* ---- Robôs (slimes) ---- */
+var RB_FORMAS={
+  domo:{d:'M24 98C24 48 40 24 60 24S96 48 96 98Z',f:[60,64],h:[38,50]},
+  hex:{p:'60,20 94,40 94,80 60,100 26,80 26,40',f:[60,60],h:[40,38]},
+  tel:{p:'40,24 80,24 80,96 40,96',f:[60,58],h:[47,36]},
+  losango:{p:'60,16 98,58 60,100 22,58',f:[60,58],h:[44,40]},
+  tri:{p:'60,20 98,96 22,96',f:[60,72],h:[52,58]},
+  pilula:{r:1,f:[60,52],h:[47,34]},
+  octo:{p:'44,20 76,20 98,42 98,76 76,98 44,98 22,76 22,42',f:[60,58],h:[36,36]},
+  penta:{p:'60,18 98,46 84,98 36,98 22,46',f:[60,62],h:[44,42]},
+  meia:{d:'M18 98A42 42 0 0 1 102 98Z',f:[60,82],h:[36,72]},
+  quad:{p:'28,28 92,28 92,96 28,96',f:[60,62],h:[38,40]}
+};
+var RB_ESTADO={ok:'Tudo certo',atencao:'Atenção',alerta:'Precisa de você',dorme:'Parado'};
+var RB_TINTA='#1d1633';
+
+function rbEl(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function rbDia(off){var d=new Date();d.setDate(d.getDate()+(off||0));return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function rbBrl(n){return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}
+function rbData(s){var m=String(s||'').match(/(\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d:\d\d))?/);return m?m[3]+'/'+m[2]+(m[4]?' '+m[4]:''):'—'}
+function rbHoras(s){
+  var m=String(s||'').match(/^(\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d):(\d\d))?/);if(!m)return 1e9;
+  var d=new Date(+m[1],m[2]-1,+m[3],m[4]?+m[4]:12,m[5]?+m[5]:0);return (Date.now()-d.getTime())/36e5}
+function rbBR(t){return String(t||'').replace(/(\d{4})-(\d\d)-(\d\d)(?!-\w)/g,'$3/$2/$1')}
+function rbCurto(t,n){t=rbBR(t);return t.length>n?t.slice(0,n-1).replace(/\s+\S*$/,'')+'…':t}
+function rbHa(h){if(h>=1e8)return 'sem data';if(h<1)return 'agora há pouco';if(h<48)return 'há '+Math.round(h)+' h';return 'há '+Math.round(h/24)+' dias'}
+function rbQuando(p){var a=p.data.split('-'),h=(p.hora||'00:00').split(':');return new Date(+a[0],a[1]-1,+a[2],+h[0],+h[1])}
+function rbJson(p,txt){
+  var S=window.__DADOS;
+  if(S&&(p in S))return Promise.resolve(S[p]);
+  return fetch('../dados/'+p,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return txt?r.text():r.json()}).catch(function(){return null})}
+
+/* rosto por humor: só números e constantes nossas (nada vindo dos dados entra no SVG)
+   ok = alegre (olhos sorridentes, bochechas, brilho); atencao/alerta = preocupado (atraso);
+   dorme = assustado (parado, sem sinal): olhos arregalados, pupilas pequenas, boca em "o" */
+function rbRosto(m,fx,fy){
+  var T=RB_TINTA,x1=fx-14,x2=fx+14,y=fy-2,s='';
+  function tr(d,w){return '<path d="'+d+'" stroke="'+T+'" stroke-width="'+(w||3)+'" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'}
+  function olho(x,r,p){return '<g class="rb-olho"><circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#fff"/><circle class="rb-pupila" cx="'+x+'" cy="'+(y+1)+'" r="'+p+'" fill="'+T+'"/></g>'}
+  function gota(x,yy,cl){return '<path class="rb-gota '+cl+'" d="M'+x+' '+yy+'Q'+(x+5)+' '+(yy+9)+' '+x+' '+(yy+12)+'Q'+(x-5)+' '+(yy+9)+' '+x+' '+yy+'Z" fill="#7dd3fc" stroke="'+T+'" stroke-width="1.2"/>'}
+  if(m==='ok'){
+    s+=tr('M'+(x1-6)+' '+(y+3)+'Q'+x1+' '+(y-8)+' '+(x1+6)+' '+(y+3)+'M'+(x2-6)+' '+(y+3)+'Q'+x2+' '+(y-8)+' '+(x2+6)+' '+(y+3),3.6);
+    s+='<circle cx="'+(x1-7)+'" cy="'+(y+10)+'" r="4.5" fill="#ff7a9a" opacity=".6"/><circle cx="'+(x2+7)+'" cy="'+(y+10)+'" r="4.5" fill="#ff7a9a" opacity=".6"/>';
+    s+='<path d="M'+(fx-8)+' '+(fy+9)+'Q'+fx+' '+(fy+26)+' '+(fx+8)+' '+(fy+9)+'Z" fill="'+T+'" stroke="'+T+'" stroke-width="2" stroke-linejoin="round"/>';
+    s+='<path class="rb-brilho" d="M'+(fx+31)+' '+(fy-32)+'l2.2 5.6 5.6 2.2-5.6 2.2-2.2 5.6-2.2-5.6-5.6-2.2 5.6-2.2z"/>';
+    return s}
+  if(m==='dorme'){
+    s+=tr('M'+(fx-22)+' '+(fy-14)+'Q'+(fx-14)+' '+(fy-23)+' '+(fx-6)+' '+(fy-14)+'M'+(fx+22)+' '+(fy-14)+'Q'+(fx+14)+' '+(fy-23)+' '+(fx+6)+' '+(fy-14));
+    s+=olho(x1,10.5,2.4)+olho(x2,10.5,2.4);
+    s+='<ellipse cx="'+fx+'" cy="'+(fy+18)+'" rx="5" ry="7" fill="'+T+'"/>';
+    s+=gota(fx-31,fy-18,'rb-gota')+gota(fx+31,fy-18,'rb-gota rb-gota2');
+    return s}
+  var f=m==='alerta';
+  s+=olho(x1,f?9:8.5,f?4.4:4)+olho(x2,f?9:8.5,f?4.4:4);
+  s+=tr('M'+(fx-21)+' '+(fy-13)+'L'+(fx-8)+' '+(fy-21)+'M'+(fx+21)+' '+(fy-13)+'L'+(fx+8)+' '+(fy-21));
+  s+=f?tr('M'+(fx-9)+' '+(fy+18)+'Q'+(fx-4.5)+' '+(fy+11)+' '+fx+' '+(fy+18)+'T'+(fx+9)+' '+(fy+18)):tr('M'+(fx-7)+' '+(fy+17)+'Q'+(fx-2)+' '+(fy+13)+' '+(fx+1)+' '+(fy+16)+'T'+(fx+8)+' '+(fy+15));
+  s+=gota(fx+29,fy-9,'');
+  if(f)s+=gota(fx-29,fy-9,'rb-gota2');
+  return s}
+
+function rbSvg(b){
+  var F=RB_FORMAS[b.forma],fx=F.f[0],fy=F.f[1],hx=F.h[0],hy=F.h[1],corpo;
+  if(F.d)corpo='<path class="rb-forma" d="'+F.d+'"/>';
+  else if(F.p)corpo='<polygon class="rb-forma" points="'+F.p+'"/>';
+  else corpo='<rect class="rb-forma" x="36" y="20" width="48" height="78" rx="24"/>';
+  var s='<svg viewBox="0 0 120 120" role="img" aria-label="'+b.nome+': '+RB_ESTADO[b.estado]+'">';
+  s+='<ellipse class="rb-sombra" cx="60" cy="112" rx="36" ry="4.5"/>';
+  s+='<ellipse class="rb-poca" cx="60" cy="104" rx="42" ry="7"/><circle class="rb-poca" cx="20" cy="107" r="4"/><circle class="rb-poca" cx="101" cy="108" r="3"/>';
+  s+='<g class="rb-corpo">'+corpo;
+  s+='<path d="M'+hx+' '+(hy+10)+'Q'+hx+' '+hy+' '+(hx+10)+' '+(hy-2)+'" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round" fill="none"/>';
+  s+=rbRosto(b.estado,fx,fy);
+  if(b.estado==='alerta')s+='<g class="rb-badge"><circle cx="98" cy="24" r="10" fill="#dc3c46" stroke="#fff" stroke-width="2"/></g><text x="98" y="29" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" aria-hidden="true">!</text>';
+  s+='</g></svg>';
+  return s}
+
+/* monta a equipe a partir dos arquivos reais; nada aqui é inventado */
+function rbMontar(D){
+  var au=D['auditoria.json']||{},ach=au.achados||[],pk=D['posts.json']||[],B=[],agora=new Date(),hoje=rbDia(0);
+  function story(a){return /story/i.test(a.texto||'')}
+  function achs(areas,so){return ach.filter(function(a){return areas.indexOf(a.area)>=0&&(so===undefined||story(a)===so)})}
+  function pior(l){var p='ok';l.forEach(function(a){if(a.nivel==='ALTO')p='alerta';else if(a.nivel==='MEDIO'&&p!=='alerta')p='atencao'});return p}
+  function linhas(l){return l.map(function(a){return (a.nivel==='MEDIO'?'MÉDIO':a.nivel)+' · '+rbBR(a.texto)+(a.acao?' → '+rbBR(a.acao):'')})}
+  function primeiro(l,nv){for(var i=0;i<l.length;i++)if(l[i].nivel===nv)return l[i];return null}
+  function conta(st,f){return pk.filter(function(p){return p.status===st&&(!f||f(p))}).length}
+  function pega(areas,so,vazio){var l=achs(areas,so),a=primeiro(l,'ALTO')||primeiro(l,'MEDIO');return {l:l,estado:pior(l),fala:a?rbCurto(a.texto,118):vazio}}
+
+  /* 1 Publicador (feed e Reels) */
+  var fut=pk.filter(function(p){return p.status==='agendado'&&p.formato!=='story'&&rbQuando(p)>=agora}).sort(function(a,b){return rbQuando(a)-rbQuando(b)});
+  var P=pega(['publicação','pré-voo','calendário'],false,'');
+  var pEst=P.estado;if(!fut.length&&pEst==='ok')pEst='atencao';
+  var prox=fut[0];
+  B.push({id:'publicador',nome:'Publicador',papel:'Posta feed e Reels no horário',forma:'domo',cor:'#8b5cf6',estado:pEst,
+    fala:P.fala||(prox?'Próximo post: '+prox.formato+' '+(prox.data===hoje?'hoje':rbData(prox.data))+' às '+prox.hora+'.':'Sem post agendado à frente.'),
+    det:linhas(P.l).concat(['Agendados (sem Stories): '+fut.length+' · bloqueados à frente: '+conta('bloqueado',function(p){return rbQuando(p)>=agora})+' · publicados no total: '+conta('publicado')]),
+    fonte:'dados/posts.json e auditoria.json'});
+
+  /* 2 Stories */
+  var S=pega(['publicação','pré-voo'],true,''),sm=D['stories_metricas.json']||{},sf=(sm.resumo||{}).stories_com_leitura_final;
+  var sfut=pk.filter(function(p){return p.status==='agendado'&&p.formato==='story'&&rbQuando(p)>=agora}).length;
+  B.push({id:'stories',nome:'Stories',papel:'Gera e agenda os Stories do dia',forma:'pilula',cor:'#ec4899',estado:S.estado,
+    fala:S.fala||('Stories agendados à frente: '+sfut+'.'),
+    det:linhas(S.l).concat(['Stories agendados à frente: '+sfut+(sf?' · já medidos: '+sf:'')]),
+    fonte:'dados/posts.json, auditoria.json, stories_metricas.json (atualizado '+rbData(sm.atualizado)+')'});
+
+  /* 3 Conferidor de preços */
+  var C=pega(['preços'],undefined,'Preços em dia.');
+  B.push({id:'precos',nome:'Conferidor de preços',papel:'Reconfere o preço de cada oferta',forma:'hex',cor:'#ffc93c',estado:C.estado,fala:C.fala,
+    det:linhas(C.l),fonte:'dados/auditoria.json (gerado '+rbData(au.gerado)+')'});
+
+  /* 4 Celular-servidor (Redmi) */
+  var cel=D['celular.json'],cest='dorme',cfala='Ainda sem sinal do Redmi. O batimento só aparece depois da primeira conferência real (falta rodar o /teste).',cdet=['Sem dados/celular.json no repositório.'];
+  if(cel&&cel.ultima_execucao){var ch=rbHoras(cel.ultima_execucao);cest=ch<=36?'ok':'atencao';
+    cfala='Última rodada '+rbHa(ch)+': '+(cel.lidos||0)+' lidos, '+(cel.aplicados||0)+' aplicados'+(cel.presos?', '+cel.presos+' presos':'')+'.';
+    cdet=['Última execução: '+rbData(cel.ultima_execucao),'Lidos: '+(cel.lidos||0)+' · aplicados: '+(cel.aplicados||0)+' · presos: '+(cel.presos||0)+' · suspeitos: '+(cel.suspeitos||0)]}
+  B.push({id:'celular',nome:'Celular-servidor',papel:'Redmi 24 h: lê preços e recebe comandos',forma:'tel',cor:'#14b8a6',estado:cest,fala:cfala,det:cdet,fonte:'dados/celular.json (heartbeat)'});
+
+  /* 5 Auditor */
+  var ah=rbHoras(au.gerado),aest=ah<=14?'ok':ah<=30?'atencao':'alerta',ct=au.contagem||{},cor=(D['correcoes.jsonl']||'').trim().split('\n').pop(),ult=null;
+  try{ult=cor?JSON.parse(cor):null}catch(e){}
+  B.push({id:'auditor',nome:'Auditor',papel:'Confere os outros robôs 2 vezes ao dia',forma:'losango',cor:'#ff5a5f',estado:au.gerado?aest:'dorme',
+    fala:au.gerado?'Última ronda '+rbHa(ah)+': '+(ct.ALTO||0)+' alto, '+(ct.MEDIO||0)+' médio, '+(ct.INFO||0)+' info.':'Ainda não rodei a primeira ronda.',
+    det:(ult?['Última correção ('+rbData(ult.data)+', '+ult.area+'): '+ult.problema]:[]).concat(['Rondas às 13:40 e 23:40; nível ALTO abre alerta no GitHub.']),fonte:'dados/auditoria.json e controle/correcoes.jsonl'});
+
+  /* 6 Analista + tendências */
+  var es=D['estrategia.json']||{},td=D['tendencias.json']||{},eh=rbHoras(es.atualizado),sg=es.seguidores||{},prx=(td.datas_proximas||[])[0],dd=[];
+  if(typeof sg.hoje==='number')dd.push('Seguidores: '+sg.hoje+(typeof sg.variacao_7_dias==='number'?' ('+(sg.variacao_7_dias>=0?'+':'')+sg.variacao_7_dias+' em 7 dias)':''));
+  if(prx)dd.push('Próxima data: '+prx.nome+' em '+prx.dias+' dias ('+prx.fase+') — '+prx.pauta);
+  (es.dicas||[]).slice(1,3).forEach(function(t){dd.push(t)});
+  B.push({id:'analista',nome:'Analista',papel:'Lê as métricas e sugere a pauta',forma:'tri',cor:'#3b82f6',estado:es.atualizado?(eh<=72?'ok':'atencao'):'dorme',
+    fala:(es.dicas&&es.dicas[0])||'Sem leitura de estratégia ainda.',det:dd,fonte:'dados/estrategia.json e tendencias.json (atualizado '+rbData(es.atualizado)+')'});
+
+  /* 7 Binguinho (vídeos) */
+  var fl=D['dreamina/fila.json']||[],gerar=fl.filter(function(x){return x.status==='gerar'}),ideia=fl.filter(function(x){return x.status==='ideia'}),atras=gerar.filter(function(x){return x.data_alvo&&x.data_alvo<hoje}),pg=gerar.slice().sort(function(a,b){return a.data_alvo<b.data_alvo?-1:1})[0];
+  B.push({id:'binguinho',nome:'Binguinho (vídeos)',papel:'Ideias e prompts dos Reels do mascote',forma:'octo',cor:'#fb923c',estado:fl.length?(atras.length?'atencao':'ok'):'dorme',
+    fala:atras.length?atras.length+' vídeo(s) com data vencida esperando você gerar.':(gerar.length?gerar.length+' prontos para gerar'+(pg?'; o próximo é pra '+rbData(pg.data_alvo):'')+'.':'Sem vídeo na fila.'),
+    det:['Para gerar: '+gerar.length+' · ideias na fila: '+ideia.length].concat(pg?['Próximo: '+pg.tema]:[]),fonte:'dados/dreamina/fila.json'});
+
+  /* 8 Anúncios (somente leitura) */
+  var an=D['anuncios.json']||{},camp=an.campanhas||[],ativ=camp.filter(function(c){return c.status==='ACTIVE'}),anh=rbHoras(an.atualizado);
+  B.push({id:'anuncios',nome:'Anúncios',papel:'Só lê o desempenho; nunca mexe em verba',forma:'penta',cor:'#22c55e',estado:an.atualizado?(anh<=30?'ok':'atencao'):'dorme',
+    fala:typeof an.total_gasto==='number'?rbBrl(an.total_gasto)+' gastos em '+(an.periodo||'30 dias')+', '+ativ.length+' campanha(s) ativa(s).':'Sem leitura de anúncios ainda.',
+    det:camp.map(function(c){return c.campanha+': '+rbBrl(c.gasto||0)+', '+(c.cliques_saida||0)+' cliques de saída, CPC '+rbBrl(c.cpc||0)}),fonte:'dados/anuncios.json (atualizado '+rbData(an.atualizado)+')'});
+
+  /* 9 Canais */
+  var cn=D['canais.json']||{},env=(cn.enviados||[]).length,tg=achs(['telegram','whatsapp'],undefined),wa=pk.filter(function(p){return p.canal==='wa'}).length;
+  var cp=pior(tg);
+  B.push({id:'canais',nome:'Canais',papel:'Espelha ofertas no Telegram e WhatsApp',forma:'meia',cor:'#06b6d4',estado:cn.enviados?cp:'dorme',
+    fala:env+' ofertas já enviadas aos canais.',det:linhas(tg).concat(['Postagens de WhatsApp no calendário: '+wa]),fonte:'dados/canais.json, posts.json e auditoria.json'});
+
+  /* 10 Respostas */
+  B.push({id:'respostas',nome:'Respostas',papel:'Responde DMs e comentários com ofertas reais',forma:'quad',cor:'#a3e635',estado:'atencao',
+    fala:'No Telegram atendo todo mundo. No Instagram só contas com função no app (Meta em modo desenvolvimento).',
+    det:['Liberar para o público depende da Revisão do App da Meta, adiada até ter CNPJ.','Por isso as legendas ainda não pedem "comenta QUERO".'],fonte:'informação fixa do CLAUDE.md (04/11/2026), sem leitura automática'});
+  return B}
+
+function rbCard(b,i){
+  var c=rbEl('article','rb-card rb-'+b.estado);c.style.setProperty('--c',b.cor);c.style.setProperty('--d',(-i*0.37).toFixed(2)+'s');
+  var bt=rbEl('button','rb-slime');bt.type='button';bt.setAttribute('aria-label','Fazer o robô '+b.nome+' pular');bt.innerHTML=rbSvg(b);
+  bt.addEventListener('click',function(){var s=bt.firstChild;s.classList.remove('rb-pula');void s.getBoundingClientRect();s.classList.add('rb-pula');setTimeout(function(){s.classList.remove('rb-pula')},760)});
+  c.appendChild(bt);c.appendChild(rbEl('h3',0,b.nome));c.appendChild(rbEl('p','rb-papel',b.papel));
+  c.appendChild(rbEl('div','rb-fala',b.fala));c.appendChild(rbEl('span','rb-chip',RB_ESTADO[b.estado]));
+  if(b.det&&b.det.length){var d=document.createElement('details'),s=rbEl('summary',0,'Ver detalhes'),ul=rbEl('ul');d.appendChild(s);
+    b.det.slice(0,7).forEach(function(t){ul.appendChild(rbEl('li',0,t))});if(b.det.length>7)ul.appendChild(rbEl('li',0,'…e mais '+(b.det.length-7)));
+    d.appendChild(ul);d.appendChild(rbEl('div','rb-fonte','Fonte: '+b.fonte));c.appendChild(d)}
+  else c.appendChild(rbEl('div','rb-fonte','Fonte: '+b.fonte));
+  return c}
+
+var rbOcupado=false;
+function robos(){
+  if(rbOcupado)return;rbOcupado=true;
+  var arqs=['auditoria.json','posts.json','stories_metricas.json','estrategia.json','tendencias.json','dreamina/fila.json','anuncios.json','canais.json','celular.json'],D={};
+  Promise.all(arqs.map(function(a){return rbJson(a).then(function(v){D[a]=v})}).concat([rbJson('controle/correcoes.jsonl',true).then(function(v){D['correcoes.jsonl']=v})])).then(function(){
+    var B=rbMontar(D),g=document.getElementById('rb-grid'),r=document.getElementById('rb-resumo'),n={ok:0,atencao:0,alerta:0,dorme:0};
+    g.textContent='';r.textContent='';B.forEach(function(b,i){n[b.estado]++;g.appendChild(rbCard(b,i))});
+    ['ok','atencao','alerta','dorme'].forEach(function(k){if(!n[k])return;var s=rbEl('span','rb-n');s.appendChild(rbEl('b',0,String(n[k])));s.appendChild(document.createTextNode(' '+RB_ESTADO[k].toLowerCase()));r.appendChild(s)});
+    var h=new Date();document.getElementById('rb-hora').textContent=(window.__RETRATO?window.__RETRATO+' · ':'')+'Lido às '+('0'+h.getHours()).slice(-2)+':'+('0'+h.getMinutes()).slice(-2)}).then(function(){rbOcupado=false},function(){rbOcupado=false})}
+(function(){var b=document.getElementById('rb-atualizar');if(b)b.addEventListener('click',robos)})();
 /* ---- Ganhos ---- */
 var gLinhas=[];
 function numBR(v){v=String(v||'').replace(/R\$|\s/g,'');if(!v)return NaN;return parseFloat(v.replace(/\./g,'').replace(',','.'))}
