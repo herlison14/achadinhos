@@ -3478,8 +3478,8 @@
     "ce46f4cc"
    ],
    "tema": "Story: Garrafa Térmica MODUS 1,7 L Aço Inox com Canudo",
-   "lido_em": "2026-12-07 00:49",
-   "horas_no_ar": 13.3,
+   "lido_em": "2026-12-07 13:24",
+   "horas_no_ar": 24,
    "views": 16,
    "reach": 14,
    "replies": 0,
@@ -3499,24 +3499,24 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-07 00:49",
-   "horas_no_ar": 6.3,
-   "views": 9,
-   "reach": 7,
+   "lido_em": "2026-12-07 13:24",
+   "horas_no_ar": 18.9,
+   "views": 16,
+   "reach": 14,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
-    "tap_back": 1,
-    "tap_forward": 8
+    "tap_forward": 15,
+    "tap_back": 1
    }
   }
  },
- "atualizado": "2026-12-07 00:49",
+ "atualizado": "2026-12-07 13:24",
  "resumo": {
-  "stories_com_leitura_final": 119,
+  "stories_com_leitura_final": 121,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3717,6 +3717,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 15.8
+   },
+   {
+    "nome": "2026-12-06",
+    "stories": 2,
+    "views_medio": 16.0,
+    "alcance_medio": 14.0,
+    "views_total": 32,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 12.5
    }
   ],
   "por_hora": [
@@ -3762,13 +3772,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 19,
-    "views_medio": 11.8,
-    "alcance_medio": 9.7,
-    "views_total": 225,
+    "stories": 20,
+    "views_medio": 12.1,
+    "alcance_medio": 9.9,
+    "views_total": 241,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.5
+    "saidas_pct": 10.7
    },
    {
     "nome": "13:15",
@@ -3802,10 +3812,10 @@
    },
    {
     "nome": "18:30",
-    "stories": 13,
-    "views_medio": 11.7,
-    "alcance_medio": 9.2,
-    "views_total": 140,
+    "stories": 14,
+    "views_medio": 12.0,
+    "alcance_medio": 9.5,
+    "views_total": 156,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 8.5
@@ -3844,10 +3854,10 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 6,
-    "views_medio": 39.3,
-    "alcance_medio": 26.0,
-    "views_total": 236,
+    "stories": 7,
+    "views_medio": 36.0,
+    "alcance_medio": 24.3,
+    "views_total": 252,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 7.6
@@ -3864,13 +3874,13 @@
    },
    {
     "nome": "COZINHA",
-    "stories": 14,
-    "views_medio": 16.4,
-    "alcance_medio": 11.4,
-    "views_total": 229,
+    "stories": 15,
+    "views_medio": 16.3,
+    "alcance_medio": 11.5,
+    "views_total": 245,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.5
+    "saidas_pct": 9.8
    },
    {
     "nome": "CASA",
@@ -3916,20 +3926,20 @@
    },
    {
     "nome": "oferta",
-    "stories": 113,
+    "stories": 114,
     "views_medio": 13.5,
-    "alcance_medio": 10.3,
-    "views_total": 1467,
+    "alcance_medio": 10.4,
+    "views_total": 1483,
     "respostas": 0,
     "visitas_perfil": 5,
-    "saidas_pct": 9.8
+    "saidas_pct": 9.9
    },
    {
     "nome": "sem_preco",
-    "stories": 3,
-    "views_medio": 9.7,
-    "alcance_medio": 9.3,
-    "views_total": 29,
+    "stories": 4,
+    "views_medio": 11.2,
+    "alcance_medio": 10.5,
+    "views_total": 45,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": null
