@@ -1,16 +1,34 @@
 {
- "atualizado": "2026-12-06 06:17",
+ "atualizado": "2026-12-07 07:20",
  "areas": [
   {
    "nome": "OFERTAS",
    "stories": [
     {
-     "id": "2026-12-06-story-site",
-     "data": "2026-12-06",
+     "id": "2026-12-12-story-site",
+     "data": "2026-12-12",
      "hora": "18:30",
      "tema": "preço com data de conferência",
      "status": "agendado",
      "publicado_em": null,
+     "img": "postagens/2026-12-12-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-09-story-site",
+     "data": "2026-12-09",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-09-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-06-story-site",
+     "data": "2026-12-06",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "publicado",
+     "publicado_em": "2026-12-06 18:31",
      "img": "postagens/2026-12-06-story-site/01.jpg"
     },
     {
@@ -149,7 +167,7 @@
      "data": "2026-12-07",
      "hora": "08:45",
      "tema": "Lanterna Recarregável Vonder 80 a 100 Lúmens",
-     "status": "agendado",
+     "status": "cancelado",
      "publicado_em": null,
      "img": "postagens/2026-12-07-story-30f6e7fd/01.jpg"
     },
@@ -158,7 +176,7 @@
      "data": "2026-12-07",
      "hora": "07:30",
      "tema": "Celular Xiaomi Poco M8 5G 256GB 8GB RAM com NFC",
-     "status": "agendado",
+     "status": "cancelado",
      "publicado_em": null,
      "img": "postagens/2026-12-07-story-22f38da9/01.jpg"
     },
@@ -1050,8 +1068,8 @@
      "data": "2026-12-06",
      "hora": "07:30",
      "tema": "SKIN1004 Madagascar Centella Kit de Viagem",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-06 07:31",
      "img": "postagens/2026-12-06-story-60c6c3c2/01.jpg"
     },
     {
@@ -1298,8 +1316,8 @@
      "data": "2026-12-06",
      "hora": "11:30",
      "tema": "Garrafa Térmica MODUS 1,7 L Aço Inox com Canudo",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-06 11:31",
      "img": "postagens/2026-12-06-story-ce46f4cc/01.jpg"
     },
     {
@@ -1564,8 +1582,8 @@
      "data": "2026-12-06",
      "hora": "08:45",
      "tema": "Kit chaves com catraca reversível e soquetes, 46 peças e mal",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-06 08:51",
      "img": "postagens/2026-12-06-story-dce4ccf5/01.jpg"
     },
     {

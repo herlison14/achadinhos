@@ -1,71 +1,71 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "carrossel",
-   "posts": 19,
-   "alcance_medio": 18.5,
-   "views_medio": 66.6,
-   "nota_media": 19.8,
+   "posts": 18,
+   "alcance_medio": 19.1,
+   "views_medio": 68.4,
+   "nota_media": 20.5,
    "confiavel": true
   },
   {
    "nome": "reel",
-   "posts": 11,
-   "alcance_medio": 17.0,
-   "views_medio": 31.8,
-   "nota_media": 18.5,
+   "posts": 12,
+   "alcance_medio": 17.2,
+   "views_medio": 31.7,
+   "nota_media": 18.7,
    "confiavel": true
   }
  ],
  "por_objetivo": [
   {
    "nome": "produto",
-   "posts": 7,
-   "alcance_medio": 20.7,
-   "views_medio": 73.7,
-   "nota_media": 21.6,
-   "confiavel": true
-  },
-  {
-   "nome": "compartilhar",
-   "posts": 8,
-   "alcance_medio": 17.8,
-   "views_medio": 33.5,
-   "nota_media": 19.6,
+   "posts": 6,
+   "alcance_medio": 20.3,
+   "views_medio": 74.3,
+   "nota_media": 21.0,
    "confiavel": true
   },
   {
    "nome": "visita",
    "posts": 3,
-   "alcance_medio": 17.7,
-   "views_medio": 60.7,
-   "nota_media": 18.7,
+   "alcance_medio": 19.0,
+   "views_medio": 63.7,
+   "nota_media": 20.0,
+   "confiavel": true
+  },
+  {
+   "nome": "compartilhar",
+   "posts": 9,
+   "alcance_medio": 17.9,
+   "views_medio": 33.0,
+   "nota_media": 19.6,
    "confiavel": true
   },
   {
    "nome": "comentar",
-   "posts": 3,
-   "alcance_medio": 17.3,
-   "views_medio": 62.0,
-   "nota_media": 18.7,
+   "posts": 4,
+   "alcance_medio": 16.8,
+   "views_medio": 61.5,
+   "nota_media": 18.5,
    "confiavel": true
   },
   {
    "nome": "salvar",
-   "posts": 7,
-   "alcance_medio": 15.0,
-   "views_medio": 45.1,
-   "nota_media": 15.6,
+   "posts": 6,
+   "alcance_medio": 16.2,
+   "views_medio": 45.7,
+   "nota_media": 16.8,
    "confiavel": true
   },
   {
    "nome": "enviar",
    "posts": 2,
-   "alcance_medio": 20.5,
-   "views_medio": 73.5,
-   "nota_media": 25.5,
+   "alcance_medio": 23.0,
+   "views_medio": 78.5,
+   "nota_media": 28.0,
    "confiavel": false
   }
  ],
@@ -73,81 +73,73 @@
   {
    "nome": "17:30",
    "posts": 3,
-   "alcance_medio": 17.7,
-   "views_medio": 65.0,
-   "nota_media": 21.0,
+   "alcance_medio": 20.0,
+   "views_medio": 69.3,
+   "nota_media": 23.3,
    "confiavel": true
   },
   {
    "nome": "10:30",
-   "posts": 3,
-   "alcance_medio": 18.3,
-   "views_medio": 63.3,
-   "nota_media": 18.7,
+   "posts": 4,
+   "alcance_medio": 17.8,
+   "views_medio": 63.5,
+   "nota_media": 18.8,
    "confiavel": true
   },
   {
    "nome": "20:00",
-   "posts": 11,
-   "alcance_medio": 17.0,
-   "views_medio": 31.8,
-   "nota_media": 18.5,
+   "posts": 12,
+   "alcance_medio": 17.2,
+   "views_medio": 31.7,
+   "nota_media": 18.7,
    "confiavel": true
   },
   {
    "nome": "14:30",
-   "posts": 4,
-   "alcance_medio": 15.0,
-   "views_medio": 59.8,
-   "nota_media": 16.2,
+   "posts": 3,
+   "alcance_medio": 17.0,
+   "views_medio": 65.3,
+   "nota_media": 18.7,
    "confiavel": true
-  },
-  {
-   "nome": "09:00",
-   "posts": 1,
-   "alcance_medio": 28.0,
-   "views_medio": 90.0,
-   "nota_media": 30.0,
-   "confiavel": false
   },
   {
    "nome": "16:00",
    "posts": 1,
    "alcance_medio": 24.0,
-   "views_medio": 79.0,
+   "views_medio": 85.0,
    "nota_media": 25.0,
    "confiavel": false
   },
   {
    "nome": "21:00",
    "posts": 2,
-   "alcance_medio": 19.0,
-   "views_medio": 62.5,
-   "nota_media": 20.5,
+   "alcance_medio": 19.5,
+   "views_medio": 63.5,
+   "nota_media": 21.0,
    "confiavel": false
   },
   {
    "nome": "08:00",
    "posts": 1,
-   "alcance_medio": 19.0,
-   "views_medio": 80.0,
-   "nota_media": 20.0,
+   "alcance_medio": 20.0,
+   "views_medio": 85.0,
+   "nota_media": 21.0,
    "confiavel": false
   },
   {
    "nome": "19:00",
    "posts": 1,
-   "alcance_medio": 20.0,
-   "views_medio": 61.0,
-   "nota_media": 20.0,
+   "alcance_medio": 21.0,
+   "views_medio": 62.0,
+   "nota_media": 21.0,
    "confiavel": false
   },
   {
    "nome": "12:30",
    "posts": 2,
-   "alcance_medio": 18.5,
-   "views_medio": 72.5,
-   "nota_media": 19.0,
+   "alcance_medio": 20.0,
+   "views_medio": 76.5,
+   "nota_media": 20.5,
    "confiavel": false
   },
   {
@@ -161,28 +153,20 @@
  ],
  "melhores_posts": [
   {
-   "id": "2026-11-28-reel-mascote-natal-presente",
-   "formato": "reel",
-   "objetivo": "compartilhar",
-   "hora": "20:00",
-   "alcance": 31,
-   "nota": 34
-  },
-  {
    "id": "2026-12-03-amigo-secreto-combine-com-o-grupo",
    "formato": "carrossel",
    "objetivo": "enviar",
    "hora": "17:30",
-   "alcance": 23,
-   "nota": 33
+   "alcance": 26,
+   "nota": 36
   },
   {
-   "id": "2026-11-24-5-havaianas-pra-j-usar",
-   "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "09:00",
-   "alcance": 28,
-   "nota": 30
+   "id": "2026-11-28-reel-mascote-natal-presente",
+   "formato": "reel",
+   "objetivo": "compartilhar",
+   "hora": "20:00",
+   "alcance": 32,
+   "nota": 35
   },
   {
    "id": "2026-11-29-natal-monte-lista-por-categoria",
@@ -191,6 +175,14 @@
    "hora": "21:00",
    "alcance": 26,
    "nota": 29
+  },
+  {
+   "id": "2026-12-02-natal-qual-categoria-primeiro",
+   "formato": "carrossel",
+   "objetivo": "comentar",
+   "hora": "10:30",
+   "alcance": 24,
+   "nota": 25
   },
   {
    "id": "2026-11-22-beleza-amazon",
@@ -202,15 +194,15 @@
   }
  ],
  "seguidores": {
-  "hoje": 495,
-  "ontem": 494,
+  "hoje": 496,
+  "ontem": 495,
   "variacao_dia": 1,
-  "variacao_7_dias": 54
+  "variacao_7_dias": 58
  },
  "dicas": [
-  "Melhor formato até agora: carrossel (nota média 19.8 em 19 posts).",
-  "Melhor objetivo até agora: produto (nota média 21.6 em 7 posts).",
-  "Melhor horário até agora: 17:30 (nota média 21.0 em 3 posts)."
+  "Melhor formato até agora: carrossel (nota média 20.5 em 18 posts).",
+  "Melhor objetivo até agora: produto (nota média 21.0 em 6 posts).",
+  "Melhor horário até agora: 17:30 (nota média 23.3 em 3 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }
