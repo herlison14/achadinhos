@@ -8014,12 +8014,14 @@
    "postagens/2026-12-07-story-ccac0f35/01.jpg"
   ],
   "legenda": "Story: Kit Spa para os Pés Granado Pink: R$ 90,63 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
   "num": 238,
-  "nota": "Remarcado de 07/12 11:30 após HTTP 400 The requested resource does not exist (falha passageira)"
+  "nota": "Remarcado de 07/12 11:30 após HTTP 400 The requested resource does not exist (falha passageira)",
+  "ig_id": "18432989749155728",
+  "publicado_em": "2026-12-07 18:31"
  },
  {
   "id": "2026-12-07-reel-natal-ao-receber",
