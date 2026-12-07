@@ -3434,17 +3434,17 @@
     "60c6c3c2"
    ],
    "tema": "Story: SKIN1004 Madagascar Centella Kit de Viagem",
-   "lido_em": "2026-12-06 19:06",
-   "horas_no_ar": 11.6,
-   "views": 13,
-   "reach": 12,
+   "lido_em": "2026-12-07 00:49",
+   "horas_no_ar": 17.3,
+   "views": 16,
+   "reach": 15,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 12
+    "tap_forward": 15
    }
   },
   "2026-12-06-story-dce4ccf5": {
@@ -3456,17 +3456,17 @@
     "dce4ccf5"
    ],
    "tema": "Story: Kit chaves com catraca reversível e soquetes, 46 peças e mal",
-   "lido_em": "2026-12-06 19:06",
-   "horas_no_ar": 10.3,
-   "views": 13,
-   "reach": 12,
+   "lido_em": "2026-12-07 00:49",
+   "horas_no_ar": 16.0,
+   "views": 16,
+   "reach": 15,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 12
+    "tap_forward": 15
    }
   },
   "2026-12-06-story-ce46f4cc": {
@@ -3478,18 +3478,18 @@
     "ce46f4cc"
    ],
    "tema": "Story: Garrafa Térmica MODUS 1,7 L Aço Inox com Canudo",
-   "lido_em": "2026-12-06 19:06",
-   "horas_no_ar": 7.6,
-   "views": 12,
-   "reach": 11,
+   "lido_em": "2026-12-07 00:49",
+   "horas_no_ar": 13.3,
+   "views": 16,
+   "reach": 14,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 10,
-    "tap_exit": 2
+    "tap_exit": 2,
+    "tap_forward": 14
    }
   },
   "2026-12-06-story-site": {
@@ -3499,19 +3499,22 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-06 19:06",
-   "horas_no_ar": 0.6,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-07 00:49",
+   "horas_no_ar": 6.3,
+   "views": 9,
+   "reach": 7,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 8
+   }
   }
  },
- "atualizado": "2026-12-06 19:06",
+ "atualizado": "2026-12-07 00:49",
  "resumo": {
   "stories_com_leitura_final": 119,
   "por_dia": [
