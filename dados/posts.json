@@ -8000,7 +8000,7 @@
  {
   "id": "2026-12-07-story-ccac0f35",
   "data": "2026-12-07",
-  "hora": "11:30",
+  "hora": "18:30",
   "formato": "story",
   "canal": "ig",
   "tema": "Story: Kit Spa para os Pés Granado Pink",
@@ -8011,12 +8011,12 @@
    "postagens/2026-12-07-story-ccac0f35/01.jpg"
   ],
   "legenda": "Story: Kit Spa para os Pés Granado Pink: R$ 90,63 (conferido em 03/12/2026). Publicidade: links de afiliado.",
-  "status": "erro",
+  "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
   "num": 238,
-  "nota": "HTTP 400 The requested resource does not exist"
+  "nota": "Remarcado de 07/12 11:30 após HTTP 400 The requested resource does not exist (falha passageira)"
  },
  {
   "id": "2026-12-07-reel-natal-ao-receber",

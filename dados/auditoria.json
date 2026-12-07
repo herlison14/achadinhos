@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-07 09:00",
+ "gerado": "2026-12-07 13:54",
  "contagem": {
   "MEDIO": 18,
-  "ALTO": 3,
+  "ALTO": 2,
   "INFO": 3
  },
  "achados": [
@@ -143,12 +143,6 @@
    "area": "calendário",
    "texto": "2026-12-09 sem post de produto, Reel",
    "acao": "completar a programação"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "robôs",
-   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
-   "acao": "abrir o log da execução"
   }
  ]
 }
