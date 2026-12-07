@@ -7602,11 +7602,12 @@
    "postagens/2026-12-07-story-22f38da9/01.jpg"
   ],
   "legenda": "Story: Celular Xiaomi Poco M8 5G 256GB 8GB RAM com NFC: R$ 2.299,00 (conferido em 26/11/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "cancelado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 226
+  "num": 226,
+  "nota": "Preço vencido (conferido em 26/11); sem item conferido há ≤3 dias para trocar (Controle 06/12 23:52)"
  },
  {
   "id": "2026-12-07-story-30f6e7fd",
@@ -7622,11 +7623,12 @@
    "postagens/2026-12-07-story-30f6e7fd/01.jpg"
   ],
   "legenda": "Story: Lanterna Recarregável Vonder 80 a 100 Lúmens: R$ 40,00 (conferido em 26/11/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "cancelado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 227
+  "num": 227,
+  "nota": "Preço vencido (conferido em 26/11); sem item conferido há ≤3 dias para trocar (Controle 06/12 23:52)"
  },
  {
   "id": "2026-12-08-story-d99a3369",
