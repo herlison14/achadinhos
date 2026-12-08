@@ -8248,11 +8248,13 @@
    "postagens/2026-12-08-story-56d5e324/01.jpg"
   ],
   "legenda": "Story: Mochila executiva escolar impermeável Bezzter: R$ 63,76 (conferido em 07/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 240
+  "num": 240,
+  "ig_id": "17957098185311917",
+  "publicado_em": "2026-12-08 18:31"
  },
  {
   "id": "2026-12-09-story-160bc6a8",
