@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07 07:20",
+ "atualizado": "2026-12-07 21:10",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -329,6 +329,42 @@
   {
    "nome": "MODA",
    "stories": [
+    {
+     "id": "2026-12-10-story-28eccffc",
+     "data": "2026-12-10",
+     "hora": "18:30",
+     "tema": "Tênis Adidas Lite Racer 4.0",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-10-story-28eccffc/01.jpg"
+    },
+    {
+     "id": "2026-12-09-story-160bc6a8",
+     "data": "2026-12-09",
+     "hora": "11:30",
+     "tema": "Mochila masculina impermeável Dazzore, alça reforçada",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-09-story-160bc6a8/01.jpg"
+    },
+    {
+     "id": "2026-12-08-story-56d5e324",
+     "data": "2026-12-08",
+     "hora": "18:30",
+     "tema": "Mochila executiva escolar impermeável Bezzter",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-08-story-56d5e324/01.jpg"
+    },
+    {
+     "id": "2026-12-08-story-cebbce0e",
+     "data": "2026-12-08",
+     "hora": "11:30",
+     "tema": "Tênis esportivo masculino Olimp para caminhada e academia",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-08-story-cebbce0e/01.jpg"
+    },
     {
      "id": "2026-12-08-story-d99a3369",
      "data": "2026-12-08",
@@ -1055,12 +1091,21 @@
    "nome": "BELEZA",
    "stories": [
     {
-     "id": "2026-12-07-story-ccac0f35",
-     "data": "2026-12-07",
+     "id": "2026-12-10-story-4e050aca",
+     "data": "2026-12-10",
      "hora": "11:30",
-     "tema": "Kit Spa para os Pés Granado Pink",
+     "tema": "Escova secadora Mondial 1200 W, 3 temperaturas",
      "status": "agendado",
      "publicado_em": null,
+     "img": "postagens/2026-12-10-story-4e050aca/01.jpg"
+    },
+    {
+     "id": "2026-12-07-story-ccac0f35",
+     "data": "2026-12-07",
+     "hora": "18:30",
+     "tema": "Kit Spa para os Pés Granado Pink",
+     "status": "publicado",
+     "publicado_em": "2026-12-07 18:31",
      "img": "postagens/2026-12-07-story-ccac0f35/01.jpg"
     },
     {
