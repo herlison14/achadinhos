@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-07",
+ "gerado_em": "2026-12-08",
  "datas_proximas": [
   {
    "nome": "Natal",
    "data": "2026-12-25",
-   "dias": 18,
+   "dias": 17,
    "fase": "esquenta",
    "pauta": "presentes, decoração, ceia, amigo secreto"
   },
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 25,
+   "dias": 24,
    "fase": "esquenta",
    "pauta": "organização, casa, virada, metas"
   }
@@ -27,7 +27,7 @@
   },
   {
    "categoria": "Beleza e cuidados",
-   "quedas": 8
+   "quedas": 10
   },
   {
    "categoria": "Mercado e guloseimas",
