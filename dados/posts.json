@@ -8226,11 +8226,13 @@
    "postagens/2026-12-08-story-cebbce0e/01.jpg"
   ],
   "legenda": "Story: Tênis esportivo masculino Olimp para caminhada e academia: R$ 113,91 (conferido em 07/12/2026) — antes R$ 119,90, queda de 5% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 239
+  "num": 239,
+  "ig_id": "18212011021372403",
+  "publicado_em": "2026-12-08 11:31"
  },
  {
   "id": "2026-12-08-story-56d5e324",
