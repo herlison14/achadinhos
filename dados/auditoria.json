@@ -1,29 +1,11 @@
 {
- "gerado": "2026-12-07 13:54",
+ "gerado": "2026-12-07 23:53",
  "contagem": {
-  "MEDIO": 18,
-  "ALTO": 2,
-  "INFO": 3
+  "INFO": 3,
+  "ALTO": 1,
+  "MEDIO": 16
  },
  "achados": [
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-08 às 11:30, 18:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-09 às 11:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-08-story-d99a3369 (2026-12-08 07:30) vai ser BLOQUEADO: preço de d99a3369 conferido há 12 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -33,7 +15,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "457 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "449 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {

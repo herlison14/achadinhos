@@ -7647,11 +7647,12 @@
    "postagens/2026-12-08-story-d99a3369/01.jpg"
   ],
   "legenda": "Story: Duracell pilha recarregável AA 2500 mAh, 4 unidades: R$ 97,66 (conferido em 26/11/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "cancelado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 228
+  "num": 228,
+  "nota": "Preço vencido (conferido em 26/11); 11:30 e 18:30 de 08/12 já têm Story com item conferido (Controle 07/12 23:52)"
  },
  {
   "id": "2026-11-30-reel-natal-pos-black-friday",
