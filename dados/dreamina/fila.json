@@ -3,7 +3,7 @@
   "id": "2026-12-07-reel-mascote-arvore",
   "data_alvo": "2026-12-07",
   "hora": "20:00",
-  "status": "gerar",
+  "status": "descartada",
   "tema": "Binguinho monta a árvore de Natal",
   "cena": "pendura bolas, coloca a estrela no topo e comemora",
   "clipes": [
@@ -698,7 +698,8 @@
    }
   ],
   "legenda": "Ano novo, casa com vida nova 🌱 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #casa #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-03"
+  "criado": "2026-12-03",
+  "enviado_em": "2026-12-08 20:26"
  },
  {
   "id": "2027-01-04-reel-mascote-mala",
@@ -805,5 +806,111 @@
   ],
   "legenda": "Mesa em ordem, ano novo com foco 📚 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
   "criado": "2026-12-06"
+ },
+ {
+  "id": "2027-01-08-reel-mascote-meias",
+  "data_alvo": "2027-01-08",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho organiza a gaveta de meias",
+  "cena": "separa as meias lisas em pares e guarda na gaveta da cômoda",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um quarto claro com uma cômoda de madeira de gaveta aberta e várias meias lisas coloridas espalhadas em cima da cama",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho olha as meias espalhadas na cama e coça a cabeça"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele junta as meias em pares, uma ao lado da outra"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele ergue um par de meias com as duas mãos, orgulhoso"
+     }
+    ],
+    "fala": "Cada meia no seu par!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo quarto claro, a mesma cômoda de madeira com a gaveta aberta e os pares de meias lisas em cima da cama",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele guarda os pares de meias na gaveta, um por um"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele fecha a gaveta com as duas mãos e levanta os braços, comemorando"
+     }
+    ],
+    "fala": "Gaveta pronta pro ano novo!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Meia com par, gaveta em ordem e ano novo mais leve 🧦 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-08"
+ },
+ {
+  "id": "2027-01-11-reel-mascote-potes",
+  "data_alvo": "2027-01-11",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho prepara os potes de frutas da semana",
+  "cena": "lava as frutas, coloca em potes de vidro e arruma na geladeira",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma cozinha clara com uma bancada de madeira, uma tigela com maçãs, bananas e laranjas e vários potes de vidro com tampa lisa",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho chega animado na bancada e olha as frutas"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele coloca as frutas dentro dos potes de vidro, um pote de cada vez"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele fecha as tampas dos potes e sorri"
+     }
+    ],
+    "fala": "Hoje eu organizo a semana!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma cozinha clara, a mesma bancada de madeira com os potes de vidro cheios de frutas e uma geladeira branca lisa ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele arruma os potes dentro da geladeira aberta, um ao lado do outro"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele fecha a porta da geladeira e acena para a câmera, sorrindo"
+     }
+    ],
+    "fala": "Tudo pronto pra semana!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Frutas nos potes, semana organizada desde o primeiro dia 🍎 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-08"
  }
 ]
