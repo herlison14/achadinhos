@@ -3522,25 +3522,47 @@
     "ccac0f35"
    ],
    "tema": "Story: Kit Spa para os Pés Granado Pink",
-   "lido_em": "2026-12-08 02:28",
-   "horas_no_ar": 8.0,
-   "views": 17,
-   "reach": 16,
+   "lido_em": "2026-12-08 13:53",
+   "horas_no_ar": 19.4,
+   "views": 26,
+   "reach": 25,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "swipe_forward": 1,
+    "tap_forward": 19,
     "tap_exit": 2,
-    "tap_forward": 11
+    "swipe_forward": 1
+   }
+  },
+  "2026-12-08-story-cebbce0e": {
+   "publicado_em": "2026-12-08 11:31",
+   "hora": "11:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "cebbce0e"
+   ],
+   "tema": "Story: Tênis esportivo masculino Olimp para caminhada e academia",
+   "lido_em": "2026-12-08 13:53",
+   "horas_no_ar": 2.4,
+   "views": 8,
+   "reach": 7,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 7
    }
   }
  },
- "atualizado": "2026-12-08 02:28",
+ "atualizado": "2026-12-08 13:53",
  "resumo": {
-  "stories_com_leitura_final": 121,
+  "stories_com_leitura_final": 122,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3751,6 +3773,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 12.5
+   },
+   {
+    "nome": "2026-12-07",
+    "stories": 1,
+    "views_medio": 26.0,
+    "alcance_medio": 25.0,
+    "views_total": 26,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 7.7
    }
   ],
   "por_hora": [
@@ -3836,13 +3868,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 14,
-    "views_medio": 12.0,
-    "alcance_medio": 9.5,
-    "views_total": 156,
+    "stories": 15,
+    "views_medio": 13.0,
+    "alcance_medio": 10.6,
+    "views_total": 182,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 8.5
+    "saidas_pct": 8.3
    },
    {
     "nome": "20:15",
@@ -3888,13 +3920,13 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 17,
-    "views_medio": 16.8,
-    "alcance_medio": 12.8,
-    "views_total": 285,
+    "stories": 18,
+    "views_medio": 17.3,
+    "alcance_medio": 13.5,
+    "views_total": 311,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.6
+    "saidas_pct": 9.4
    },
    {
     "nome": "COZINHA",
@@ -3950,13 +3982,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 114,
-    "views_medio": 13.5,
-    "alcance_medio": 10.4,
-    "views_total": 1483,
+    "stories": 115,
+    "views_medio": 13.6,
+    "alcance_medio": 10.5,
+    "views_total": 1509,
     "respostas": 0,
     "visitas_perfil": 5,
-    "saidas_pct": 9.9
+    "saidas_pct": 9.8
    },
    {
     "nome": "sem_preco",
