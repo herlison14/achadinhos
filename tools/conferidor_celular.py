@@ -151,6 +151,13 @@ def diagnostico(it, t):
         ' | '.join(trechos) or 'nenhum')
 
 
+def foi_para_home(pedida, final):
+    """Loja que tira produto do ar costuma redirecionar para a home (ex.: Havaianas)."""
+    p, f = urllib.parse.urlparse(pedida), urllib.parse.urlparse(final)
+    return (f.netloc.split(':')[0].lower().lstrip('w.') == p.netloc.split(':')[0].lower().lstrip('w.')
+            and f.path.strip('/') == '' and p.path.strip('/') != '')
+
+
 def limpa(u):
     p = urllib.parse.urlparse(u)
     return urllib.parse.urlunparse((p.scheme, p.netloc, p.path, '', '', ''))
@@ -350,7 +357,10 @@ def main(argv=None):
         try:
             url = alvo(it, cache)
             if not url: anota('sem_url'); continue
-            _, t = buscar(url); ultimo[loja] = time.time()
+            final, t = buscar(url); ultimo[loja] = time.time()
+            if foi_para_home(url, final):
+                anota('fora_do_ar'); pend.append('FORA DO AR (a loja mandou para a página inicial, confira na loja antes de remover): [%s] %s (id %s)' % (loja, it['nome'][:45], it['id']))
+                continue
             preco, estado = extrair(loja, t)
             if loja == 'dafiti' and estado == 'sem_estoque': estado = 'sem_dado'   # leitura por robô marca tudo esgotado (CLAUDE.md)
         except Bloqueio as e:
