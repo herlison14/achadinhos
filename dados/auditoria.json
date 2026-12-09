@@ -1,11 +1,17 @@
 {
- "gerado": "2026-12-08 21:11",
+ "gerado": "2026-12-08 23:04",
  "contagem": {
+  "ALTO": 2,
   "INFO": 3,
-  "ALTO": 1,
-  "MEDIO": 14
+  "MEDIO": 4
  },
  "achados": [
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-11-story-4fc063e5 (2026-12-11 18:30) vai ser BLOQUEADO: a legenda não traz o preço atual R$ 79,81 de 4fc063e5",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -13,28 +19,22 @@
    "acao": "já resolvido em 12/11/2026; nada a fazer"
   },
   {
-   "nivel": "ALTO",
+   "nivel": "MEDIO",
    "area": "preços",
-   "texto": "440 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "167 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "21 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "18 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "32 itens já fora do site (mais de 30 dias)",
+   "texto": "31 itens já fora do site (mais de 30 dias)",
    "acao": ""
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja shopee conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
   },
   {
    "nivel": "MEDIO",
@@ -45,67 +45,7 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "nenhum item da loja kabum conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
    "texto": "nenhum item da loja nike conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja dafiti conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja docebeleza conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja puma conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja hope conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja havaianas conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja reserva conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja lauri conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja mizuno conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja polishop conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
@@ -113,6 +53,12 @@
    "area": "calendário",
    "texto": "2026-12-08 sem post de produto",
    "acao": "completar a programação"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
