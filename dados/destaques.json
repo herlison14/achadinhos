@@ -1,9 +1,27 @@
 {
- "atualizado": "2026-12-08 21:09",
+ "atualizado": "2026-12-09 10:23",
  "areas": [
   {
    "nome": "OFERTAS",
    "stories": [
+    {
+     "id": "2026-12-18-story-site",
+     "data": "2026-12-18",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-18-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-15-story-site",
+     "data": "2026-12-15",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-15-story-site/01.jpg"
+    },
     {
      "id": "2026-12-12-story-site",
      "data": "2026-12-12",
@@ -162,6 +180,15 @@
   {
    "nome": "TECH",
    "stories": [
+    {
+     "id": "2026-12-16-story-e4965267",
+     "data": "2026-12-16",
+     "hora": "11:30",
+     "tema": "Fone Bluetooth Samsung Galaxy Buds Core",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-16-story-e4965267/01.jpg"
+    },
     {
      "id": "2026-12-07-story-30f6e7fd",
      "data": "2026-12-07",
@@ -1091,6 +1118,15 @@
    "nome": "BELEZA",
    "stories": [
     {
+     "id": "2026-12-14-story-b905b372",
+     "data": "2026-12-14",
+     "hora": "18:30",
+     "tema": "Creme facial Nivea em lata, 56 g",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-14-story-b905b372/01.jpg"
+    },
+    {
      "id": "2026-12-11-story-4fc063e5",
      "data": "2026-12-11",
      "hora": "18:30",
@@ -1365,6 +1401,24 @@
   {
    "nome": "COZINHA",
    "stories": [
+    {
+     "id": "2026-12-15-story-c921991d",
+     "data": "2026-12-15",
+     "hora": "11:30",
+     "tema": "Jogo de panelas Tramontina Turim antiaderente, 10 peças",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-15-story-c921991d/01.jpg"
+    },
+    {
+     "id": "2026-12-14-story-9e5741a0",
+     "data": "2026-12-14",
+     "hora": "11:30",
+     "tema": "Jogo de potes herméticos Electrolux, 10 peças",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-14-story-9e5741a0/01.jpg"
+    },
     {
      "id": "2026-12-11-story-670b2f11",
      "data": "2026-12-11",
