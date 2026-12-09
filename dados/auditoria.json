@@ -1,16 +1,11 @@
 {
- "gerado": "2026-12-08 23:54",
+ "gerado": "2026-12-09 12:25",
  "contagem": {
-  "MEDIO": 6,
-  "INFO": 3
+  "INFO": 2,
+  "MEDIO": 5,
+  "ALTO": 1
  },
  "achados": [
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "2026-12-09-casa-ferramentas-magalu está só 'planejado' para 2026-12-09 12:30 (não vai sair sozinho)",
-   "acao": "aprovar (agendado) ou cancelar"
-  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -20,7 +15,7 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "167 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "171 de 480 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -48,16 +43,16 @@
    "acao": "incluir na próxima conferência"
   },
   {
-   "nivel": "INFO",
+   "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-12-08 sem post de produto",
+   "texto": "2026-12-11 sem post de Reel",
    "acao": "completar a programação"
   },
   {
-   "nivel": "MEDIO",
-   "area": "calendário",
-   "texto": "2026-12-09 sem post de produto",
-   "acao": "completar a programação"
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
