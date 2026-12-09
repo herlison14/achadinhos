@@ -203,6 +203,12 @@ def calibrar(leituras):
     return por
 
 
+def _ajustador(repo):
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('ajustar_posts', os.path.join(repo, 'tools', 'ajustar_posts.py'))
+    m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
+
+
 def ler_json(p, pad):
     try:
         with open(p, encoding='utf-8') as f: return json.load(f)
@@ -230,12 +236,21 @@ def desfazer(repo, sem_git):
     return 1
 
 
-def etapas(repo, arq, estado):
-    """atualizar + build + status + sincronia. Devolve 0 ou o código de falha."""
+def etapas(repo, arq, estado, ajustaveis=frozenset()):
+    """atualizar + build + (ajuste de legenda/cards/Stories) + status + sincronia. Devolve 0 ou o código de falha."""
     py = [sys.executable, '-I']
+    antigos = {i['id']: i['preco'] for i in ler_json(os.path.join(repo, 'dados/itens.json'), [])}
     for e in (['tools/vigia.py', 'atualizar', arq], ['tools/vigia.py', 'build']):
         r = sh(py + e, repo); print(r.stdout[-1200:])
         if r.returncode: print('FALHOU:', e[1], r.stderr[-400:]); return 1
+    if ajustaveis:
+        mud = {}
+        with open(arq, encoding='utf-8') as f:
+            for l in list(csv.reader(f, delimiter=';'))[1:]:
+                if l and l[0] in ajustaveis and l[0] in antigos and antigos[l[0]] != l[1]: mud[l[0]] = (antigos[l[0]], l[1])
+        try: rc = _ajustador(repo).ajustar(repo, mud)
+        except Exception as e: print('AJUSTE falhou (%s: %s)' % (type(e).__name__, e)); rc = 1
+        if rc: print('AJUSTE de posts falhou: nada será publicado.'); return 3
     with open(os.path.join(repo, 'dados', 'celular.json'), 'w', encoding='utf-8', newline='\n') as f:
         json.dump(estado, f, ensure_ascii=False, indent=1); f.write('\n')
     r = sh(py + ['tools/sincronia.py'], repo); print(r.stdout[-1200:])
@@ -256,13 +271,13 @@ def escrever_csv(arq, aplic, hoje, repo, refeito):
     return n
 
 
-def aplicar_e_publicar(repo, arq, hoje, aplic, estado, sem_git):
+def aplicar_e_publicar(repo, arq, hoje, aplic, estado, sem_git, ajustaveis=frozenset()):
     for tentativa in range(1, 5):
         if tentativa > 1 and not sem_git:
             ok, msg = preparar_repo(repo)
             if not ok: print(msg); return 2
         n = escrever_csv(arq, aplic, hoje, repo, tentativa > 1)
-        rc = etapas(repo, arq, estado)
+        rc = etapas(repo, arq, estado, ajustaveis)
         if rc: desfazer(repo, sem_git); print('Alteração local desfeita (CSV mantido: %s).' % arq); return rc
         if sem_git: return 0
         sh(['git', 'add', '-A'], repo)
@@ -281,6 +296,7 @@ def main(argv=None):
     ap.add_argument('--lojas', default='', help='só estas lojas, ex.: amazon,magalu')
     ap.add_argument('--aplicar', action='store_true', help='grava, regenera, confere e publica (exige teste prévio)')
     ap.add_argument('--sem-git', action='store_true', help='só para testes: não faz fetch/commit/push')
+    ap.add_argument('--sem-ajuste', action='store_true', help='não ajusta legenda/cards/Stories de posts pendentes: item com preço novo fica PRESO (comportamento antigo)')
     ap.add_argument('--limite-variacao', type=float, default=0.25, help='variação máxima aceita sozinha (0,25 = 25%%); acima disso vai para conferir à mão')
     a = ap.parse_args(argv)
     LIMITE[0] = a.limite_variacao
@@ -301,7 +317,12 @@ def main(argv=None):
 
     itens, posts = ler_json(os.path.join(repo, 'dados/itens.json'), []), ler_json(os.path.join(repo, 'dados/posts.json'), [])
     cache = ler_json(CACHE, {})
-    hoje = agora.date(); ativos = posts_ativos(posts)
+    hoje = agora.date(); ativos = posts_ativos(posts); ajuste_ok = False
+    if not a.sem_ajuste and ativos:
+        try: ok, motivo = _ajustador(repo).capaz(repo)
+        except Exception as e: ok, motivo = False, 'módulo ajustar_posts indisponível (%s)' % type(e).__name__
+        ajuste_ok = ok
+        if not ok: print('Ajuste automático de posts desligado: %s (item em post agendado com preço novo fica PRESO).' % motivo)
     lojas = {x.strip() for x in a.lojas.split(',') if x.strip()}
     lista = escolher(itens, posts, a.limite, lojas, hoje)
     print('Conferindo %d itens\n' % len(lista))
@@ -331,6 +352,14 @@ def main(argv=None):
         leituras.append((it, preco, classificar(it, preco, ativos)))
 
     json.dump(cache, open(CACHE, 'w'))
+    # ---- ajuste automático: item PRESO cujos posts pendentes o celular sabe refazer passa a 'mudou'
+    ajustaveis = set()
+    if ajuste_ok:
+        presos = {i['id']: i['preco'] for i, _, (c, _v) in leituras if c == 'preso'}
+        if presos:
+            ajustaveis = _ajustador(repo).ajustaveis(repo, presos)
+            leituras = [(i, p, ('mudou', v) if (c == 'preso' and i['id'] in ajustaveis) else (c, v)) for i, p, (c, v) in leituras]
+            if ajustaveis: print('Ajuste automático: %d item(ns) em post pendente serão ajustados (legenda, cards e Stories).' % len(ajustaveis))
     # ---- calibração por loja
     por = calibrar([(i, p, c) for i, p, c in leituras]); novo_cal = dict(cal); live_ruim = set()
     for loja, (n, k) in por.items():
@@ -383,7 +412,7 @@ def main(argv=None):
     os.makedirs(SAIDA, exist_ok=True)
     arq = os.path.join(SAIDA, 'precos_%s.csv' % hoje.isoformat())
     print('CSV:', arq)
-    return aplicar_e_publicar(repo, arq, hoje, aplic, estado, a.sem_git)
+    return aplicar_e_publicar(repo, arq, hoje, aplic, estado, a.sem_git, {x[0]['id'] for x in aplic} & ajustaveis)
 
 
 if __name__ == '__main__':

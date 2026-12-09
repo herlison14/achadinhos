@@ -192,7 +192,7 @@ def S2(amb):
     ESTADO['preco'] = preco_com(mods); h0 = amb.remoto_head()
     from_texto = lambda: subprocess.run([sys.executable, '-I', 'tools/instagram.py', 'testar'], cwd=amb.cel, text=True, capture_output=True)
     antes = from_texto()
-    rc, out = rodar(amb, '--aplicar', '--limite', '500')
+    rc, out = rodar(amb, '--aplicar', '--limite', '500', '--sem-ajuste')   # comportamento antigo: item em post agendado fica PRESO
     chk('rc 0', rc == 0, out[-400:]); chk('um commit novo no GitHub', git(amb.remoto, 'rev-list', '--count', 'main') == str(int(git(amb.remoto, 'rev-list', '--count', h0)) + 1))
     chk('PUBLICADO', 'PUBLICADO' in out, out[-300:]); chk('sincronia OK', 'SINCRONIA: OK' in out)
     novo = {x['id']: x for x in json.load(open(os.path.join(amb.cel, 'dados/itens.json'), encoding='utf-8'))}

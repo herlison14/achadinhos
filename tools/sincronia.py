@@ -172,6 +172,11 @@ def main():
     if velhos:
         avisos.append('%d item(ns) sem conferência há mais de 7 dias (não vão ao Telegram/Instagram)' % len(velhos))
 
+    # marcadores de conflito de merge esquecidos (08/12/2026: commit 6fbe9ba quebrou o site e o quedas.json)
+    for arq in ('index.html', 'dados/quedas.json', 'dados/itens.json', 'dados/posts.json', 'dados/historico.json', 'ig/index.html'):
+        try: txt = open(os.path.join(RAIZ, arq), encoding='utf-8').read()
+        except OSError: continue
+        if re.search(r'^(<<<<<<< |>>>>>>> |=======$)', txt, re.M): erros.append('marcador de conflito de merge em ' + arq)
     for s in varrer_segredos():
         erros.append('possível segredo no repositório público: ' + s)
 
