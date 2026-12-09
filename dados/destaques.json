@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08 09:13",
+ "atualizado": "2026-12-08 21:09",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -352,8 +352,8 @@
      "data": "2026-12-08",
      "hora": "18:30",
      "tema": "Mochila executiva escolar impermeável Bezzter",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-08 18:31",
      "img": "postagens/2026-12-08-story-56d5e324/01.jpg"
     },
     {
@@ -361,8 +361,8 @@
      "data": "2026-12-08",
      "hora": "11:30",
      "tema": "Tênis esportivo masculino Olimp para caminhada e academia",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-08 11:31",
      "img": "postagens/2026-12-08-story-cebbce0e/01.jpg"
     },
     {
@@ -1091,6 +1091,15 @@
    "nome": "BELEZA",
    "stories": [
     {
+     "id": "2026-12-11-story-4fc063e5",
+     "data": "2026-12-11",
+     "hora": "18:30",
+     "tema": "Cetaphil creme hidratante",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-11-story-4fc063e5/01.jpg"
+    },
+    {
      "id": "2026-12-10-story-4e050aca",
      "data": "2026-12-10",
      "hora": "11:30",
@@ -1356,6 +1365,15 @@
   {
    "nome": "COZINHA",
    "stories": [
+    {
+     "id": "2026-12-11-story-670b2f11",
+     "data": "2026-12-11",
+     "hora": "11:30",
+     "tema": "Air Fryer Mondial New Pratic 3,5 L com timer",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-11-story-670b2f11/01.jpg"
+    },
     {
      "id": "2026-12-06-story-ce46f4cc",
      "data": "2026-12-06",

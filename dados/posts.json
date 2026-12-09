@@ -8271,7 +8271,7 @@
   "imagens": [
    "postagens/2026-12-09-story-160bc6a8/01.jpg"
   ],
-  "legenda": "Story: Mochila masculina impermeável Dazzore, alça reforçada: R$ 65,69 (conferido em 07/12/2026). Publicidade: links de afiliado.",
+  "legenda": "Story: Mochila masculina impermeável Dazzore, alça reforçada: R$ 57,81 (conferido em 08/12/2026) — antes R$ 65,69, queda de 12% no histórico. Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8291,7 +8291,7 @@
   "imagens": [
    "postagens/2026-12-10-story-4e050aca/01.jpg"
   ],
-  "legenda": "Story: Escova secadora Mondial 1200 W, 3 temperaturas: R$ 99,90 (conferido em 07/12/2026) — antes R$ 104,41, queda de 4% no histórico. Publicidade: links de afiliado.",
+  "legenda": "Story: Escova secadora Mondial 1200 W, 3 temperaturas: R$ 99,90 (conferido em 08/12/2026). Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8311,7 +8311,7 @@
   "imagens": [
    "postagens/2026-12-10-story-28eccffc/01.jpg"
   ],
-  "legenda": "Story: Tênis Adidas Lite Racer 4.0: R$ 209,99 (conferido em 07/12/2026). Publicidade: links de afiliado.",
+  "legenda": "Story: Tênis Adidas Lite Racer 4.0: R$ 179,99 (conferido em 08/12/2026) — antes R$ 209,99, queda de 14% no histórico. Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8332,5 +8332,45 @@
   "status": "agendado",
   "video": "postagens/2026-12-09-reel-natal-luzes-seguras/reel.mp4",
   "legenda": "Luzes de Natal com segurança 🎄\n\n1️⃣ Teste antes: Ligue o pisca-pisca no chão para ver se todas as luzes acendem\n2️⃣ Não sobrecarregue: Evite ligar vários enfeites na mesma tomada ou extensão\n3️⃣ Desligue ao sair: Tire da tomada quando for dormir ou sair de casa\n\nNatal bonito é Natal seguro.\n\nGostou? Curte, salva e manda pra quem vai decorar. Link na bio 🔗\n\nOs preços podem mudar: confirme na loja antes de comprar.\n\nPublicidade: links de afiliado.\n\n#natal #decoracaodenatal #achadinhos #dicasdecasa #comprasonline"
+ },
+ {
+  "id": "2026-12-11-story-670b2f11",
+  "data": "2026-12-11",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Air Fryer Mondial New Pratic 3,5 L com timer",
+  "produtos": [
+   "670b2f11"
+  ],
+  "imagens": [
+   "postagens/2026-12-11-story-670b2f11/01.jpg"
+  ],
+  "legenda": "Story: Air Fryer Mondial New Pratic 3,5 L com timer: R$ 245,61 (conferido em 08/12/2026) — antes R$ 350,46, queda de 30% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "COZINHA",
+  "num": 244
+ },
+ {
+  "id": "2026-12-11-story-4fc063e5",
+  "data": "2026-12-11",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Cetaphil creme hidratante",
+  "produtos": [
+   "4fc063e5"
+  ],
+  "imagens": [
+   "postagens/2026-12-11-story-4fc063e5/01.jpg"
+  ],
+  "legenda": "Story: Cetaphil creme hidratante: R$ 113,26 (conferido em 07/12/2026) — antes R$ 129,90, queda de 13% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "BELEZA",
+  "num": 245
  }
 ]
