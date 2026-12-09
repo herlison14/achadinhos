@@ -343,6 +343,12 @@ def main(argv=None):
         except Bloqueio as e:
             bloqueios[loja] = bloqueios.get(loja, 0) + 1; ultimo[loja] = time.time()
             anota('bloqueado'); print('  [%s] BLOQUEIO (%s): %s' % (loja, e, it['nome'][:40])); continue
+        except urllib.error.HTTPError as e:
+            ultimo[loja] = time.time()
+            if e.code in (404, 410):
+                anota('fora_do_ar'); pend.append('FORA DO AR (HTTP %d, confira na loja antes de remover): [%s] %s (id %s)' % (e.code, loja, it['nome'][:45], it['id']))
+            else: anota('erro_http_%d' % e.code)
+            print('  [%s] erro (HTTP %d): %s' % (loja, e.code, it['nome'][:40])); continue
         except Exception as e:
             ultimo[loja] = time.time(); anota('erro'); print('  [%s] erro (%s): %s' % (loja, type(e).__name__, it['nome'][:40])); continue
         if preco is None:
