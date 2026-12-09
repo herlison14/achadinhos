@@ -752,7 +752,8 @@
    }
   ],
   "legenda": "Ano novo, mala pronta e vontade de viajar 🧳 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #viagem #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-06"
+  "criado": "2026-12-06",
+  "enviado_em": "2026-12-09 20:30"
  },
  {
   "id": "2027-01-06-reel-mascote-mesa-estudos",
@@ -912,5 +913,58 @@
   ],
   "legenda": "Frutas nos potes, semana organizada desde o primeiro dia 🍎 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
   "criado": "2026-12-08"
+ },
+ {
+  "id": "2027-01-13-reel-mascote-bolsa-treino",
+  "data_alvo": "2027-01-13",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho arruma a bolsa de treino para o ano novo",
+  "cena": "coloca toalha, garrafa de água e tapete de ioga dentro da bolsa e fecha o zíper",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um quarto claro com uma cadeira de madeira, uma bolsa esportiva aberta em cima da cadeira, uma toalha lisa dobrada, uma garrafa de água lisa e um tapete de ioga enrolado ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho chega animado perto da cadeira e olha a bolsa aberta"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele coloca a toalha lisa e a garrafa de água dentro da bolsa, um item de cada vez"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele pega o tapete de ioga enrolado e sorri"
+     }
+    ],
+    "fala": "Ano novo, treino novo!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo quarto claro, a mesma cadeira de madeira e a mesma bolsa esportiva, agora quase cheia",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele guarda o tapete de ioga na bolsa e puxa o zíper até fechar"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele coloca a bolsa fechada ao lado dele e acena para a câmera, sorrindo"
+     }
+    ],
+    "fala": "Bolsa pronta, vamos treinar!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Bolsa arrumada, ano novo começando com o pé direito 💪 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #treino #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-09"
  }
 ]
