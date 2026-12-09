@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08 08:49",
+ "atualizado": "2026-12-09 09:41",
  "conta": "1454195468070817",
  "periodo": "últimos 30 dias",
  "total_gasto": 72.15,
@@ -9,10 +9,10 @@
    "status": "ACTIVE",
    "objetivo": "LINK_CLICKS",
    "gasto": 63.02,
-   "impressoes": 9526,
+   "impressoes": 9517,
    "cliques": 301,
    "cliques_saida": 292,
-   "alcance": 8470,
+   "alcance": 8453,
    "ctr": 3.16,
    "cpc": 0.21
   },
