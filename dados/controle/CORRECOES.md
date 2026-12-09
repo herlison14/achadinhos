@@ -35,6 +35,7 @@ correção nova, escreva aqui: a tarefa lê o arquivo inteiro antes de agir.
 | Legenda sem o preço atual | Trocar só o preço na legenda pelo preço já gravado em `dados/itens.json` (nunca inventar). Story: `FONTES=/tmp/f python3 -I tools/stories.py --refazer`. Feed com cards: `FONTES=/tmp/f python3 -I tools/cards.py postagens ID`. |
 | Preço com mais de 7 dias num post das **próximas 14 h** (a conferência das 11:07 não chega a tempo) | Story: marcar `cancelado` com `nota` "Preço vencido (conferido em DD/MM); trocado por item conferido" e preencher o horário com `stories.py` (só usa item conferido há ≤ 3 dias). Feed de produto: não mexe, avisa. |
 | Preço com mais de 7 dias em post mais distante | Não mexe: a conferência diária resolve; avisar só se o Chrome não rodou no dia. |
+| **Amazon sem conferência** (08/12/2026: o Claude in Chrome bloqueia amazon.com.br por segurança e o WebFetch recebe `robots_disallowed`; 74 itens parados desde 23/11) | Não contornar. Nenhuma ferramenta do Claude lê Amazon. Só o celular-servidor (`conferidor_celular.py`, IP de casa) ou o Herlison pelo Chrome dele. Avisar todo dia na notificação enquanto houver item Amazon com mais de 7 dias; item com 25+ dias sai do site sozinho. |
 
 ### 3. Stories
 | Sintoma | Correção automática |
