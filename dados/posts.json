@@ -8484,5 +8484,161 @@
    "postagens/2026-12-12-airfryer-panelas-magalu/06.jpg"
   ],
   "num": 249
+ },
+ {
+  "id": "2026-12-15-ano-novo-checklist-casa",
+  "data": "2026-12-15",
+  "hora": "17:30",
+  "formato": "carrossel",
+  "loja": "todas",
+  "tema": "Ano Novo: checklist de organização da casa",
+  "canal": "ig",
+  "produtos": [],
+  "sem_preco": true,
+  "objetivo": "salvar",
+  "status": "agendado",
+  "nota": "Post de crescimento (sem preço), criado em 08/12/2026.",
+  "imagens": [
+   "postagens/2026-12-15-ano-novo-checklist-casa/01.jpg",
+   "postagens/2026-12-15-ano-novo-checklist-casa/02.jpg",
+   "postagens/2026-12-15-ano-novo-checklist-casa/03.jpg",
+   "postagens/2026-12-15-ano-novo-checklist-casa/04.jpg"
+  ],
+  "legenda": "Quer começar 2027 com a casa em ordem? 🏠\n\nSalva esse checklist: veja o que você já tem, anote o que falta de verdade, meça o espaço e compare preço com a data da conferência antes de decidir.\n\nNo site você acha as ofertas por categoria e por loja. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #anonovo #organizacao #casa #dicasdecompra"
+ },
+ {
+  "id": "2026-12-20-natal-ultimo-domingo-manda-pra-alguem",
+  "data": "2026-12-20",
+  "hora": "10:30",
+  "formato": "carrossel",
+  "loja": "todas",
+  "tema": "Último domingo antes do Natal: manda pra quem ainda não comprou",
+  "canal": "ig",
+  "produtos": [],
+  "sem_preco": true,
+  "objetivo": "enviar",
+  "status": "agendado",
+  "nota": "Post de crescimento (sem preço), criado em 08/12/2026.",
+  "imagens": [
+   "postagens/2026-12-20-natal-ultimo-domingo-manda-pra-alguem/01.jpg",
+   "postagens/2026-12-20-natal-ultimo-domingo-manda-pra-alguem/02.jpg",
+   "postagens/2026-12-20-natal-ultimo-domingo-manda-pra-alguem/03.jpg",
+   "postagens/2026-12-20-natal-ultimo-domingo-manda-pra-alguem/04.jpg"
+  ],
+  "legenda": "Conhece alguém que deixa tudo pra última hora? 🎁\n\nManda esse post pra essa pessoa: defina quem falta presentear, procure por categoria no site e confirme preço e prazo na loja antes de pagar.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #natal #presentes #dicasdecompra #ofertas"
+ },
+ {
+  "id": "2026-12-14-story-9e5741a0",
+  "data": "2026-12-14",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Jogo de potes herméticos Electrolux, 10 peças",
+  "produtos": [
+   "9e5741a0"
+  ],
+  "imagens": [
+   "postagens/2026-12-14-story-9e5741a0/01.jpg"
+  ],
+  "legenda": "Story: Jogo de potes herméticos Electrolux, 10 peças: R$ 88,10 (conferido em 08/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "COZINHA",
+  "num": 250
+ },
+ {
+  "id": "2026-12-14-story-b905b372",
+  "data": "2026-12-14",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Creme facial Nivea em lata, 56 g",
+  "produtos": [
+   "b905b372"
+  ],
+  "imagens": [
+   "postagens/2026-12-14-story-b905b372/01.jpg"
+  ],
+  "legenda": "Story: Creme facial Nivea em lata, 56 g: R$ 21,69 (conferido em 07/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "BELEZA",
+  "num": 251
+ },
+ {
+  "id": "2026-12-15-story-c921991d",
+  "data": "2026-12-15",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Jogo de panelas Tramontina Turim antiaderente, 10 peças",
+  "produtos": [
+   "c921991d"
+  ],
+  "imagens": [
+   "postagens/2026-12-15-story-c921991d/01.jpg"
+  ],
+  "legenda": "Story: Jogo de panelas Tramontina Turim antiaderente, 10 peças: R$ 298,80 (conferido em 08/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "COZINHA",
+  "num": 252
+ },
+ {
+  "id": "2026-12-15-story-site",
+  "data": "2026-12-15",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: preço com data de conferência",
+  "produtos": [],
+  "imagens": [
+   "postagens/2026-12-15-story-site/01.jpg"
+  ],
+  "legenda": "Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": true,
+  "area": "OFERTAS"
+ },
+ {
+  "id": "2026-12-16-story-e4965267",
+  "data": "2026-12-16",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Fone Bluetooth Samsung Galaxy Buds Core",
+  "produtos": [
+   "e4965267"
+  ],
+  "imagens": [
+   "postagens/2026-12-16-story-e4965267/01.jpg"
+  ],
+  "legenda": "Story: Fone Bluetooth Samsung Galaxy Buds Core: R$ 203,40 (conferido em 07/12/2026) — antes R$ 228,60, queda de 11% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "TECH",
+  "num": 253
+ },
+ {
+  "id": "2026-12-18-story-site",
+  "data": "2026-12-18",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: preço com data de conferência",
+  "produtos": [],
+  "imagens": [
+   "postagens/2026-12-18-story-site/01.jpg"
+  ],
+  "legenda": "Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": true,
+  "area": "OFERTAS"
  }
 ]
