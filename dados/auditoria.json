@@ -1,16 +1,15 @@
 {
- "gerado": "2026-12-08 23:04",
+ "gerado": "2026-12-08 23:54",
  "contagem": {
-  "ALTO": 2,
-  "INFO": 3,
-  "MEDIO": 4
+  "MEDIO": 6,
+  "INFO": 3
  },
  "achados": [
   {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-11-story-4fc063e5 (2026-12-11 18:30) vai ser BLOQUEADO: a legenda não traz o preço atual R$ 79,81 de 4fc063e5",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "2026-12-09-casa-ferramentas-magalu está só 'planejado' para 2026-12-09 12:30 (não vai sair sozinho)",
+   "acao": "aprovar (agendado) ou cancelar"
   },
   {
    "nivel": "INFO",
@@ -55,10 +54,10 @@
    "acao": "completar a programação"
   },
   {
-   "nivel": "ALTO",
-   "area": "robôs",
-   "texto": "fluxo 'Sincronia (site, painel e canais)' falhou 1 vez(es) nas últimas 26 h",
-   "acao": "abrir o log da execução"
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-09 sem post de produto",
+   "acao": "completar a programação"
   }
  ]
 }
