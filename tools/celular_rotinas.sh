@@ -41,7 +41,7 @@ case "$1" in
     if [ "$1" = "conferir" ]; then ARGS="--aplicar --limite 120"; else ARGS="--limite 150"; fi
     python3 -I tools/conferidor_celular.py $ARGS > "$SAIDA" 2>&1; RC=$?
     cat "$SAIDA" >> "$LOG"
-    TRECHO="$(sed -n '/^Resumo por loja:/,$p' "$SAIDA" | head -45)"
+    TRECHO="$(sed -n '/^Resumo por loja:/,$p' "$SAIDA" | head -70)"
     [ -n "$TRECHO" ] || TRECHO="$(tail -15 "$SAIDA")"
     rm -f "$SAIDA"
     avisar "Conferidor ($1) terminou (código $RC).

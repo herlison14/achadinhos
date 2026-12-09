@@ -138,6 +138,19 @@ def extrair(loja, t):
 
 
 # ---------- onde ler ----------
+def diagnostico(it, t):
+    """1 linha por loja 'sem dado': o que a página trouxe, para eu consertar o leitor sem adivinhar."""
+    ld = len(re.findall(r'application/ld\+json', t, re.I))
+    pr = len(re.findall(r'["\']price["\']', t, re.I))
+    meta = 'meta' if re.search(r'(itemprop|property)=["\'](price|product:price:amount|og:price:amount)', t, re.I) else 'sem-meta'
+    sem_tags = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>', ' ', t)))
+    trechos = [sem_tags[max(0, m.start() - 35):m.end() + 25] for m in list(re.finditer(r'R\$\s*[\d.]+,\d{2}', sem_tags))[:2]]
+    titulo = re.search(r'<title[^>]*>(.*?)</title>', t, re.S | re.I)
+    return '[%s] id %s: %d KB, ld+json %d, "price" %d, %s, título "%s", R$ no texto: %s' % (
+        it['loja'], it['id'], len(t) // 1024, ld, pr, meta, (titulo.group(1).strip()[:50] if titulo else '-'),
+        ' | '.join(trechos) or 'nenhum')
+
+
 def limpa(u):
     p = urllib.parse.urlparse(u)
     return urllib.parse.urlunparse((p.scheme, p.netloc, p.path, '', '', ''))
@@ -327,7 +340,7 @@ def main(argv=None):
     lista = escolher(itens, posts, a.limite, lojas, hoje)
     print('Conferindo %d itens\n' % len(lista))
 
-    leituras, pend, resumo, bloqueios, ultimo = [], [], {}, {}, {}
+    leituras, pend, resumo, bloqueios, ultimo, diag = [], [], {}, {}, {}, {}
     for it in lista:
         loja = it['loja']; r = resumo.setdefault(loja, {})
         def anota(k): r[k] = r.get(k, 0) + 1
@@ -353,6 +366,7 @@ def main(argv=None):
             ultimo[loja] = time.time(); anota('erro'); print('  [%s] erro (%s): %s' % (loja, type(e).__name__, it['nome'][:40])); continue
         if preco is None:
             anota(estado)
+            if estado == 'sem_dado' and loja not in diag: diag[loja] = diagnostico(it, t)
             if estado == 'sem_estoque': pend.append('SEM ESTOQUE: [%s] %s (id %s)' % (loja, it['nome'][:45], it['id']))
             continue
         leituras.append((it, preco, classificar(it, preco, ativos)))
@@ -401,6 +415,7 @@ def main(argv=None):
         sel = '' if not c else ('  [calibração %d%%: %s]' % (c['taxa'] * 100, 'LIBERADA' if c['liberada'] else 'NÃO liberada'))
         print('  %-10s %s%s' % (loja, ', '.join('%s %d' % (k, v) for k, v in sorted(r.items())), sel))
     for p in pend[:25]: print('  !', p)
+    for d in diag.values(): print('  ?', d)
     print('\nLidos: %d de %d | aplicáveis: %d | presos: %d | suspeitos: %d | lojas ainda não calibradas: %d leituras' % (
         len(leituras), len(lista), len(aplic), cont['preso'], cont['suspeito'], cont['nao_calibrada']))
     print('Shopee, AliExpress e adidas continuam na rotina do computador.')
