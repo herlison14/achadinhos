@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-08 13:53",
+ "gerado": "2026-12-08 21:11",
  "contagem": {
   "INFO": 3,
   "ALTO": 1,
-  "MEDIO": 16
+  "MEDIO": 14
  },
  "achados": [
   {
@@ -15,7 +15,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "449 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "440 de 481 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -112,18 +112,6 @@
    "nivel": "INFO",
    "area": "calendário",
    "texto": "2026-12-08 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
-   "texto": "2026-12-09 sem post de produto, Reel",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
-   "texto": "2026-12-10 sem post de produto",
    "acao": "completar a programação"
   }
  ]
