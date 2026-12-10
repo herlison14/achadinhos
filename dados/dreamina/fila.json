@@ -57,7 +57,7 @@
   "id": "2026-12-09-reel-mascote-embrulho",
   "data_alvo": "2026-12-09",
   "hora": "20:00",
-  "status": "gerar",
+  "status": "descartada",
   "tema": "Binguinho embrulha presentes",
   "cena": "se enrola na fita adesiva e acaba com o presente laçado",
   "clipes": [
@@ -759,7 +759,7 @@
   "id": "2027-01-06-reel-mascote-mesa-estudos",
   "data_alvo": "2027-01-06",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "gerar",
   "tema": "Binguinho arruma a mesa de estudos para o ano novo",
   "cena": "junta cadernos lisos, guarda os lápis no pote e acende o abajur",
   "clipes": [
@@ -806,7 +806,8 @@
    }
   ],
   "legenda": "Mesa em ordem, ano novo com foco 📚 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-06"
+  "criado": "2026-12-06",
+  "enviado_em": "2026-12-10 20:30"
  },
  {
   "id": "2027-01-08-reel-mascote-meias",
