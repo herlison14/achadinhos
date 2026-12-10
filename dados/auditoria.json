@@ -1,16 +1,10 @@
 {
- "gerado": "2026-12-10 03:24",
+ "gerado": "2026-12-10 13:55",
  "contagem": {
-  "MEDIO": 6,
-  "INFO": 2
+  "INFO": 2,
+  "MEDIO": 5
  },
  "achados": [
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-12 às 11:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
   {
    "nivel": "INFO",
    "area": "telegram",
