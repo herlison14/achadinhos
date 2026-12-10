@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09 10:23",
+ "atualizado": "2026-12-10 12:48",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -36,8 +36,8 @@
      "data": "2026-12-09",
      "hora": "18:30",
      "tema": "preço com data de conferência",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-09 18:31",
      "img": "postagens/2026-12-09-story-site/01.jpg"
     },
     {
@@ -370,8 +370,8 @@
      "data": "2026-12-09",
      "hora": "11:30",
      "tema": "Mochila masculina impermeável Dazzore, alça reforçada",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-09 11:31",
      "img": "postagens/2026-12-09-story-160bc6a8/01.jpg"
     },
     {
@@ -1140,8 +1140,8 @@
      "data": "2026-12-10",
      "hora": "11:30",
      "tema": "Escova secadora Mondial 1200 W, 3 temperaturas",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-10 11:31",
      "img": "postagens/2026-12-10-story-4e050aca/01.jpg"
     },
     {

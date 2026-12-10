@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-09",
+ "gerado_em": "2026-12-10",
  "datas_proximas": [
   {
    "nome": "Natal",
    "data": "2026-12-25",
-   "dias": 16,
+   "dias": 15,
    "fase": "esquenta",
    "pauta": "presentes, decoração, ceia, amigo secreto"
   },
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 23,
+   "dias": 22,
    "fase": "esquenta",
    "pauta": "organização, casa, virada, metas"
   }
@@ -45,11 +45,11 @@
   },
   {
    "categoria": "Casa e cozinha",
-   "itens": 101
+   "itens": 98
   },
   {
    "categoria": "Beleza e cuidados",
-   "itens": 57
+   "itens": 56
   },
   {
    "categoria": "Mercado e guloseimas",
