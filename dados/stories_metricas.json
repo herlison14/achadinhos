@@ -3616,23 +3616,45 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-10 04:09",
-   "horas_no_ar": 9.6,
-   "views": 12,
-   "reach": 11,
+   "lido_em": "2026-12-10 13:53",
+   "horas_no_ar": 19.4,
+   "views": 14,
+   "reach": 13,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 11
+    "tap_forward": 13
+   }
+  },
+  "2026-12-10-story-4e050aca": {
+   "publicado_em": "2026-12-10 11:31",
+   "hora": "11:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "4e050aca"
+   ],
+   "tema": "Story: Escova secadora Mondial 1200 W, 3 temperaturas",
+   "lido_em": "2026-12-10 13:53",
+   "horas_no_ar": 2.4,
+   "views": 5,
+   "reach": 5,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 5
    }
   }
  },
- "atualizado": "2026-12-10 04:09",
+ "atualizado": "2026-12-10 13:53",
  "resumo": {
-  "stories_com_leitura_final": 123,
+  "stories_com_leitura_final": 124,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3863,6 +3885,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 17.4
+   },
+   {
+    "nome": "2026-12-09",
+    "stories": 1,
+    "views_medio": 14.0,
+    "alcance_medio": 13.0,
+    "views_total": 14,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": null
    }
   ],
   "por_hora": [
@@ -3948,10 +3980,10 @@
    },
    {
     "nome": "18:30",
-    "stories": 16,
-    "views_medio": 13.7,
-    "alcance_medio": 11.3,
-    "views_total": 206,
+    "stories": 17,
+    "views_medio": 13.8,
+    "alcance_medio": 11.4,
+    "views_total": 220,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 10.4
@@ -3990,10 +4022,10 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 7,
-    "views_medio": 36.0,
-    "alcance_medio": 24.3,
-    "views_total": 252,
+    "stories": 8,
+    "views_medio": 33.2,
+    "alcance_medio": 22.9,
+    "views_total": 266,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 7.6
@@ -4072,10 +4104,10 @@
    },
    {
     "nome": "sem_preco",
-    "stories": 4,
-    "views_medio": 11.2,
-    "alcance_medio": 10.5,
-    "views_total": 45,
+    "stories": 5,
+    "views_medio": 11.8,
+    "alcance_medio": 11.0,
+    "views_total": 59,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": null
