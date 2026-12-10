@@ -8321,11 +8321,13 @@
    "postagens/2026-12-10-story-28eccffc/01.jpg"
   ],
   "legenda": "Story: Tênis Adidas Lite Racer 4.0: R$ 179,99 (conferido em 08/12/2026) — antes R$ 209,99, queda de 14% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 243
+  "num": 243,
+  "ig_id": "18000297387024364",
+  "publicado_em": "2026-12-10 18:31"
  },
  {
   "id": "2026-12-09-reel-natal-luzes-seguras",
