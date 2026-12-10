@@ -8299,11 +8299,13 @@
    "postagens/2026-12-10-story-4e050aca/01.jpg"
   ],
   "legenda": "Story: Escova secadora Mondial 1200 W, 3 temperaturas: R$ 99,90 (conferido em 08/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 242
+  "num": 242,
+  "ig_id": "18032184125697431",
+  "publicado_em": "2026-12-10 11:31"
  },
  {
   "id": "2026-12-10-story-28eccffc",
