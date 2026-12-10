@@ -3594,10 +3594,10 @@
     "160bc6a8"
    ],
    "tema": "Story: Mochila masculina impermeável Dazzore, alça reforçada",
-   "lido_em": "2026-12-09 23:53",
-   "horas_no_ar": 12.4,
-   "views": 15,
-   "reach": 14,
+   "lido_em": "2026-12-10 04:09",
+   "horas_no_ar": 16.6,
+   "views": 21,
+   "reach": 18,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -3605,8 +3605,8 @@
    "total_interactions": 2,
    "navegacao": {
     "swipe_forward": 1,
-    "tap_exit": 1,
-    "tap_forward": 12
+    "tap_exit": 2,
+    "tap_forward": 16
    }
   },
   "2026-12-09-story-site": {
@@ -3616,21 +3616,21 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-09 23:53",
-   "horas_no_ar": 5.4,
-   "views": 8,
-   "reach": 8,
+   "lido_em": "2026-12-10 04:09",
+   "horas_no_ar": 9.6,
+   "views": 12,
+   "reach": 11,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 8
+    "tap_forward": 11
    }
   }
  },
- "atualizado": "2026-12-09 23:53",
+ "atualizado": "2026-12-10 04:09",
  "resumo": {
   "stories_com_leitura_final": 123,
   "por_dia": [
