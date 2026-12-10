@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09 13:54",
+ "gerado": "2026-12-09 23:52",
  "contagem": {
   "INFO": 2,
   "MEDIO": 5
@@ -14,13 +14,13 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "171 de 480 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "167 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "18 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "17 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
