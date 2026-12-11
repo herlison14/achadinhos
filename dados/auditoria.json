@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-10 14:14",
+ "gerado": "2026-12-10 21:09",
  "contagem": {
   "INFO": 2,
-  "MEDIO": 5
+  "MEDIO": 4
  },
  "achados": [
   {
@@ -40,12 +40,6 @@
    "area": "preços",
    "texto": "nenhum item da loja nike conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
-   "texto": "2026-12-11 sem post de Reel",
-   "acao": "completar a programação"
   }
  ]
 }
