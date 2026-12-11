@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-10",
+ "gerado_em": "2026-12-11",
  "datas_proximas": [
   {
    "nome": "Natal",
    "data": "2026-12-25",
-   "dias": 15,
-   "fase": "esquenta",
+   "dias": 14,
+   "fase": "contagem",
    "pauta": "presentes, decoração, ceia, amigo secreto"
   },
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 22,
+   "dias": 21,
    "fase": "esquenta",
    "pauta": "organização, casa, virada, metas"
   }

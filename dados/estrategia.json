@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "carrossel",
    "posts": 18,
-   "alcance_medio": 18.2,
+   "alcance_medio": 18.7,
    "views_medio": 65.2,
-   "nota_media": 19.8,
+   "nota_media": 20.3,
    "confiavel": true
   },
   {
    "nome": "reel",
    "posts": 12,
-   "alcance_medio": 16.0,
-   "views_medio": 30.6,
-   "nota_media": 17.0,
+   "alcance_medio": 16.8,
+   "views_medio": 32.0,
+   "nota_media": 17.9,
    "confiavel": true
   }
  ],
@@ -23,49 +23,49 @@
   {
    "nome": "enviar",
    "posts": 3,
-   "alcance_medio": 17.7,
-   "views_medio": 57.3,
-   "nota_media": 21.7,
+   "alcance_medio": 19.3,
+   "views_medio": 60.3,
+   "nota_media": 23.3,
    "confiavel": true
   },
   {
    "nome": "comentar",
    "posts": 3,
-   "alcance_medio": 19.3,
-   "views_medio": 69.3,
-   "nota_media": 21.7,
-   "confiavel": true
-  },
-  {
-   "nome": "visita",
-   "posts": 4,
-   "alcance_medio": 18.5,
-   "views_medio": 62.0,
-   "nota_media": 19.2,
+   "alcance_medio": 19.7,
+   "views_medio": 70.0,
+   "nota_media": 22.0,
    "confiavel": true
   },
   {
    "nome": "compartilhar",
-   "posts": 7,
-   "alcance_medio": 17.7,
-   "views_medio": 34.1,
-   "nota_media": 19.1,
+   "posts": 6,
+   "alcance_medio": 18.7,
+   "views_medio": 34.2,
+   "nota_media": 20.2,
    "confiavel": true
   },
   {
-   "nome": "salvar",
-   "posts": 8,
-   "alcance_medio": 16.2,
-   "views_medio": 45.4,
-   "nota_media": 16.9,
+   "nome": "visita",
+   "posts": 5,
+   "alcance_medio": 18.6,
+   "views_medio": 59.6,
+   "nota_media": 19.6,
    "confiavel": true
   },
   {
    "nome": "produto",
    "posts": 5,
-   "alcance_medio": 16.0,
-   "views_medio": 62.0,
-   "nota_media": 16.8,
+   "alcance_medio": 18.0,
+   "views_medio": 63.6,
+   "nota_media": 19.0,
+   "confiavel": true
+  },
+  {
+   "nome": "salvar",
+   "posts": 8,
+   "alcance_medio": 15.8,
+   "views_medio": 43.1,
+   "nota_media": 16.2,
    "confiavel": true
   }
  ],
@@ -73,56 +73,48 @@
   {
    "nome": "17:30",
    "posts": 3,
-   "alcance_medio": 19.7,
-   "views_medio": 67.0,
-   "nota_media": 23.3,
+   "alcance_medio": 20.0,
+   "views_medio": 68.7,
+   "nota_media": 23.7,
    "confiavel": true
   },
   {
    "nome": "10:30",
-   "posts": 5,
+   "posts": 4,
    "alcance_medio": 19.0,
-   "views_medio": 67.4,
+   "views_medio": 70.5,
    "nota_media": 20.2,
+   "confiavel": true
+  },
+  {
+   "nome": "12:30",
+   "posts": 5,
+   "alcance_medio": 18.0,
+   "views_medio": 63.6,
+   "nota_media": 19.0,
    "confiavel": true
   },
   {
    "nome": "14:30",
    "posts": 4,
-   "alcance_medio": 16.8,
-   "views_medio": 63.0,
-   "nota_media": 18.0,
+   "alcance_medio": 17.2,
+   "views_medio": 64.2,
+   "nota_media": 18.5,
    "confiavel": true
   },
   {
    "nome": "20:00",
    "posts": 12,
-   "alcance_medio": 16.0,
-   "views_medio": 30.6,
-   "nota_media": 17.0,
-   "confiavel": true
-  },
-  {
-   "nome": "12:30",
-   "posts": 4,
-   "alcance_medio": 14.8,
-   "views_medio": 54.8,
-   "nota_media": 15.5,
+   "alcance_medio": 16.8,
+   "views_medio": 32.0,
+   "nota_media": 17.9,
    "confiavel": true
   },
   {
    "nome": "21:00",
-   "posts": 1,
-   "alcance_medio": 26.0,
-   "views_medio": 73.0,
-   "nota_media": 29.0,
-   "confiavel": false
-  },
-  {
-   "nome": "08:00",
-   "posts": 1,
-   "alcance_medio": 21.0,
-   "views_medio": 91.0,
+   "posts": 2,
+   "alcance_medio": 20.5,
+   "views_medio": 55.0,
    "nota_media": 22.0,
    "confiavel": false
   }
@@ -170,15 +162,15 @@
   }
  ],
  "seguidores": {
-  "hoje": 501,
-  "ontem": 499,
-  "variacao_dia": 2,
-  "variacao_7_dias": 11
+  "hoje": 504,
+  "ontem": 501,
+  "variacao_dia": 3,
+  "variacao_7_dias": 12
  },
  "dicas": [
-  "Melhor formato até agora: carrossel (nota média 19.8 em 18 posts).",
-  "Melhor objetivo até agora: enviar (nota média 21.7 em 3 posts).",
-  "Melhor horário até agora: 17:30 (nota média 23.3 em 3 posts)."
+  "Melhor formato até agora: carrossel (nota média 20.3 em 18 posts).",
+  "Melhor objetivo até agora: enviar (nota média 23.3 em 3 posts).",
+  "Melhor horário até agora: 17:30 (nota média 23.7 em 3 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }

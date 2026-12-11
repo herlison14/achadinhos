@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10 21:09",
+ "atualizado": "2026-12-11 13:58",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -188,6 +188,15 @@
      "status": "agendado",
      "publicado_em": null,
      "img": "postagens/2026-12-16-story-e4965267/01.jpg"
+    },
+    {
+     "id": "2026-12-13-story-42324fc8",
+     "data": "2026-12-13",
+     "hora": "18:30",
+     "tema": "Cabo USB-C 100 W Turbo 1 m Black Braid",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-13-story-42324fc8/01.jpg"
     },
     {
      "id": "2026-12-07-story-30f6e7fd",
@@ -1424,8 +1433,8 @@
      "data": "2026-12-11",
      "hora": "11:30",
      "tema": "Air Fryer Mondial New Pratic 3,5 L com timer",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-11 11:31",
      "img": "postagens/2026-12-11-story-670b2f11/01.jpg"
     },
     {
@@ -1694,6 +1703,15 @@
   {
    "nome": "CASA",
    "stories": [
+    {
+     "id": "2026-12-13-story-310b9baa",
+     "data": "2026-12-13",
+     "hora": "11:30",
+     "tema": "Jogo de Tabuleiro War o Jogo da Estratégia",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-13-story-310b9baa/01.jpg"
+    },
     {
      "id": "2026-12-12-story-1b9dcf7f",
      "data": "2026-12-12",
