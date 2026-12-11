@@ -63,6 +63,10 @@ correção nova, escreva aqui: a tarefa lê o arquivo inteiro antes de agir.
 Dia sem post de produto, itens sem conferência, loja sem conferência: **só avisar** (precisa do Chrome
 dele para conferir preço). Sugerir qual loja/área conferir primeiro.
 
+| Sintoma | Correção automática |
+|---|---|
+| Post `planejado` (segurado ou nunca agendado) cuja data e hora já passaram há mais de 24 h (aprovado pelo Herlison em 11/12/2026) | Marcar `cancelado`, sem apagar, mantendo a `nota` antiga e acrescentando "CANCELADO em DD/MM/AAAA pelo controle: data passou sem ser agendado." Só `planejado`: post `agendado` vencido segue a tabela 1 e o `erro`, as tabelas 1 a 5. Registrar no `correcoes.jsonl` e citar os ids no resumo (sem push só por isso). |
+
 **Aviso antecipado (07/12/2026, aprovado pelo Herlison):** se a última conferência de preço
 (maior `conferido` em `dados/itens.json`) tiver 3 dias ou mais, mandar push já na execução das 13:52,
 mesmo sem outra correção ("Conferência parada há N dias: ligue o Chrome para as 11:07"). Motivo: no 4º dia
