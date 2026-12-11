@@ -2,6 +2,8 @@
 // O agendamento do GitHub Actions atrasa horas; o cron da Cloudflare não.
 // A cada 10 minutos olha dados/posts.json (público) e, se houver post do Instagram
 // "agendado" cujo horário (Brasília) já passou, dispara o workflow instagram.yml (acao=publicar).
+// Também dispara as métricas dos Stories (stories-metricas.yml) a cada 3 h, porque o cron do GitHub
+// pula essas execuções quase todo dia e a Meta só mostra os números do Story nas 24 h em que ele está no ar.
 // Segredo necessário: GH_TOKEN (token fine-grained só deste repositório, permissão Actions: leitura e escrita).
 // Não guarda nem mostra nada além disso; não tem rotas públicas.
 const REPO = 'herlison14/achadinhos';
@@ -21,8 +23,14 @@ async function devidos() {
   );
 }
 
-async function disparar(env) {
-  const r = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/instagram.yml/dispatches', {
+// Métricas dos Stories: na passada do cron entre :30 e :39 das horas UTC 0, 3, 6, ... (21:30, 00:30, 03:30... em Brasília).
+function horaDasMetricas(quando) {
+  const d = new Date(quando);
+  return d.getUTCHours() % 3 === 0 && d.getUTCMinutes() >= 30 && d.getUTCMinutes() < 40;
+}
+
+async function disparar(env, fluxo = 'instagram.yml', inputs = { acao: 'publicar' }) {
+  const r = await fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/' + fluxo + '/dispatches', {
     method: 'POST',
     headers: {
       Authorization: 'Bearer ' + env.GH_TOKEN,
@@ -31,14 +39,19 @@ async function disparar(env) {
       'User-Agent': 'agendador-binga',
       'Content-Type': 'application/json',
     },
-    body: JSON.stringify({ ref: 'main', inputs: { acao: 'publicar' } }),
+    body: JSON.stringify(inputs ? { ref: 'main', inputs } : { ref: 'main' }),
   });
-  if (r.status !== 204) throw new Error('GitHub recusou o disparo: HTTP ' + r.status);
+  if (r.status !== 204) throw new Error('GitHub recusou o disparo de ' + fluxo + ': HTTP ' + r.status);
 }
 
 export default {
   async scheduled(event, env, ctx) {
     if (!env.GH_TOKEN) { console.log('sem GH_TOKEN'); return; }
+    if (horaDasMetricas(event.scheduledTime)) {
+      // Independente do publicador: se o posts.json falhar, as métricas saem do mesmo jeito.
+      try { await disparar(env, 'stories-metricas.yml', null); console.log('métricas dos Stories disparadas'); }
+      catch (e) { console.log(String(e)); }
+    }
     const fila = await devidos();
     if (!fila.length) { console.log('nada no horário'); return; }
     await disparar(env);
