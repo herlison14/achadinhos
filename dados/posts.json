@@ -8390,11 +8390,13 @@
    "postagens/2026-12-11-story-4fc063e5/01.jpg"
   ],
   "legenda": "Story: Cetaphil creme hidratante: R$ 79,81 (conferido em 08/12/2026) — antes R$ 113,26, queda de 30% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 245
+  "num": 245,
+  "ig_id": "18112155152341747",
+  "publicado_em": "2026-12-11 18:31"
  },
  {
   "id": "2026-12-09-casa-ferramentas-magalu",
