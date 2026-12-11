@@ -1,10 +1,16 @@
 {
- "gerado": "2026-12-10 23:52",
+ "gerado": "2026-12-11 05:11",
  "contagem": {
-  "INFO": 2,
-  "MEDIO": 4
+  "MEDIO": 7,
+  "INFO": 2
  },
  "achados": [
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "sem Story em 2026-12-13 às 11:30, 18:30",
+   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
+  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -14,20 +20,26 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "167 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "175 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "13 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "16 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "35 itens já fora do site (mais de 30 dias)",
+   "texto": "38 itens já fora do site (mais de 30 dias)",
    "acao": ""
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja amazon conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
   },
   {
    "nivel": "MEDIO",
@@ -40,6 +52,12 @@
    "area": "preços",
    "texto": "nenhum item da loja nike conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-13 sem post de produto",
+   "acao": "completar a programação"
   }
  ]
 }
