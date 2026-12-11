@@ -3638,8 +3638,8 @@
     "4e050aca"
    ],
    "tema": "Story: Escova secadora Mondial 1200 W, 3 temperaturas",
-   "lido_em": "2026-12-10 21:45",
-   "horas_no_ar": 10.2,
+   "lido_em": "2026-12-11 12:52",
+   "horas_no_ar": 24,
    "views": 14,
    "reach": 11,
    "replies": 0,
@@ -3662,24 +3662,47 @@
     "28eccffc"
    ],
    "tema": "Story: Tênis Adidas Lite Racer 4.0",
-   "lido_em": "2026-12-10 21:45",
-   "horas_no_ar": 3.2,
-   "views": 9,
-   "reach": 7,
+   "lido_em": "2026-12-11 12:52",
+   "horas_no_ar": 18.4,
+   "views": 20,
+   "reach": 16,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 6,
-    "tap_exit": 2
+    "tap_exit": 3,
+    "tap_forward": 15
+   }
+  },
+  "2026-12-11-story-670b2f11": {
+   "publicado_em": "2026-12-11 11:31",
+   "hora": "11:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "670b2f11"
+   ],
+   "tema": "Story: Air Fryer Mondial New Pratic 3,5 L com timer",
+   "lido_em": "2026-12-11 12:52",
+   "horas_no_ar": 1.4,
+   "views": 6,
+   "reach": 6,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 4,
+    "swipe_forward": 1
    }
   }
  },
- "atualizado": "2026-12-10 21:45",
+ "atualizado": "2026-12-11 12:52",
  "resumo": {
-  "stories_com_leitura_final": 124,
+  "stories_com_leitura_final": 126,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -3920,6 +3943,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": null
+   },
+   {
+    "nome": "2026-12-10",
+    "stories": 2,
+    "views_medio": 17.0,
+    "alcance_medio": 13.5,
+    "views_total": 34,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 14.7
    }
   ],
   "por_hora": [
@@ -3965,13 +3998,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 20,
+    "stories": 21,
     "views_medio": 12.1,
-    "alcance_medio": 9.9,
-    "views_total": 241,
+    "alcance_medio": 10.0,
+    "views_total": 255,
     "respostas": 0,
-    "visitas_perfil": 0,
-    "saidas_pct": 10.7
+    "visitas_perfil": 1,
+    "saidas_pct": 11.0
    },
    {
     "nome": "13:15",
@@ -4005,13 +4038,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 17,
-    "views_medio": 13.8,
-    "alcance_medio": 11.4,
-    "views_total": 220,
+    "stories": 18,
+    "views_medio": 14.1,
+    "alcance_medio": 11.6,
+    "views_total": 240,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.4
+    "saidas_pct": 11.0
    },
    {
     "nome": "20:15",
@@ -4057,13 +4090,13 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 18,
-    "views_medio": 17.3,
-    "alcance_medio": 13.5,
-    "views_total": 312,
+    "stories": 19,
+    "views_medio": 17.2,
+    "alcance_medio": 13.4,
+    "views_total": 326,
     "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 9.7
+    "visitas_perfil": 2,
+    "saidas_pct": 10.0
    },
    {
     "nome": "COZINHA",
@@ -4097,13 +4130,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 63,
-    "views_medio": 11.8,
-    "alcance_medio": 9.7,
-    "views_total": 709,
+    "stories": 64,
+    "views_medio": 12.0,
+    "alcance_medio": 9.8,
+    "views_total": 729,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 10.3
+    "saidas_pct": 10.5
    }
   ],
   "por_tipo": [
@@ -4119,13 +4152,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 116,
+    "stories": 118,
     "views_medio": 13.7,
     "alcance_medio": 10.6,
-    "views_total": 1533,
+    "views_total": 1567,
     "respostas": 0,
-    "visitas_perfil": 5,
-    "saidas_pct": 10.1
+    "visitas_perfil": 6,
+    "saidas_pct": 10.2
    },
    {
     "nome": "sem_preco",
