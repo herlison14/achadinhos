@@ -813,7 +813,7 @@
   "id": "2027-01-08-reel-mascote-meias",
   "data_alvo": "2027-01-08",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "gerar",
   "tema": "Binguinho organiza a gaveta de meias",
   "cena": "separa as meias lisas em pares e guarda na gaveta da cômoda",
   "clipes": [
@@ -860,7 +860,8 @@
    }
   ],
   "legenda": "Meia com par, gaveta em ordem e ano novo mais leve 🧦 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-08"
+  "criado": "2026-12-08",
+  "enviado_em": "2026-12-11 20:30"
  },
  {
   "id": "2027-01-11-reel-mascote-potes",
@@ -967,5 +968,111 @@
   ],
   "legenda": "Bolsa arrumada, ano novo começando com o pé direito 💪 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #treino #achadinhos #linknabio #binguinho",
   "criado": "2026-12-09"
+ },
+ {
+  "id": "2027-01-15-reel-mascote-leitura",
+  "data_alvo": "2027-01-15",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho arruma o cantinho de leitura",
+  "cena": "ajeita a almofada e a luminária e senta na poltrona com um livro",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um cantinho aconchegante de sala com uma poltrona, uma almofada fofa, uma luminária de pé e uma estante baixa com livros de capa lisa, sem letras",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho olha o cantinho e bate na almofada para ajeitar"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele arrasta a poltrona para perto da luminária e acende a luz quente"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele passa a mão na poltrona, satisfeito"
+     }
+    ],
+    "fala": "Aqui vai ficar tão aconchegante!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo cantinho aconchegante, com a luminária acesa e a poltrona ao lado da estante",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pega um livro de capa lisa da estante e senta na poltrona"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele abre o livro, sorri e acena com uma mão para a câmera"
+     }
+    ],
+    "fala": "Meu cantinho novo está pronto!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Um cantinho só seu faz o ano novo começar mais calmo 📚 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #casa #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-11"
+ },
+ {
+  "id": "2027-01-18-reel-mascote-quadro",
+  "data_alvo": "2027-01-18",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho pendura um quadro na parede",
+  "cena": "marca o ponto, bate o prego com o martelo e pendura um quadro colorido",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma parede clara de sala com um sofá embaixo, um quadro colorido sem letras encostado no chão e um martelo e um prego em cima de uma caixinha",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho segura o quadro na parede e olha para o lado, pensativo"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele marca o ponto com um lápis e bate o prego com o martelo"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele balança a mão, satisfeito com o prego firme"
+     }
+    ],
+    "fala": "Agora é só pendurar!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma parede clara de sala, com o prego firme na parede e o quadro colorido nas mãos dele",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pendura o quadro no prego e ajeita para ficar reto"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele dá um passo para trás, abre os braços e sorri para a câmera"
+     }
+    ],
+    "fala": "Ficou reto e lindo!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Casa com cara nova começa pelos pequenos detalhes 🖼️ Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #casa #achadinhos #linknabio #binguinho",
+  "criado": "2026-12-11"
  }
 ]
