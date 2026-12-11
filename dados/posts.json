@@ -8365,11 +8365,13 @@
    "postagens/2026-12-11-story-670b2f11/01.jpg"
   ],
   "legenda": "Story: Air Fryer Mondial New Pratic 3,5 L com timer: R$ 245,61 (conferido em 08/12/2026) — antes R$ 350,46, queda de 30% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 244
+  "num": 244,
+  "ig_id": "18157538878554888",
+  "publicado_em": "2026-12-11 11:31"
  },
  {
   "id": "2026-12-11-story-4fc063e5",
