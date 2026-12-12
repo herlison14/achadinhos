@@ -3685,22 +3685,46 @@
     "670b2f11"
    ],
    "tema": "Story: Air Fryer Mondial New Pratic 3,5 L com timer",
-   "lido_em": "2026-12-11 12:52",
-   "horas_no_ar": 1.4,
-   "views": 6,
-   "reach": 6,
+   "lido_em": "2026-12-11 23:53",
+   "horas_no_ar": 12.4,
+   "views": 17,
+   "reach": 14,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "navegacao": {
-    "tap_forward": 4,
-    "swipe_forward": 1
+    "tap_forward": 12,
+    "swipe_forward": 1,
+    "tap_exit": 1
+   }
+  },
+  "2026-12-11-story-4fc063e5": {
+   "publicado_em": "2026-12-11 18:31",
+   "hora": "18:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "4fc063e5"
+   ],
+   "tema": "Story: Cetaphil creme hidratante",
+   "lido_em": "2026-12-11 23:53",
+   "horas_no_ar": 5.4,
+   "views": 11,
+   "reach": 10,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 10,
+    "tap_exit": 1
    }
   }
  },
- "atualizado": "2026-12-11 12:52",
+ "atualizado": "2026-12-11 23:53",
  "resumo": {
   "stories_com_leitura_final": 126,
   "por_dia": [
