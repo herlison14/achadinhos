@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-11 23:53",
+ "gerado": "2026-12-12 05:23",
  "contagem": {
   "INFO": 2,
-  "MEDIO": 6
+  "MEDIO": 7
  },
  "achados": [
   {
@@ -20,13 +20,13 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "16 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "9 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "38 itens já fora do site (mais de 30 dias)",
+   "texto": "46 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -51,6 +51,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-13 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-14 sem post de produto, Reel",
    "acao": "completar a programação"
   }
  ]
