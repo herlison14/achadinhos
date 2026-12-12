@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 13:58",
+ "atualizado": "2026-12-11 21:11",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -1140,8 +1140,8 @@
      "data": "2026-12-11",
      "hora": "18:30",
      "tema": "Cetaphil creme hidratante",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-11 18:31",
      "img": "postagens/2026-12-11-story-4fc063e5/01.jpg"
     },
     {
