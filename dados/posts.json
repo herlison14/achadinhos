@@ -8688,11 +8688,13 @@
    "postagens/2026-12-12-story-1b9dcf7f/01.jpg"
   ],
   "legenda": "Story: Jogo de lençol casal queen em malha 100% algodão, 3 peças: R$ 67,07 (conferido em 11/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 254
+  "num": 254,
+  "ig_id": "18110040116005288",
+  "publicado_em": "2026-12-12 11:31"
  },
  {
   "id": "2026-12-11-reel-natal-tamanho-certo",
