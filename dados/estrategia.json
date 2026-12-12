@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "carrossel",
-   "posts": 18,
-   "alcance_medio": 18.7,
-   "views_medio": 65.2,
-   "nota_media": 20.3,
+   "posts": 19,
+   "alcance_medio": 17.8,
+   "views_medio": 63.5,
+   "nota_media": 19.3,
    "confiavel": true
   },
   {
    "nome": "reel",
-   "posts": 12,
-   "alcance_medio": 16.8,
-   "views_medio": 32.0,
-   "nota_media": 17.9,
+   "posts": 11,
+   "alcance_medio": 15.5,
+   "views_medio": 30.9,
+   "nota_media": 16.3,
    "confiavel": true
   }
  ],
@@ -23,49 +23,49 @@
   {
    "nome": "enviar",
    "posts": 3,
-   "alcance_medio": 19.3,
-   "views_medio": 60.3,
-   "nota_media": 23.3,
+   "alcance_medio": 20.3,
+   "views_medio": 62.0,
+   "nota_media": 24.3,
    "confiavel": true
   },
   {
    "nome": "comentar",
    "posts": 3,
-   "alcance_medio": 19.7,
-   "views_medio": 70.0,
-   "nota_media": 22.0,
+   "alcance_medio": 19.0,
+   "views_medio": 72.0,
+   "nota_media": 20.3,
+   "confiavel": true
+  },
+  {
+   "nome": "produto",
+   "posts": 6,
+   "alcance_medio": 16.8,
+   "views_medio": 62.5,
+   "nota_media": 18.2,
    "confiavel": true
   },
   {
    "nome": "compartilhar",
-   "posts": 6,
-   "alcance_medio": 18.7,
-   "views_medio": 34.2,
-   "nota_media": 20.2,
+   "posts": 4,
+   "alcance_medio": 16.0,
+   "views_medio": 32.0,
+   "nota_media": 17.2,
+   "confiavel": true
+  },
+  {
+   "nome": "salvar",
+   "posts": 9,
+   "alcance_medio": 16.3,
+   "views_medio": 43.4,
+   "nota_media": 16.8,
    "confiavel": true
   },
   {
    "nome": "visita",
    "posts": 5,
-   "alcance_medio": 18.6,
-   "views_medio": 59.6,
-   "nota_media": 19.6,
-   "confiavel": true
-  },
-  {
-   "nome": "produto",
-   "posts": 5,
-   "alcance_medio": 18.0,
-   "views_medio": 63.6,
-   "nota_media": 19.0,
-   "confiavel": true
-  },
-  {
-   "nome": "salvar",
-   "posts": 8,
    "alcance_medio": 15.8,
-   "views_medio": 43.1,
-   "nota_media": 16.2,
+   "views_medio": 50.0,
+   "nota_media": 16.4,
    "confiavel": true
   }
  ],
@@ -73,49 +73,49 @@
   {
    "nome": "17:30",
    "posts": 3,
-   "alcance_medio": 20.0,
-   "views_medio": 68.7,
-   "nota_media": 23.7,
+   "alcance_medio": 20.7,
+   "views_medio": 69.7,
+   "nota_media": 24.3,
    "confiavel": true
   },
   {
    "nome": "10:30",
-   "posts": 4,
-   "alcance_medio": 19.0,
-   "views_medio": 70.5,
-   "nota_media": 20.2,
-   "confiavel": true
-  },
-  {
-   "nome": "12:30",
    "posts": 5,
-   "alcance_medio": 18.0,
-   "views_medio": 63.6,
-   "nota_media": 19.0,
+   "alcance_medio": 17.4,
+   "views_medio": 60.2,
+   "nota_media": 18.6,
    "confiavel": true
   },
   {
    "nome": "14:30",
    "posts": 4,
-   "alcance_medio": 17.2,
-   "views_medio": 64.2,
+   "alcance_medio": 18.0,
+   "views_medio": 69.0,
    "nota_media": 18.5,
    "confiavel": true
   },
   {
-   "nome": "20:00",
-   "posts": 12,
+   "nome": "12:30",
+   "posts": 6,
    "alcance_medio": 16.8,
-   "views_medio": 32.0,
-   "nota_media": 17.9,
+   "views_medio": 62.5,
+   "nota_media": 18.2,
+   "confiavel": true
+  },
+  {
+   "nome": "20:00",
+   "posts": 11,
+   "alcance_medio": 15.5,
+   "views_medio": 30.9,
+   "nota_media": 16.3,
    "confiavel": true
   },
   {
    "nome": "21:00",
-   "posts": 2,
-   "alcance_medio": 20.5,
-   "views_medio": 55.0,
-   "nota_media": 22.0,
+   "posts": 1,
+   "alcance_medio": 17.0,
+   "views_medio": 45.0,
+   "nota_media": 17.0,
    "confiavel": false
   }
  ],
@@ -125,24 +125,8 @@
    "formato": "carrossel",
    "objetivo": "enviar",
    "hora": "17:30",
-   "alcance": 27,
-   "nota": 37
-  },
-  {
-   "id": "2026-11-28-reel-mascote-natal-presente",
-   "formato": "reel",
-   "objetivo": "compartilhar",
-   "hora": "20:00",
-   "alcance": 32,
-   "nota": 35
-  },
-  {
-   "id": "2026-11-29-natal-monte-lista-por-categoria",
-   "formato": "carrossel",
-   "objetivo": "visita",
-   "hora": "21:00",
-   "alcance": 26,
-   "nota": 29
+   "alcance": 28,
+   "nota": 38
   },
   {
    "id": "2026-12-02-natal-qual-categoria-primeiro",
@@ -151,6 +135,22 @@
    "hora": "10:30",
    "alcance": 24,
    "nota": 25
+  },
+  {
+   "id": "2026-12-10-uteis-amazon",
+   "formato": "carrossel",
+   "objetivo": "produto",
+   "hora": "12:30",
+   "alcance": 21,
+   "nota": 23
+  },
+  {
+   "id": "2026-12-09-casa-ferramentas-magalu",
+   "formato": "carrossel",
+   "objetivo": "produto",
+   "hora": "12:30",
+   "alcance": 21,
+   "nota": 23
   },
   {
    "id": "2026-12-04-masculino-cea",
@@ -162,15 +162,15 @@
   }
  ],
  "seguidores": {
-  "hoje": 504,
-  "ontem": 501,
-  "variacao_dia": 3,
-  "variacao_7_dias": 12
+  "hoje": 503,
+  "ontem": 504,
+  "variacao_dia": -1,
+  "variacao_7_dias": 9
  },
  "dicas": [
-  "Melhor formato até agora: carrossel (nota média 20.3 em 18 posts).",
-  "Melhor objetivo até agora: enviar (nota média 23.3 em 3 posts).",
-  "Melhor horário até agora: 17:30 (nota média 23.7 em 3 posts)."
+  "Melhor formato até agora: carrossel (nota média 19.3 em 19 posts).",
+  "Melhor objetivo até agora: enviar (nota média 24.3 em 3 posts).",
+  "Melhor horário até agora: 17:30 (nota média 24.3 em 3 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }
