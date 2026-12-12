@@ -7574,7 +7574,7 @@
   "produtos": [],
   "sem_preco": true,
   "objetivo": "visita",
-  "status": "agendado",
+  "status": "publicado",
   "nota": "Post de crescimento (sem preço), criado em 29/11/2026.",
   "imagens": [
    "postagens/2026-12-12-hoje-12-12-confere-no-site/01.jpg",
@@ -7582,7 +7582,10 @@
    "postagens/2026-12-12-hoje-12-12-confere-no-site/03.jpg",
    "postagens/2026-12-12-hoje-12-12-confere-no-site/04.jpg"
   ],
-  "legenda": "Hoje é 12.12 👀\n\nSe for comprar, 3 conferências rápidas: compare com o preço que você anotou, veja a data da conferência no site e confirme frete e prazo na loja.\n\nNo site dá pra buscar o produto pelo nome, filtrar por categoria ou loja e ver a seção \"Caiu de preço\". Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#1212 #achadinhos #dicasdecompra #caiudepreco #comprasonline"
+  "legenda": "Hoje é 12.12 👀\n\nSe for comprar, 3 conferências rápidas: compare com o preço que você anotou, veja a data da conferência no site e confirme frete e prazo na loja.\n\nNo site dá pra buscar o produto pelo nome, filtrar por categoria ou loja e ver a seção \"Caiu de preço\". Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#1212 #achadinhos #dicasdecompra #caiudepreco #comprasonline",
+  "ig_id": "18121124744011246",
+  "publicado_em": "2026-12-12 10:32",
+  "telegram_em": "2026-12-12 10:32"
  },
  {
   "id": "2026-12-13-natal-manda-pro-grupo-da-familia",
