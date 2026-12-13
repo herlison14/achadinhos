@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-12 23:53",
+ "gerado": "2026-12-13 03:35",
  "contagem": {
-  "INFO": 2,
+  "INFO": 3,
   "MEDIO": 7
  },
  "achados": [
@@ -20,13 +20,13 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "9 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "7 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "46 itens já fora do site (mais de 30 dias)",
+   "texto": "48 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -48,7 +48,7 @@
    "acao": "incluir na próxima conferência"
   },
   {
-   "nivel": "MEDIO",
+   "nivel": "INFO",
    "area": "calendário",
    "texto": "2026-12-13 sem post de produto",
    "acao": "completar a programação"
@@ -57,6 +57,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-14 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-15 sem post de produto",
    "acao": "completar a programação"
   }
  ]
