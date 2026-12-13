@@ -968,7 +968,8 @@
    }
   ],
   "legenda": "Bolsa arrumada, ano novo começando com o pé direito 💪 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #treino #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-09"
+  "criado": "2026-12-09",
+  "enviado_em": "2026-12-13 20:30"
  },
  {
   "id": "2027-01-15-reel-mascote-leitura",
@@ -1128,5 +1129,58 @@
   ],
   "legenda": "Organizar o dia começa nos pequenos detalhes 🎒 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #achadinhos #linknabio #binguinho",
   "criado": "2026-12-12"
+ },
+ {
+  "id": "2027-01-22-reel-mascote-temperos",
+  "data_alvo": "2027-01-22",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho organiza a gaveta de temperos",
+  "cena": "coloca os potes de tempero em fila dentro da gaveta e fecha",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma bancada de cozinha clara com uma gaveta aberta e quatro potes de vidro lisos de tempero espalhados ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho olha os potes espalhados na bancada e coloca as mãos na cintura"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele pega os potes um de cada vez e os encaixa em fila dentro da gaveta"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele dá um passo para trás e admira a gaveta organizada"
+     }
+    ],
+    "fala": "Cada tempero no seu lugar!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma bancada de cozinha clara, com a gaveta aberta e os potes de vidro já em fila",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele ajeita o último pote para ficar alinhado e empurra a gaveta devagar até fechar"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele encosta na gaveta fechada, cruza os braços e sorri para a câmera"
+     }
+    ],
+    "fala": "Agora ficou fácil de achar!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Cozinha organizada rende tempo o ano inteiro 🧂 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #cozinha #linknabio #binguinho",
+  "criado": "2026-12-13"
  }
 ]
