@@ -3732,18 +3732,18 @@
     "1b9dcf7f"
    ],
    "tema": "Story: Jogo de lençol casal queen em malha 100% algodão, 3 peças",
-   "lido_em": "2026-12-12 21:36",
-   "horas_no_ar": 10.1,
-   "views": 18,
-   "reach": 14,
+   "lido_em": "2026-12-13 10:56",
+   "horas_no_ar": 23.4,
+   "views": 24,
+   "reach": 20,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_exit": 2,
-    "tap_forward": 11,
+    "tap_exit": 3,
+    "tap_forward": 16,
     "swipe_forward": 1
    }
   },
@@ -3754,23 +3754,25 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-12 21:36",
-   "horas_no_ar": 3.1,
-   "views": 8,
-   "reach": 5,
+   "lido_em": "2026-12-13 10:56",
+   "horas_no_ar": 16.4,
+   "views": 18,
+   "reach": 16,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 4
+    "tap_exit": 1,
+    "tap_forward": 12,
+    "swipe_forward": 2
    }
   }
  },
- "atualizado": "2026-12-12 21:36",
+ "atualizado": "2026-12-13 10:56",
  "resumo": {
-  "stories_com_leitura_final": 128,
+  "stories_com_leitura_final": 129,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4031,6 +4033,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 10.8
+   },
+   {
+    "nome": "2026-12-12",
+    "stories": 1,
+    "views_medio": 24.0,
+    "alcance_medio": 20.0,
+    "views_total": 24,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 12.5
    }
   ],
   "por_hora": [
@@ -4076,13 +4088,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 22,
-    "views_medio": 12.4,
-    "alcance_medio": 10.2,
-    "views_total": 273,
+    "stories": 23,
+    "views_medio": 12.9,
+    "alcance_medio": 10.7,
+    "views_total": 297,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 11.6
+    "saidas_pct": 11.7
    },
    {
     "nome": "13:15",
@@ -4188,13 +4200,13 @@
    },
    {
     "nome": "CASA",
-    "stories": 11,
-    "views_medio": 15.3,
-    "alcance_medio": 10.8,
-    "views_total": 168,
+    "stories": 12,
+    "views_medio": 16.0,
+    "alcance_medio": 11.6,
+    "views_total": 192,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.7
+    "saidas_pct": 10.1
    },
    {
     "nome": "TECH",
@@ -4230,13 +4242,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 120,
-    "views_medio": 13.8,
+    "stories": 121,
+    "views_medio": 13.9,
     "alcance_medio": 10.8,
-    "views_total": 1604,
+    "views_total": 1628,
     "respostas": 0,
     "visitas_perfil": 6,
-    "saidas_pct": 10.2
+    "saidas_pct": 10.3
    },
    {
     "nome": "sem_preco",
