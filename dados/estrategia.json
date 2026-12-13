@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-13",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "carrossel",
-   "posts": 19,
-   "alcance_medio": 17.8,
-   "views_medio": 63.5,
-   "nota_media": 19.3,
+   "posts": 18,
+   "alcance_medio": 19.3,
+   "views_medio": 67.6,
+   "nota_media": 20.8,
    "confiavel": true
   },
   {
    "nome": "reel",
-   "posts": 11,
+   "posts": 12,
    "alcance_medio": 15.5,
    "views_medio": 30.9,
-   "nota_media": 16.3,
+   "nota_media": 16.2,
    "confiavel": true
   }
  ],
@@ -23,49 +23,49 @@
   {
    "nome": "enviar",
    "posts": 3,
-   "alcance_medio": 20.3,
-   "views_medio": 62.0,
-   "nota_media": 24.3,
-   "confiavel": true
-  },
-  {
-   "nome": "comentar",
-   "posts": 3,
-   "alcance_medio": 19.0,
-   "views_medio": 72.0,
-   "nota_media": 20.3,
+   "alcance_medio": 21.0,
+   "views_medio": 63.0,
+   "nota_media": 25.0,
    "confiavel": true
   },
   {
    "nome": "produto",
    "posts": 6,
-   "alcance_medio": 16.8,
-   "views_medio": 62.5,
-   "nota_media": 18.2,
+   "alcance_medio": 19.5,
+   "views_medio": 70.7,
+   "nota_media": 21.0,
    "confiavel": true
   },
   {
-   "nome": "compartilhar",
+   "nome": "comentar",
+   "posts": 3,
+   "alcance_medio": 19.3,
+   "views_medio": 74.0,
+   "nota_media": 20.7,
+   "confiavel": true
+  },
+  {
+   "nome": "visita",
    "posts": 4,
-   "alcance_medio": 16.0,
-   "views_medio": 32.0,
-   "nota_media": 17.2,
+   "alcance_medio": 17.5,
+   "views_medio": 51.2,
+   "nota_media": 18.2,
    "confiavel": true
   },
   {
    "nome": "salvar",
    "posts": 9,
-   "alcance_medio": 16.3,
-   "views_medio": 43.4,
-   "nota_media": 16.8,
+   "alcance_medio": 16.8,
+   "views_medio": 44.2,
+   "nota_media": 17.2,
    "confiavel": true
   },
   {
-   "nome": "visita",
+   "nome": "compartilhar",
    "posts": 5,
-   "alcance_medio": 15.8,
-   "views_medio": 50.0,
-   "nota_media": 16.4,
+   "alcance_medio": 14.8,
+   "views_medio": 29.8,
+   "nota_media": 15.8,
    "confiavel": true
   }
  ],
@@ -73,41 +73,41 @@
   {
    "nome": "17:30",
    "posts": 3,
-   "alcance_medio": 20.7,
+   "alcance_medio": 21.0,
    "views_medio": 69.7,
-   "nota_media": 24.3,
-   "confiavel": true
-  },
-  {
-   "nome": "10:30",
-   "posts": 5,
-   "alcance_medio": 17.4,
-   "views_medio": 60.2,
-   "nota_media": 18.6,
-   "confiavel": true
-  },
-  {
-   "nome": "14:30",
-   "posts": 4,
-   "alcance_medio": 18.0,
-   "views_medio": 69.0,
-   "nota_media": 18.5,
+   "nota_media": 24.7,
    "confiavel": true
   },
   {
    "nome": "12:30",
    "posts": 6,
-   "alcance_medio": 16.8,
-   "views_medio": 62.5,
-   "nota_media": 18.2,
+   "alcance_medio": 19.5,
+   "views_medio": 70.7,
+   "nota_media": 21.0,
+   "confiavel": true
+  },
+  {
+   "nome": "10:30",
+   "posts": 4,
+   "alcance_medio": 19.2,
+   "views_medio": 64.5,
+   "nota_media": 20.8,
+   "confiavel": true
+  },
+  {
+   "nome": "14:30",
+   "posts": 4,
+   "alcance_medio": 18.2,
+   "views_medio": 70.0,
+   "nota_media": 18.8,
    "confiavel": true
   },
   {
    "nome": "20:00",
-   "posts": 11,
+   "posts": 12,
    "alcance_medio": 15.5,
    "views_medio": 30.9,
-   "nota_media": 16.3,
+   "nota_media": 16.2,
    "confiavel": true
   },
   {
@@ -133,16 +133,16 @@
    "formato": "carrossel",
    "objetivo": "comentar",
    "hora": "10:30",
-   "alcance": 24,
-   "nota": 25
+   "alcance": 25,
+   "nota": 26
   },
   {
    "id": "2026-12-10-uteis-amazon",
    "formato": "carrossel",
    "objetivo": "produto",
    "hora": "12:30",
-   "alcance": 21,
-   "nota": 23
+   "alcance": 22,
+   "nota": 24
   },
   {
    "id": "2026-12-09-casa-ferramentas-magalu",
@@ -153,24 +153,24 @@
    "nota": 23
   },
   {
-   "id": "2026-12-04-masculino-cea",
+   "id": "2026-12-08-natal-manda-pra-quem-deixa-pra-ultima-hora",
    "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "12:30",
-   "alcance": 21,
+   "objetivo": "enviar",
+   "hora": "10:30",
+   "alcance": 20,
    "nota": 22
   }
  ],
  "seguidores": {
   "hoje": 503,
-  "ontem": 504,
-  "variacao_dia": -1,
-  "variacao_7_dias": 9
+  "ontem": 503,
+  "variacao_dia": 0,
+  "variacao_7_dias": 8
  },
  "dicas": [
-  "Melhor formato até agora: carrossel (nota média 19.3 em 19 posts).",
-  "Melhor objetivo até agora: enviar (nota média 24.3 em 3 posts).",
-  "Melhor horário até agora: 17:30 (nota média 24.3 em 3 posts)."
+  "Melhor formato até agora: carrossel (nota média 20.8 em 18 posts).",
+  "Melhor objetivo até agora: enviar (nota média 25.0 em 3 posts).",
+  "Melhor horário até agora: 17:30 (nota média 24.7 em 3 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }
