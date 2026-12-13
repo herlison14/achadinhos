@@ -8734,11 +8734,13 @@
    "postagens/2026-12-13-story-310b9baa/01.jpg"
   ],
   "legenda": "Story: Jogo de Tabuleiro War o Jogo da Estratégia: R$ 127,44 (conferido em 12/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 255
+  "num": 255,
+  "ig_id": "18053529587818123",
+  "publicado_em": "2026-12-13 11:31"
  },
  {
   "id": "2026-12-13-story-42324fc8",
