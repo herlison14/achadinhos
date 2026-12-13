@@ -8759,11 +8759,13 @@
    "postagens/2026-12-13-story-42324fc8/01.jpg"
   ],
   "legenda": "Story: Cabo USB-C 100 W Turbo 1 m Black Braid: R$ 22,79 (conferido em 08/12/2026) — antes R$ 23,49, queda de 3% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 256
+  "num": 256,
+  "ig_id": "18340869601272008",
+  "publicado_em": "2026-12-13 18:31"
  },
  {
   "id": "2026-12-14-reel-fim-de-ano-visitas",
