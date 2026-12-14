@@ -8589,11 +8589,12 @@
    "postagens/2026-12-14-story-9e5741a0/01.jpg"
   ],
   "legenda": "Story: Jogo de potes herméticos Electrolux, 10 peças: R$ 68,50 (conferido em 12/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "erro",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 250
+  "num": 250,
+  "nota": "HTTP 400 The requested resource does not exist"
  },
  {
   "id": "2026-12-14-story-b905b372",
