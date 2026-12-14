@@ -8578,7 +8578,7 @@
  {
   "id": "2026-12-14-story-9e5741a0",
   "data": "2026-12-14",
-  "hora": "11:30",
+  "hora": "15:15",
   "formato": "story",
   "canal": "ig",
   "tema": "Story: Jogo de potes herméticos Electrolux, 10 peças",
@@ -8589,12 +8589,12 @@
    "postagens/2026-12-14-story-9e5741a0/01.jpg"
   ],
   "legenda": "Story: Jogo de potes herméticos Electrolux, 10 peças: R$ 68,50 (conferido em 12/12/2026). Publicidade: links de afiliado.",
-  "status": "erro",
+  "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
   "num": 250,
-  "nota": "HTTP 400 The requested resource does not exist"
+  "nota": "Remarcado de 14/12 11:30 após HTTP 400 The requested resource does not exist (falha passageira)"
  },
  {
   "id": "2026-12-14-story-b905b372",
