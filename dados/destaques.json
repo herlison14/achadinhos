@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13 11:52",
+ "atualizado": "2026-12-14 13:10",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -194,8 +194,8 @@
      "data": "2026-12-13",
      "hora": "18:30",
      "tema": "Cabo USB-C 100 W Turbo 1 m Black Braid",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-13 18:31",
      "img": "postagens/2026-12-13-story-42324fc8/01.jpg"
     },
     {
@@ -1127,6 +1127,24 @@
    "nome": "BELEZA",
    "stories": [
     {
+     "id": "2026-12-19-story-d7b213e0",
+     "data": "2026-12-19",
+     "hora": "18:30",
+     "tema": "Escova secadora Britânia Compact 1300 W bivolt",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-19-story-d7b213e0/01.jpg"
+    },
+    {
+     "id": "2026-12-18-story-f7e86c39",
+     "data": "2026-12-18",
+     "hora": "11:30",
+     "tema": "Perfume Cebolinha 25 ml Jequiti, edição limitada",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-18-story-f7e86c39/01.jpg"
+    },
+    {
      "id": "2026-12-14-story-b905b372",
      "data": "2026-12-14",
      "hora": "18:30",
@@ -1411,6 +1429,42 @@
    "nome": "COZINHA",
    "stories": [
     {
+     "id": "2026-12-20-story-4dcaa306",
+     "data": "2026-12-20",
+     "hora": "18:30",
+     "tema": "Jogo de potes de vidro hermético Brinox Ekko, 7 peças",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-20-story-4dcaa306/01.jpg"
+    },
+    {
+     "id": "2026-12-20-story-17039bc2",
+     "data": "2026-12-20",
+     "hora": "11:30",
+     "tema": "Jogo de potes de plástico herméticos Electrolux, 12 peças",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-20-story-17039bc2/01.jpg"
+    },
+    {
+     "id": "2026-12-19-story-0ef7094d",
+     "data": "2026-12-19",
+     "hora": "11:30",
+     "tema": "Garrafa térmica 1 L Termolar Magic Pump",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-19-story-0ef7094d/01.jpg"
+    },
+    {
+     "id": "2026-12-17-story-6b375449",
+     "data": "2026-12-17",
+     "hora": "18:30",
+     "tema": "Sanduicheira e Grill Elgin Brunch Time 800 W",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-17-story-6b375449/01.jpg"
+    },
+    {
      "id": "2026-12-15-story-c921991d",
      "data": "2026-12-15",
      "hora": "11:30",
@@ -1424,7 +1478,7 @@
      "data": "2026-12-14",
      "hora": "11:30",
      "tema": "Jogo de potes herméticos Electrolux, 10 peças",
-     "status": "agendado",
+     "status": "erro",
      "publicado_em": null,
      "img": "postagens/2026-12-14-story-9e5741a0/01.jpg"
     },
@@ -1703,6 +1757,24 @@
   {
    "nome": "CASA",
    "stories": [
+    {
+     "id": "2026-12-17-story-11627130",
+     "data": "2026-12-17",
+     "hora": "11:30",
+     "tema": "Ventilador de Mesa Britânia BVT301 30 cm, 6 pás",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-17-story-11627130/01.jpg"
+    },
+    {
+     "id": "2026-12-16-story-40eb1842",
+     "data": "2026-12-16",
+     "hora": "18:30",
+     "tema": "Ventilador de Mesa Britânia BVT400 40 cm, 6 pás",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-16-story-40eb1842/01.jpg"
+    },
     {
      "id": "2026-12-13-story-310b9baa",
      "data": "2026-12-13",
