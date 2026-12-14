@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13 23:52",
+ "gerado": "2026-12-14 03:42",
  "contagem": {
   "ALTO": 1,
   "INFO": 3,
@@ -57,12 +57,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-13 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-12-14 sem post de produto",
    "acao": "completar a programação"
   },
@@ -70,6 +64,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-15 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-16 sem post de produto, Reel",
    "acao": "completar a programação"
   }
  ]
