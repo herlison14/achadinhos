@@ -8612,11 +8612,13 @@
    "postagens/2026-12-14-story-b905b372/01.jpg"
   ],
   "legenda": "Story: Creme facial Nivea em lata, 56 g: R$ 19,52 (conferido em 12/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 251
+  "num": 251,
+  "ig_id": "18000609861110905",
+  "publicado_em": "2026-12-14 18:31"
  },
  {
   "id": "2026-12-15-story-c921991d",
