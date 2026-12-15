@@ -3825,18 +3825,19 @@
     "9e5741a0"
    ],
    "tema": "Story: Jogo de potes herméticos Electrolux, 10 peças",
-   "lido_em": "2026-12-14 20:32",
-   "horas_no_ar": 5.2,
-   "views": 13,
-   "reach": 11,
+   "lido_em": "2026-12-15 13:53",
+   "horas_no_ar": 22.5,
+   "views": 33,
+   "reach": 27,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 7,
-    "tap_exit": 4
+    "tap_forward": 21,
+    "tap_exit": 6,
+    "swipe_forward": 1
    }
   },
   "2026-12-14-story-b905b372": {
@@ -3848,9 +3849,34 @@
     "b905b372"
    ],
    "tema": "Story: Creme facial Nivea em lata, 56 g",
-   "lido_em": "2026-12-14 20:32",
-   "horas_no_ar": 2.0,
-   "views": 7,
+   "lido_em": "2026-12-15 13:53",
+   "horas_no_ar": 19.4,
+   "views": 26,
+   "reach": 23,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 2,
+   "navegacao": {
+    "tap_forward": 15,
+    "tap_exit": 5,
+    "tap_back": 2,
+    "swipe_forward": 3
+   }
+  },
+  "2026-12-15-story-c921991d": {
+   "publicado_em": "2026-12-15 11:31",
+   "hora": "11:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "c921991d"
+   ],
+   "tema": "Story: Jogo de panelas Tramontina Turim antiaderente, 10 peças",
+   "lido_em": "2026-12-15 13:53",
+   "horas_no_ar": 2.4,
+   "views": 8,
    "reach": 7,
    "replies": 0,
    "shares": 0,
@@ -3858,15 +3884,14 @@
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 4,
-    "tap_exit": 2,
-    "tap_back": 1
+    "tap_exit": 1,
+    "tap_forward": 6
    }
   }
  },
- "atualizado": "2026-12-14 20:32",
+ "atualizado": "2026-12-15 13:53",
  "resumo": {
-  "stories_com_leitura_final": 130,
+  "stories_com_leitura_final": 132,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4147,6 +4172,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 11.5
+   },
+   {
+    "nome": "2026-12-14",
+    "stories": 2,
+    "views_medio": 29.5,
+    "alcance_medio": 25.0,
+    "views_total": 59,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 18.6
    }
   ],
   "por_hora": [
@@ -4212,13 +4247,13 @@
    },
    {
     "nome": "15:15",
-    "stories": 10,
-    "views_medio": 14.8,
-    "alcance_medio": 11.0,
-    "views_total": 133,
+    "stories": 11,
+    "views_medio": 16.6,
+    "alcance_medio": 12.6,
+    "views_total": 166,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 8.0
+    "saidas_pct": 10.3
    },
    {
     "nome": "16:45",
@@ -4232,13 +4267,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 20,
-    "views_medio": 15.0,
-    "alcance_medio": 12.5,
-    "views_total": 285,
+    "stories": 21,
+    "views_medio": 15.6,
+    "alcance_medio": 13.1,
+    "views_total": 311,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.5
+    "saidas_pct": 11.5
    },
    {
     "nome": "20:15",
@@ -4284,23 +4319,23 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 20,
-    "views_medio": 17.2,
-    "alcance_medio": 13.6,
-    "views_total": 345,
+    "stories": 21,
+    "views_medio": 17.7,
+    "alcance_medio": 14.0,
+    "views_total": 371,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 9.7
+    "saidas_pct": 10.5
    },
    {
     "nome": "COZINHA",
-    "stories": 16,
-    "views_medio": 16.4,
-    "alcance_medio": 11.8,
-    "views_total": 263,
+    "stories": 17,
+    "views_medio": 17.4,
+    "alcance_medio": 12.7,
+    "views_total": 296,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.4
+    "saidas_pct": 11.6
    },
    {
     "nome": "CASA",
@@ -4346,13 +4381,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 122,
-    "views_medio": 14.0,
-    "alcance_medio": 10.9,
-    "views_total": 1654,
+    "stories": 124,
+    "views_medio": 14.3,
+    "alcance_medio": 11.2,
+    "views_total": 1713,
     "respostas": 0,
     "visitas_perfil": 6,
-    "saidas_pct": 10.3
+    "saidas_pct": 10.7
    },
    {
     "nome": "sem_preco",
