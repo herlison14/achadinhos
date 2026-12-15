@@ -1076,7 +1076,8 @@
    }
   ],
   "legenda": "Casa com cara nova começa pelos pequenos detalhes 🖼️ Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #casa #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-11"
+  "criado": "2026-12-11",
+  "enviado_em": "2026-12-15 20:26"
  },
  {
   "id": "2027-01-20-reel-mascote-lancheira",
@@ -1183,5 +1184,111 @@
   ],
   "legenda": "Cozinha organizada rende tempo o ano inteiro 🧂 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #cozinha #linknabio #binguinho",
   "criado": "2026-12-13"
+ },
+ {
+  "id": "2027-01-25-reel-mascote-toalhas",
+  "data_alvo": "2027-01-25",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho dobra as toalhas do banheiro",
+  "cena": "empilha toalhas dobradas na prateleira do armário do banheiro",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um banheiro claro com um armário aberto de prateleiras vazias e uma pilha de toalhas macias, lisas e sem estampa sobre um banquinho",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho pega a primeira toalha da pilha e a estica sobre o banquinho"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele dobra a toalha ao meio e depois em três partes, alisando com as mãos"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele coloca a toalha dobrada na prateleira e sorri"
+     }
+    ],
+    "fala": "Toalha dobrada ocupa menos lugar!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo banheiro claro, com o armário aberto e uma toalha dobrada na prateleira",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele empilha as outras toalhas já dobradas, uma por cima da outra, na prateleira"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele fecha a porta do armário devagar e acena para a câmera"
+     }
+    ],
+    "fala": "Tudo certinho para o ano novo!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Toalhas dobradas, armário em ordem e a casa pronta para o ano novo 🛁 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #casa #linknabio #binguinho",
+  "criado": "2026-12-15"
+ },
+ {
+  "id": "2027-01-27-reel-mascote-garrafa",
+  "data_alvo": "2027-01-27",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho enche a garrafa de água para o dia",
+  "cena": "enche a garrafa com água da jarra e a guarda na bolsa de lona",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma bancada de cozinha clara com uma jarra de vidro cheia de água, uma garrafa lisa vazia e uma bolsa de lona lisa aberta ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho levanta a garrafa vazia e olha para dentro dela"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele inclina a jarra com as duas mãos e enche a garrafa devagar"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele enrosca a tampa da garrafa e sorri"
+     }
+    ],
+    "fala": "Água sempre por perto!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma bancada de cozinha clara, com a jarra de vidro, a garrafa cheia e a bolsa de lona aberta",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele coloca a garrafa cheia dentro da bolsa de lona e ajeita a alça"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele pendura a bolsa no braço e acena para a câmera"
+     }
+    ],
+    "fala": "Hoje eu vou beber mais água!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Um hábito simples para começar o ano com o pé direito 💧 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #habitos #casa #linknabio #binguinho",
+  "criado": "2026-12-15"
  }
 ]
