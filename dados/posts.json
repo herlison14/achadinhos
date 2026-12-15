@@ -8634,11 +8634,13 @@
    "postagens/2026-12-15-story-c921991d/01.jpg"
   ],
   "legenda": "Story: Jogo de panelas Tramontina Turim antiaderente, 10 peças: R$ 298,80 (conferido em 08/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 252
+  "num": 252,
+  "ig_id": "18147616579611338",
+  "publicado_em": "2026-12-15 11:31"
  },
  {
   "id": "2026-12-15-story-site",
