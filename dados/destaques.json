@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 13:10",
+ "atualizado": "2026-12-15 17:46",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -1149,8 +1149,8 @@
      "data": "2026-12-14",
      "hora": "18:30",
      "tema": "Creme facial Nivea em lata, 56 g",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-14 18:31",
      "img": "postagens/2026-12-14-story-b905b372/01.jpg"
     },
     {
@@ -1469,17 +1469,17 @@
      "data": "2026-12-15",
      "hora": "11:30",
      "tema": "Jogo de panelas Tramontina Turim antiaderente, 10 peças",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-15 11:31",
      "img": "postagens/2026-12-15-story-c921991d/01.jpg"
     },
     {
      "id": "2026-12-14-story-9e5741a0",
      "data": "2026-12-14",
-     "hora": "11:30",
+     "hora": "15:15",
      "tema": "Jogo de potes herméticos Electrolux, 10 peças",
-     "status": "erro",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-14 15:21",
      "img": "postagens/2026-12-14-story-9e5741a0/01.jpg"
     },
     {
