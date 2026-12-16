@@ -1,8 +1,9 @@
 {
- "gerado": "2026-12-15 23:53",
+ "gerado": "2026-12-16 04:46",
  "contagem": {
   "INFO": 3,
-  "MEDIO": 7
+  "ALTO": 1,
+  "MEDIO": 19
  },
  "achados": [
   {
@@ -12,9 +13,9 @@
    "acao": "já resolvido em 12/11/2026; nada a fazer"
   },
   {
-   "nivel": "MEDIO",
+   "nivel": "ALTO",
    "area": "preços",
-   "texto": "176 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "450 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -32,7 +33,19 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
+   "texto": "nenhum item da loja shopee conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
    "texto": "nenhum item da loja amazon conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja meli conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
@@ -44,17 +57,77 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
+   "texto": "nenhum item da loja kabum conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
    "texto": "nenhum item da loja nike conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
-   "nivel": "INFO",
-   "area": "calendário",
-   "texto": "2026-12-15 sem post de produto",
-   "acao": "completar a programação"
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja dafiti conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
   },
   {
    "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja docebeleza conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja puma conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja hope conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja havaianas conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja cea conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja reserva conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja lauri conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja mizuno conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja polishop conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "INFO",
    "area": "calendário",
    "texto": "2026-12-16 sem post de produto",
    "acao": "completar a programação"
@@ -63,6 +136,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-17 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-18 sem post de produto, Reel",
    "acao": "completar a programação"
   }
  ]
