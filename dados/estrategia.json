@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "posts_analisados": 30,
  "por_formato": [
   {
-   "nome": "reel",
-   "posts": 12,
-   "alcance_medio": 21.4,
-   "views_medio": 36.4,
-   "nota_media": 22.0,
+   "nome": "carrossel",
+   "posts": 18,
+   "alcance_medio": 20.1,
+   "views_medio": 70.0,
+   "nota_media": 21.9,
    "confiavel": true
   },
   {
-   "nome": "carrossel",
-   "posts": 18,
-   "alcance_medio": 19.1,
-   "views_medio": 67.1,
-   "nota_media": 20.9,
+   "nome": "reel",
+   "posts": 12,
+   "alcance_medio": 20.9,
+   "views_medio": 35.6,
+   "nota_media": 21.5,
    "confiavel": true
   }
  ],
@@ -32,15 +32,15 @@
    "nome": "produto",
    "posts": 5,
    "alcance_medio": 22.0,
-   "views_medio": 81.2,
-   "nota_media": 24.2,
+   "views_medio": 81.4,
+   "nota_media": 24.4,
    "confiavel": true
   },
   {
    "nome": "enviar",
    "posts": 5,
    "alcance_medio": 19.0,
-   "views_medio": 53.6,
+   "views_medio": 53.8,
    "nota_media": 21.6,
    "confiavel": true
   },
@@ -55,9 +55,9 @@
   {
    "nome": "salvar",
    "posts": 8,
-   "alcance_medio": 15.2,
-   "views_medio": 38.2,
-   "nota_media": 15.6,
+   "alcance_medio": 16.6,
+   "views_medio": 43.4,
+   "nota_media": 17.0,
    "confiavel": true
   },
   {
@@ -74,16 +74,24 @@
    "nome": "12:30",
    "posts": 5,
    "alcance_medio": 22.0,
-   "views_medio": 81.2,
-   "nota_media": 24.2,
+   "views_medio": 81.4,
+   "nota_media": 24.4,
+   "confiavel": true
+  },
+  {
+   "nome": "17:30",
+   "posts": 5,
+   "alcance_medio": 19.6,
+   "views_medio": 66.6,
+   "nota_media": 22.0,
    "confiavel": true
   },
   {
    "nome": "20:00",
    "posts": 12,
-   "alcance_medio": 21.4,
-   "views_medio": 36.4,
-   "nota_media": 22.0,
+   "alcance_medio": 20.9,
+   "views_medio": 35.6,
+   "nota_media": 21.5,
    "confiavel": true
   },
   {
@@ -100,14 +108,6 @@
    "alcance_medio": 20.0,
    "views_medio": 70.7,
    "nota_media": 20.7,
-   "confiavel": true
-  },
-  {
-   "nome": "17:30",
-   "posts": 5,
-   "alcance_medio": 16.2,
-   "views_medio": 56.2,
-   "nota_media": 18.6,
    "confiavel": true
   },
   {
@@ -162,15 +162,15 @@
   }
  ],
  "seguidores": {
-  "hoje": 554,
-  "ontem": 501,
-  "variacao_dia": 53,
-  "variacao_7_dias": 55
+  "hoje": 555,
+  "ontem": 554,
+  "variacao_dia": 1,
+  "variacao_7_dias": 56
  },
  "dicas": [
-  "Melhor formato até agora: reel (nota média 22.0 em 12 posts).",
+  "Melhor formato até agora: carrossel (nota média 21.9 em 18 posts).",
   "Melhor objetivo até agora: compartilhar (nota média 29.0 em 5 posts).",
-  "Melhor horário até agora: 12:30 (nota média 24.2 em 5 posts)."
+  "Melhor horário até agora: 12:30 (nota média 24.4 em 5 posts)."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
 }

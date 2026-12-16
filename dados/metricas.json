@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15 17:46",
+ "atualizado": "2026-12-16 09:46",
  "conta": "achadinhosdobinga",
  "dias": [
   {
@@ -557,6 +557,20 @@
    "alcance": 601,
    "views": 1644,
    "curtidas": 32,
+   "comentarios": 0,
+   "salvos": 1,
+   "envios": 0,
+   "seguidores_por_post": 0,
+   "visitas_perfil_posts": 6,
+   "posts": 30
+  },
+  {
+   "data": "2026-12-16",
+   "seguidores": 555,
+   "publicacoes": 156,
+   "alcance": 612,
+   "views": 1687,
+   "curtidas": 33,
    "comentarios": 0,
    "salvos": 1,
    "envios": 0,
@@ -1206,38 +1220,79 @@
     "carousel_container": 104,
     "story": 47
    }
+  },
+  {
+   "data": "2026-12-15",
+   "alcance": 39,
+   "views": 138,
+   "contas_engajadas": 2,
+   "interacoes": 3,
+   "curtidas": 3,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "respostas": 0,
+   "toques_link_bio": 0,
+   "ganhos": null,
+   "perdidos": null,
+   "alcance_seguidores": 37,
+   "alcance_nao_seguidores": 2,
+   "views_por_tipo": {
+    "carousel_item": 1,
+    "reel": 12,
+    "story": 66,
+    "carousel_container": 59
+   }
   }
  ],
  "publico": {
   "cidades": {
    "rio de janeiro, rio de janeiro (state)": 55,
    "maricá, rio de janeiro (state)": 34,
-   "são paulo, são paulo (state)": 30,
-   "valparaíso de goiás, goiás": 8,
-   "uberlândia, minas gerais": 7,
-   "recife, pernambuco": 7,
+   "são paulo, são paulo (state)": 31,
+   "recife, pernambuco": 9,
+   "uberlândia, minas gerais": 8,
+   "valparaíso de goiás, goiás": 7,
    "são gonçalo, rio de janeiro (state)": 7,
    "rajadinha, federal district": 6,
    "duque de caxias, rio de janeiro (state)": 6,
-   "formosa, goiás": 6
+   "salvador, bahia": 6
   },
   "idades": {
-   "25-34": 130,
-   "35-44": 115,
-   "45-54": 108,
-   "18-24": 61,
-   "13-17": 42,
-   "55-64": 33,
-   "65+": 13
+   "25-34": 139,
+   "35-44": 137,
+   "45-54": 114,
+   "18-24": 63,
+   "13-17": 44,
+   "55-64": 38,
+   "65+": 15
   },
   "generos": {
-   "f": 242,
-   "m": 162,
-   "u": 98
+   "f": 259,
+   "m": 191,
+   "u": 100
   },
-  "atualizado": "2026-12-15"
+  "atualizado": "2026-12-16"
  },
  "posts": [
+  {
+   "id": "2026-12-15-reel-natal-faltam-10",
+   "publicado_em": "2026-12-15 20:01",
+   "objetivo": "salvar",
+   "formato": "reel",
+   "hora": "20:00",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 9,
+   "saved": 0,
+   "shares": 0,
+   "views": 12,
+   "follows": null,
+   "profile_visits": null,
+   "ig_reels_avg_watch_time": 2205,
+   "reels_skip_rate": 70,
+   "link": "https://www.instagram.com/reel/Dg_KSvjgEFN/"
+  },
   {
    "id": "2026-12-15-ano-novo-checklist-casa",
    "publicado_em": "2026-12-15 17:32",
@@ -1246,10 +1301,10 @@
    "hora": "17:30",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 0,
+   "reach": 17,
    "saved": 0,
    "shares": 0,
-   "views": 2,
+   "views": 54,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1267,11 +1322,11 @@
    "reach": 14,
    "saved": 0,
    "shares": 0,
-   "views": 15,
+   "views": 16,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 2110,
-   "reels_skip_rate": 84.6,
+   "ig_reels_avg_watch_time": 2024,
+   "reels_skip_rate": 85.7,
    "link": "https://www.instagram.com/reel/Dg8lgl4CS7x/"
   },
   {
@@ -1712,12 +1767,12 @@
    "objetivo": "produto",
    "formato": "carrossel",
    "hora": "12:30",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "reach": 22,
    "saved": 0,
    "shares": 0,
-   "views": 87,
+   "views": 88,
    "follows": 0,
    "profile_visits": 1,
    "ig_reels_avg_watch_time": null,
@@ -1759,24 +1814,6 @@
    "ig_reels_avg_watch_time": null,
    "reels_skip_rate": null,
    "link": "https://www.instagram.com/p/Dgf_pMImDyx/"
-  },
-  {
-   "id": "2026-12-02-reel-natal-troca-garantia",
-   "publicado_em": "2026-12-02 20:01",
-   "objetivo": "salvar",
-   "formato": "reel",
-   "hora": "20:00",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 15,
-   "saved": 0,
-   "shares": 0,
-   "views": 23,
-   "follows": null,
-   "profile_visits": null,
-   "ig_reels_avg_watch_time": 2223,
-   "reels_skip_rate": 93.3,
-   "link": "https://www.instagram.com/reel/Dgdr9c8Ppit/"
   }
  ]
 }
