@@ -9114,10 +9114,12 @@
    "postagens/2026-12-16-story-5b89e0f0/01.jpg"
   ],
   "legenda": "Story: Liquidificador Mondial Easy Power 550 W: R$ 84,11 (conferido em 12/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 270
+  "num": 270,
+  "ig_id": "18083547524722493",
+  "publicado_em": "2026-12-16 11:31"
  }
 ]
