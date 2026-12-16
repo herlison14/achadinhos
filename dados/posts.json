@@ -8680,11 +8680,12 @@
    "postagens/2026-12-16-story-e4965267/01.jpg"
   ],
   "legenda": "Story: Fone Bluetooth Samsung Galaxy Buds Core: R$ 203,40 (conferido em 07/12/2026) — antes R$ 228,60, queda de 11% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "cancelado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 253
+  "num": 253,
+  "nota": "Preço vencido (conferido em 07/12); trocado por item conferido."
  },
  {
   "id": "2026-12-18-story-site",
@@ -9098,5 +9099,25 @@
   "status": "agendado",
   "video": "postagens/2026-12-16-reel-natal-esconder-presentes/reel.mp4",
   "legenda": "Onde esconder os presentes até a noite de Natal? 🎁\n\n1️⃣ Escolha um lugar seguro: Um armário alto ou uma mala fechada, longe dos curiosos\n2️⃣ Separe por pessoa: Deixe cada presente com um bilhete discreto para não confundir\n3️⃣ Anote o que comprou: Faça uma lista para não esquecer nem repetir presente\n\nTudo guardado, surpresa preservada.\n\nGostou? Curte, salva e manda pra quem está escondendo presente. Link na bio 🔗\n\nOs preços podem mudar: confirme na loja antes de comprar.\n\nPublicidade: links de afiliado.\n\n#natal #presentesdenatal #achadinhos #dicasdenatal #organizacao"
+ },
+ {
+  "id": "2026-12-16-story-5b89e0f0",
+  "data": "2026-12-16",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Liquidificador Mondial Easy Power 550 W",
+  "produtos": [
+   "5b89e0f0"
+  ],
+  "imagens": [
+   "postagens/2026-12-16-story-5b89e0f0/01.jpg"
+  ],
+  "legenda": "Story: Liquidificador Mondial Easy Power 550 W: R$ 84,11 (conferido em 12/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "COZINHA",
+  "num": 270
  }
 ]

@@ -1,17 +1,10 @@
 {
- "gerado": "2026-12-15 19:04",
+ "gerado": "2026-12-15 23:53",
  "contagem": {
-  "ALTO": 1,
   "INFO": 3,
   "MEDIO": 7
  },
  "achados": [
-  {
-   "nivel": "ALTO",
-   "area": "pré-voo",
-   "texto": "2026-12-16-story-e4965267 (2026-12-16 11:30) vai ser BLOQUEADO: preço de e4965267 conferido há 9 dias (máximo 7)",
-   "acao": "reconferir o preço / ajustar a legenda antes do horário"
-  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -63,7 +56,7 @@
   {
    "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-12-16 sem post de produto, Reel",
+   "texto": "2026-12-16 sem post de produto",
    "acao": "completar a programação"
   },
   {
