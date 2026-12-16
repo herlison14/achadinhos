@@ -8821,11 +8821,13 @@
    "postagens/2026-12-16-story-40eb1842/01.jpg"
   ],
   "legenda": "Story: Ventilador de Mesa Britânia BVT400 40 cm, 6 pás: R$ 139,90 (conferido em 11/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 257
+  "num": 257,
+  "ig_id": "18225012913349970",
+  "publicado_em": "2026-12-16 18:31"
  },
  {
   "id": "2026-12-17-story-11627130",
