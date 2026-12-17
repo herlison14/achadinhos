@@ -3920,18 +3920,19 @@
     "5b89e0f0"
    ],
    "tema": "Story: Liquidificador Mondial Easy Power 550 W",
-   "lido_em": "2026-12-16 22:07",
-   "horas_no_ar": 10.6,
-   "views": 21,
-   "reach": 21,
+   "lido_em": "2026-12-17 04:48",
+   "horas_no_ar": 17.3,
+   "views": 26,
+   "reach": 25,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "swipe_forward": 2,
-    "tap_forward": 18
+    "tap_exit": 2,
+    "tap_forward": 20,
+    "swipe_forward": 2
    }
   },
   "2026-12-16-story-40eb1842": {
@@ -3943,23 +3944,23 @@
     "40eb1842"
    ],
    "tema": "Story: Ventilador de Mesa Britânia BVT400 40 cm, 6 pás",
-   "lido_em": "2026-12-16 22:07",
-   "horas_no_ar": 3.6,
-   "views": 13,
-   "reach": 13,
+   "lido_em": "2026-12-17 04:48",
+   "horas_no_ar": 10.3,
+   "views": 21,
+   "reach": 18,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 6,
+    "swipe_forward": 3,
     "tap_exit": 1,
-    "swipe_forward": 3
+    "tap_forward": 13
    }
   }
  },
- "atualizado": "2026-12-16 22:07",
+ "atualizado": "2026-12-17 04:48",
  "resumo": {
   "stories_com_leitura_final": 133,
   "por_dia": [
