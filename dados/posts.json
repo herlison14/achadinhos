@@ -8843,11 +8843,13 @@
    "postagens/2026-12-17-story-11627130/01.jpg"
   ],
   "legenda": "Story: Ventilador de Mesa Britânia BVT301 30 cm, 6 pás: R$ 119,90 (conferido em 11/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 258
+  "num": 258,
+  "ig_id": "17982023202175148",
+  "publicado_em": "2026-12-17 11:31"
  },
  {
   "id": "2026-12-17-story-6b375449",
