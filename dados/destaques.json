@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16 09:46",
+ "atualizado": "2026-12-17 04:39",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -1469,8 +1469,8 @@
      "data": "2026-12-16",
      "hora": "11:30",
      "tema": "Liquidificador Mondial Easy Power 550 W",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-16 11:31",
      "img": "postagens/2026-12-16-story-5b89e0f0/01.jpg"
     },
     {
@@ -1780,8 +1780,8 @@
      "data": "2026-12-16",
      "hora": "18:30",
      "tema": "Ventilador de Mesa Britânia BVT400 40 cm, 6 pás",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-16 18:31",
      "img": "postagens/2026-12-16-story-40eb1842/01.jpg"
     },
     {
