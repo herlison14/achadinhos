@@ -3920,8 +3920,8 @@
     "5b89e0f0"
    ],
    "tema": "Story: Liquidificador Mondial Easy Power 550 W",
-   "lido_em": "2026-12-17 04:48",
-   "horas_no_ar": 17.3,
+   "lido_em": "2026-12-17 12:25",
+   "horas_no_ar": 24,
    "views": 26,
    "reach": 25,
    "replies": 0,
@@ -3944,25 +3944,45 @@
     "40eb1842"
    ],
    "tema": "Story: Ventilador de Mesa Britânia BVT400 40 cm, 6 pás",
-   "lido_em": "2026-12-17 04:48",
-   "horas_no_ar": 10.3,
-   "views": 21,
-   "reach": 18,
+   "lido_em": "2026-12-17 12:25",
+   "horas_no_ar": 17.9,
+   "views": 26,
+   "reach": 23,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "swipe_forward": 3,
+    "swipe_forward": 4,
     "tap_exit": 1,
-    "tap_forward": 13
+    "tap_forward": 16
    }
+  },
+  "2026-12-17-story-11627130": {
+   "publicado_em": "2026-12-17 11:31",
+   "hora": "11:30",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "11627130"
+   ],
+   "tema": "Story: Ventilador de Mesa Britânia BVT301 30 cm, 6 pás",
+   "lido_em": "2026-12-17 12:25",
+   "horas_no_ar": 0.9,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-17 04:48",
+ "atualizado": "2026-12-17 12:25",
  "resumo": {
-  "stories_com_leitura_final": 133,
+  "stories_com_leitura_final": 134,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4263,6 +4283,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 4.0
+   },
+   {
+    "nome": "2026-12-16",
+    "stories": 1,
+    "views_medio": 26.0,
+    "alcance_medio": 25.0,
+    "views_total": 26,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 7.7
    }
   ],
   "por_hora": [
@@ -4308,13 +4338,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 23,
-    "views_medio": 12.9,
-    "alcance_medio": 10.7,
-    "views_total": 297,
+    "stories": 24,
+    "views_medio": 13.5,
+    "alcance_medio": 11.2,
+    "views_total": 323,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 11.7
+    "saidas_pct": 11.3
    },
    {
     "nome": "13:15",
@@ -4399,6 +4429,16 @@
     "saidas_pct": 7.2
    },
    {
+    "nome": "COZINHA",
+    "stories": 18,
+    "views_medio": 17.9,
+    "alcance_medio": 13.4,
+    "views_total": 322,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 11.2
+   },
+   {
     "nome": "BELEZA",
     "stories": 21,
     "views_medio": 17.7,
@@ -4407,16 +4447,6 @@
     "respostas": 0,
     "visitas_perfil": 2,
     "saidas_pct": 10.5
-   },
-   {
-    "nome": "COZINHA",
-    "stories": 17,
-    "views_medio": 17.4,
-    "alcance_medio": 12.7,
-    "views_total": 296,
-    "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 11.6
    },
    {
     "nome": "CASA",
@@ -4462,10 +4492,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 124,
-    "views_medio": 14.3,
-    "alcance_medio": 11.2,
-    "views_total": 1713,
+    "stories": 125,
+    "views_medio": 14.4,
+    "alcance_medio": 11.3,
+    "views_total": 1739,
     "respostas": 0,
     "visitas_perfil": 6,
     "saidas_pct": 10.7
