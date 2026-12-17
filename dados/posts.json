@@ -8868,11 +8868,13 @@
    "postagens/2026-12-17-story-6b375449/01.jpg"
   ],
   "legenda": "Story: Sanduicheira e Grill Elgin Brunch Time 800 W: R$ 62,91 (conferido em 12/12/2026) — antes R$ 66,41, queda de 5% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 259
+  "num": 259,
+  "ig_id": "18663114652042218",
+  "publicado_em": "2026-12-17 18:31"
  },
  {
   "id": "2026-12-18-story-f7e86c39",
