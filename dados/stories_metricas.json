@@ -3944,19 +3944,19 @@
     "40eb1842"
    ],
    "tema": "Story: Ventilador de Mesa Britânia BVT400 40 cm, 6 pás",
-   "lido_em": "2026-12-17 12:25",
-   "horas_no_ar": 17.9,
-   "views": 26,
-   "reach": 23,
+   "lido_em": "2026-12-17 17:00",
+   "horas_no_ar": 22.5,
+   "views": 32,
+   "reach": 29,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "swipe_forward": 4,
-    "tap_exit": 1,
-    "tap_forward": 16
+    "swipe_forward": 6,
+    "tap_exit": 2,
+    "tap_forward": 19
    }
   },
   "2026-12-17-story-11627130": {
@@ -3968,21 +3968,24 @@
     "11627130"
    ],
    "tema": "Story: Ventilador de Mesa Britânia BVT301 30 cm, 6 pás",
-   "lido_em": "2026-12-17 12:25",
-   "horas_no_ar": 0.9,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-17 17:00",
+   "horas_no_ar": 5.5,
+   "views": 18,
+   "reach": 17,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 14,
+    "tap_exit": 3
+   }
   }
  },
- "atualizado": "2026-12-17 12:25",
+ "atualizado": "2026-12-17 17:00",
  "resumo": {
-  "stories_com_leitura_final": 134,
+  "stories_com_leitura_final": 135,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4286,13 +4289,13 @@
    },
    {
     "nome": "2026-12-16",
-    "stories": 1,
-    "views_medio": 26.0,
-    "alcance_medio": 25.0,
-    "views_total": 26,
+    "stories": 2,
+    "views_medio": 29.0,
+    "alcance_medio": 27.0,
+    "views_total": 58,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 7.7
+    "saidas_pct": 6.9
    }
   ],
   "por_hora": [
@@ -4378,13 +4381,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 22,
-    "views_medio": 16.0,
-    "alcance_medio": 13.5,
-    "views_total": 336,
+    "stories": 23,
+    "views_medio": 16.7,
+    "alcance_medio": 14.2,
+    "views_total": 368,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.8
+    "saidas_pct": 10.3
    },
    {
     "nome": "20:15",
@@ -4450,13 +4453,13 @@
    },
    {
     "nome": "CASA",
-    "stories": 12,
-    "views_medio": 16.0,
-    "alcance_medio": 11.6,
-    "views_total": 192,
+    "stories": 13,
+    "views_medio": 17.2,
+    "alcance_medio": 12.9,
+    "views_total": 224,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 10.1
+    "saidas_pct": 9.4
    },
    {
     "nome": "TECH",
@@ -4492,13 +4495,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 125,
-    "views_medio": 14.4,
-    "alcance_medio": 11.3,
-    "views_total": 1739,
+    "stories": 126,
+    "views_medio": 14.5,
+    "alcance_medio": 11.4,
+    "views_total": 1771,
     "respostas": 0,
     "visitas_perfil": 6,
-    "saidas_pct": 10.7
+    "saidas_pct": 10.5
    },
    {
     "nome": "sem_preco",
