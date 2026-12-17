@@ -1184,7 +1184,8 @@
    }
   ],
   "legenda": "Cozinha organizada rende tempo o ano inteiro 🧂 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #cozinha #linknabio #binguinho",
-  "criado": "2026-12-13"
+  "criado": "2026-12-13",
+  "enviado_em": "2026-12-17 20:30"
  },
  {
   "id": "2027-01-25-reel-mascote-toalhas",
@@ -1291,5 +1292,58 @@
   ],
   "legenda": "Um hábito simples para começar o ano com o pé direito 💧 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #habitos #casa #linknabio #binguinho",
   "criado": "2026-12-15"
+ },
+ {
+  "id": "2027-01-29-reel-mascote-ferramentas",
+  "data_alvo": "2027-01-29",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho organiza a caixa de ferramentas",
+  "cena": "guarda martelo, chave de fenda e alicate na caixa de ferramentas e fecha a tampa",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma bancada clara de garagem com uma caixa de ferramentas aberta e um martelo, uma chave de fenda e um alicate lisos espalhados ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho olha as ferramentas espalhadas na bancada e coloca as mãos na cintura"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele pega as ferramentas uma de cada vez e as encaixa dentro da caixa"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele dá um passo para trás e admira a caixa arrumada"
+     }
+    ],
+    "fala": "Cada ferramenta no seu lugar!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma bancada clara de garagem, com a caixa de ferramentas aberta e as ferramentas já guardadas dentro dela",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele ajeita a última ferramenta dentro da caixa e baixa a tampa devagar até fechar"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele encosta na caixa fechada, cruza os braços e sorri para a câmera"
+     }
+    ],
+    "fala": "Agora ficou fácil de achar!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Ferramenta guardada no lugar certo poupa tempo na hora do conserto 🔧 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #ferramentas #linknabio #binguinho",
+  "criado": "2026-12-17"
  }
 ]
