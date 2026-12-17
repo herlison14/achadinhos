@@ -3968,22 +3968,47 @@
     "11627130"
    ],
    "tema": "Story: Ventilador de Mesa Britânia BVT301 30 cm, 6 pás",
-   "lido_em": "2026-12-17 17:00",
-   "horas_no_ar": 5.5,
-   "views": 18,
-   "reach": 17,
+   "lido_em": "2026-12-17 20:56",
+   "horas_no_ar": 9.4,
+   "views": 27,
+   "reach": 22,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 14,
+    "tap_forward": 20,
+    "tap_exit": 4
+   }
+  },
+  "2026-12-17-story-6b375449": {
+   "publicado_em": "2026-12-17 18:31",
+   "hora": "18:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "6b375449"
+   ],
+   "tema": "Story: Sanduicheira e Grill Elgin Brunch Time 800 W",
+   "lido_em": "2026-12-17 20:56",
+   "horas_no_ar": 2.4,
+   "views": 17,
+   "reach": 13,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_back": 1,
+    "swipe_forward": 3,
+    "tap_forward": 9,
     "tap_exit": 3
    }
   }
  },
- "atualizado": "2026-12-17 17:00",
+ "atualizado": "2026-12-17 20:56",
  "resumo": {
   "stories_com_leitura_final": 135,
   "por_dia": [
