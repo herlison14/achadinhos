@@ -3993,26 +3993,48 @@
     "6b375449"
    ],
    "tema": "Story: Sanduicheira e Grill Elgin Brunch Time 800 W",
-   "lido_em": "2026-12-18 10:27",
-   "horas_no_ar": 15.9,
-   "views": 40,
-   "reach": 35,
+   "lido_em": "2026-12-18 15:26",
+   "horas_no_ar": 20.9,
+   "views": 44,
+   "reach": 39,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
     "tap_back": 2,
-    "swipe_forward": 7,
-    "tap_forward": 25,
-    "tap_exit": 4
+    "swipe_forward": 8,
+    "tap_forward": 27,
+    "tap_exit": 5
+   }
+  },
+  "2026-12-18-story-f7e86c39": {
+   "publicado_em": "2026-12-18 11:31",
+   "hora": "11:30",
+   "area": "BELEZA",
+   "tipo": "oferta",
+   "produtos": [
+    "f7e86c39"
+   ],
+   "tema": "Story: Perfume Cebolinha 25 ml Jequiti, edição limitada",
+   "lido_em": "2026-12-18 15:26",
+   "horas_no_ar": 3.9,
+   "views": 15,
+   "reach": 14,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 13
    }
   }
  },
- "atualizado": "2026-12-18 10:27",
+ "atualizado": "2026-12-18 15:26",
  "resumo": {
-  "stories_com_leitura_final": 136,
+  "stories_com_leitura_final": 137,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4326,13 +4348,13 @@
    },
    {
     "nome": "2026-12-17",
-    "stories": 1,
-    "views_medio": 48.0,
-    "alcance_medio": 38.0,
-    "views_total": 48,
+    "stories": 2,
+    "views_medio": 46.0,
+    "alcance_medio": 38.5,
+    "views_total": 92,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 8.3
+    "saidas_pct": 9.8
    }
   ],
   "por_hora": [
@@ -4418,13 +4440,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 23,
-    "views_medio": 16.7,
-    "alcance_medio": 14.2,
-    "views_total": 368,
+    "stories": 24,
+    "views_medio": 17.9,
+    "alcance_medio": 15.3,
+    "views_total": 412,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.3
+    "saidas_pct": 10.4
    },
    {
     "nome": "20:15",
@@ -4480,10 +4502,10 @@
    },
    {
     "nome": "COZINHA",
-    "stories": 18,
-    "views_medio": 17.9,
-    "alcance_medio": 13.4,
-    "views_total": 322,
+    "stories": 19,
+    "views_medio": 19.3,
+    "alcance_medio": 14.7,
+    "views_total": 366,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 11.2
@@ -4532,10 +4554,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 127,
-    "views_medio": 14.8,
-    "alcance_medio": 11.6,
-    "views_total": 1819,
+    "stories": 128,
+    "views_medio": 15.0,
+    "alcance_medio": 11.9,
+    "views_total": 1863,
     "respostas": 0,
     "visitas_perfil": 6,
     "saidas_pct": 10.5
