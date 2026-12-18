@@ -3993,8 +3993,8 @@
     "6b375449"
    ],
    "tema": "Story: Sanduicheira e Grill Elgin Brunch Time 800 W",
-   "lido_em": "2026-12-18 15:26",
-   "horas_no_ar": 20.9,
+   "lido_em": "2026-12-18 19:28",
+   "horas_no_ar": 24,
    "views": 44,
    "reach": 39,
    "replies": 0,
@@ -4018,21 +4018,39 @@
     "f7e86c39"
    ],
    "tema": "Story: Perfume Cebolinha 25 ml Jequiti, edição limitada",
-   "lido_em": "2026-12-18 15:26",
-   "horas_no_ar": 3.9,
-   "views": 15,
-   "reach": 14,
+   "lido_em": "2026-12-18 19:28",
+   "horas_no_ar": 8.0,
+   "views": 19,
+   "reach": 16,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "navegacao": {
-    "tap_forward": 13
+    "tap_forward": 16
    }
+  },
+  "2026-12-18-story-site": {
+   "publicado_em": "2026-12-18 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-18 19:28",
+   "horas_no_ar": 1.0,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-18 15:26",
+ "atualizado": "2026-12-18 19:28",
  "resumo": {
   "stories_com_leitura_final": 137,
   "por_dia": [
