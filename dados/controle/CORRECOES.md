@@ -41,6 +41,7 @@ correção nova, escreva aqui: a tarefa lê o arquivo inteiro antes de agir.
 | Sintoma | Correção automática |
 |---|---|
 | Dois Stories no mesmo horário | Mover um para o próximo horário livre de `HORAS`, sem apagar. |
+| Stories com preço vencido nas próximas 48 h e **nenhum** item conferido há ≤ 3 dias para trocar (aprovado pelo Herlison em 18/12/2026) | Não esperar a janela de 14 h: marcar `cancelado` com `nota` "Preço vencido (conferido em DD/MM); sem item conferido para trocar" e avisar UMA vez (Chrome/celular). Quando houver item conferido, a linha de baixo preenche os horários. |
 | Horários vazios nos próximos 2 dias | `FONTES=/tmp/f python3 -I tools/stories.py --dias 2 --por-dia N`, com N = 2 (desde 30/11/2026 o `--por-dia 2` usa 11:30 e 18:30, os mesmos que o auditor cobra; não precisa mais limitar `HORAS` na chamada). Só cria em horário livre. Sem item conferido há ≤ 3 dias, o horário fica vazio: avisar (precisa da conferência pelo Chrome). |
 
 ### 4. Fluxos do GitHub (Actions)
