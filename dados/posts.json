@@ -8710,10 +8710,12 @@
    "postagens/2026-12-18-story-site/01.jpg"
   ],
   "legenda": "Story sem preço: o que o site faz (busca, quedas de preço, 5 lojas). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": true,
-  "area": "OFERTAS"
+  "area": "OFERTAS",
+  "ig_id": "17925156576532675",
+  "publicado_em": "2026-12-18 18:31"
  },
  {
   "id": "2026-12-12-story-1b9dcf7f",
