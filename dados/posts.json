@@ -8892,11 +8892,13 @@
    "postagens/2026-12-18-story-f7e86c39/01.jpg"
   ],
   "legenda": "Story: Perfume Cebolinha 25 ml Jequiti, edição limitada: R$ 23,72 (conferido em 12/12/2026) — antes R$ 27,90, queda de 15% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 260
+  "num": 260,
+  "ig_id": "18663089839036919",
+  "publicado_em": "2026-12-18 11:31"
  },
  {
   "id": "2026-12-19-story-0ef7094d",
