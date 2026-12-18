@@ -1,16 +1,43 @@
 {
- "atualizado": "2026-12-18 04:00",
+ "atualizado": "2026-12-18 18:48",
  "areas": [
   {
    "nome": "OFERTAS",
    "stories": [
     {
-     "id": "2026-12-18-story-site",
-     "data": "2026-12-18",
+     "id": "2026-12-27-story-site",
+     "data": "2026-12-27",
      "hora": "18:30",
      "tema": "preço com data de conferência",
      "status": "agendado",
      "publicado_em": null,
+     "img": "postagens/2026-12-27-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-24-story-site",
+     "data": "2026-12-24",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-24-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-21-story-site",
+     "data": "2026-12-21",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-21-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-18-story-site",
+     "data": "2026-12-18",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "publicado",
+     "publicado_em": "2026-12-18 18:31",
      "img": "postagens/2026-12-18-story-site/01.jpg"
     },
     {
@@ -365,6 +392,15 @@
   {
    "nome": "MODA",
    "stories": [
+    {
+     "id": "2026-12-21-story-a2936a75",
+     "data": "2026-12-21",
+     "hora": "11:30",
+     "tema": "Kit de 3 Velas Aromáticas Beleza C&A",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-21-story-a2936a75/01.jpg"
+    },
     {
      "id": "2026-12-10-story-28eccffc",
      "data": "2026-12-10",
@@ -1140,8 +1176,8 @@
      "data": "2026-12-18",
      "hora": "11:30",
      "tema": "Perfume Cebolinha 25 ml Jequiti, edição limitada",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-18 11:31",
      "img": "postagens/2026-12-18-story-f7e86c39/01.jpg"
     },
     {

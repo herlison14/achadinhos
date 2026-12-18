@@ -8918,7 +8918,7 @@
   "imagens": [
    "postagens/2026-12-19-story-0ef7094d/01.jpg"
   ],
-  "legenda": "Story: Garrafa térmica 1 L Termolar Magic Pump: R$ 60,66 (conferido em 11/12/2026). Publicidade: links de afiliado.",
+  "legenda": "Story: Garrafa térmica 1 L Termolar Magic Pump: R$ 61,64 (conferido em 18/12/2026). Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8938,7 +8938,7 @@
   "imagens": [
    "postagens/2026-12-19-story-d7b213e0/01.jpg"
   ],
-  "legenda": "Story: Escova secadora Britânia Compact 1300 W bivolt: R$ 109,90 (conferido em 11/12/2026). Publicidade: links de afiliado.",
+  "legenda": "Story: Escova secadora Britânia Compact 1300 W bivolt: R$ 109,90 (conferido em 18/12/2026). Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8958,7 +8958,7 @@
   "imagens": [
    "postagens/2026-12-20-story-17039bc2/01.jpg"
   ],
-  "legenda": "Story: Jogo de potes de plástico herméticos Electrolux, 12 peças: R$ 97,90 (conferido em 11/12/2026). Publicidade: links de afiliado.",
+  "legenda": "Story: Jogo de potes de plástico herméticos Electrolux, 12 peças: R$ 97,90 (conferido em 18/12/2026). Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8978,7 +8978,7 @@
   "imagens": [
    "postagens/2026-12-20-story-4dcaa306/01.jpg"
   ],
-  "legenda": "Story: Jogo de potes de vidro hermético Brinox Ekko, 7 peças: R$ 77,50 (conferido em 11/12/2026). Publicidade: links de afiliado.",
+  "legenda": "Story: Jogo de potes de vidro hermético Brinox Ekko, 7 peças: R$ 85,26 (conferido em 18/12/2026). Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -8998,7 +8998,7 @@
    "a2936a75",
    "8333da19"
   ],
-  "legenda": "Presente de última hora 🎁 Shopee, Mercado Livre, C&A e Havaianas num lugar só, de R$ 37,99 a R$ 88,18\n1. Caixa de Bombons Lindt Lindor Sortidos 75 g: R$ 37,99 (Shopee)\n2. Labirinto Magnético de Madeira, brinquedo educativo: R$ 53,99 (Mercado Livre)\n3. Kit de 3 Velas Aromáticas C&A: R$ 69,99 (C&A)\n4. Kit Havaianas Presente, chinelo Slim Daydream + presilha: R$ 88,18 (Havaianas)\nLink na bio. Salve pra comprar depois.\nPreços conferidos em 08/12/2026 (Shopee, Mercado Livre, C&A e Havaianas). Valores e estoque podem mudar: confira o prazo de entrega na loja antes de pagar.\n🔗 Link na bio → produto Nº 265\nPublicidade: links de afiliado\n#natal #presentes #achadinhos #achadinhosdobinga #ofertas",
+  "legenda": "Presente de última hora 🎁 Shopee, Mercado Livre, C&A e Havaianas num lugar só, de R$ 37,99 a R$ 88,18\n1. Caixa de Bombons Lindt Lindor Sortidos 75 g: R$ 37,99 (Shopee)\n2. Labirinto Magnético de Madeira, brinquedo educativo: R$ 49,99 (Mercado Livre)\n3. Kit de 3 Velas Aromáticas C&A: R$ 69,99 (C&A)\n4. Kit Havaianas Presente, chinelo Slim Daydream + presilha: R$ 88,18 (Havaianas)\nLink na bio. Salve pra comprar depois.\nPreços conferidos em 08/12/2026 (Shopee e Havaianas) e em 18/12/2026 (Mercado Livre e C&A). Valores e estoque podem mudar: confira o prazo de entrega na loja antes de pagar.\n🔗 Link na bio → produto Nº 265\nPublicidade: links de afiliado\n#natal #presentes #achadinhos #achadinhosdobinga #ofertas",
   "canal": "ig",
   "status": "planejado",
   "nota": "Criado em 14/12/2026 pela rotina /ig-tudo SEM Chrome (nao foi possivel reconferir precos). Precos conferidos em 08/12/2026. So virar agendado depois de reconferir cada preco (maximo 7 dias) e ajustar legenda e card.",
@@ -9356,5 +9356,25 @@
   "objetivo": "story",
   "sem_preco": true,
   "area": "OFERTAS"
+ },
+ {
+  "id": "2026-12-21-story-a2936a75",
+  "data": "2026-12-21",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Kit de 3 Velas Aromáticas Beleza C&A",
+  "produtos": [
+   "a2936a75"
+  ],
+  "imagens": [
+   "postagens/2026-12-21-story-a2936a75/01.jpg"
+  ],
+  "legenda": "Story: Kit de 3 Velas Aromáticas Beleza C&A: R$ 69,99 (conferido em 18/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 271
  }
 ]
