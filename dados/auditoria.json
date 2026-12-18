@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-17 17:44",
+ "gerado": "2026-12-18 05:42",
  "contagem": {
-  "ALTO": 4,
+  "ALTO": 5,
   "INFO": 3,
   "MEDIO": 19
  },
@@ -25,6 +25,12 @@
    "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-20-story-4dcaa306 (2026-12-20 18:30) vai ser BLOQUEADO: preço de 4dcaa306 conferido há 9 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
+  },
+  {
    "nivel": "INFO",
    "area": "telegram",
    "texto": "19 posts publicados durante o problema do token (05 a 12/11/2026) ficaram sem espelho no Telegram",
@@ -39,13 +45,13 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "1 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "98 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "54 itens já fora do site (mais de 30 dias)",
+   "texto": "55 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -147,12 +153,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-17 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-12-18 sem post de produto",
    "acao": "completar a programação"
   },
@@ -160,6 +160,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-19 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-20 sem post de produto",
    "acao": "completar a programação"
   }
  ]
