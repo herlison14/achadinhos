@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "reel",
-   "posts": 12,
-   "alcance_medio": 20.5,
-   "views_medio": 34.1,
-   "nota_media": 21.1,
+   "posts": 13,
+   "alcance_medio": 19.9,
+   "views_medio": 32.6,
+   "nota_media": 20.5,
    "confiavel": true
   },
   {
    "nome": "carrossel",
-   "posts": 18,
-   "alcance_medio": 19.3,
-   "views_medio": 68.6,
-   "nota_media": 20.7,
+   "posts": 17,
+   "alcance_medio": 18.9,
+   "views_medio": 66.8,
+   "nota_media": 20.2,
    "confiavel": true
   }
  ],
@@ -23,17 +23,17 @@
   {
    "nome": "compartilhar",
    "posts": 5,
-   "alcance_medio": 28.4,
+   "alcance_medio": 28.6,
    "views_medio": 43.6,
-   "nota_media": 29.0,
+   "nota_media": 29.2,
    "confiavel": true
   },
   {
    "nome": "produto",
-   "posts": 5,
+   "posts": 4,
    "alcance_medio": 22.2,
-   "views_medio": 82.0,
-   "nota_media": 24.6,
+   "views_medio": 81.0,
+   "nota_media": 24.8,
    "confiavel": true
   },
   {
@@ -46,68 +46,68 @@
   },
   {
    "nome": "enviar",
-   "posts": 4,
-   "alcance_medio": 16.8,
-   "views_medio": 44.0,
-   "nota_media": 17.5,
+   "posts": 5,
+   "alcance_medio": 15.4,
+   "views_medio": 43.0,
+   "nota_media": 16.0,
    "confiavel": true
   },
   {
    "nome": "salvar",
    "posts": 9,
-   "alcance_medio": 15.7,
-   "views_medio": 43.6,
-   "nota_media": 16.0,
+   "alcance_medio": 15.2,
+   "views_medio": 39.2,
+   "nota_media": 15.6,
    "confiavel": true
   },
   {
    "nome": "comentar",
    "posts": 2,
-   "alcance_medio": 20.5,
-   "views_medio": 77.0,
-   "nota_media": 22.0,
+   "alcance_medio": 21.0,
+   "views_medio": 78.5,
+   "nota_media": 22.5,
    "confiavel": false
   }
  ],
  "por_hora": [
   {
    "nome": "12:30",
-   "posts": 5,
+   "posts": 4,
    "alcance_medio": 22.2,
-   "views_medio": 82.0,
-   "nota_media": 24.6,
-   "confiavel": true
-  },
-  {
-   "nome": "20:00",
-   "posts": 12,
-   "alcance_medio": 20.5,
-   "views_medio": 34.1,
-   "nota_media": 21.1,
+   "views_medio": 81.0,
+   "nota_media": 24.8,
    "confiavel": true
   },
   {
    "nome": "10:30",
    "posts": 4,
    "alcance_medio": 19.0,
-   "views_medio": 65.0,
+   "views_medio": 65.2,
    "nota_media": 21.0,
+   "confiavel": true
+  },
+  {
+   "nome": "20:00",
+   "posts": 13,
+   "alcance_medio": 19.9,
+   "views_medio": 32.6,
+   "nota_media": 20.5,
    "confiavel": true
   },
   {
    "nome": "14:30",
    "posts": 4,
-   "alcance_medio": 18.0,
-   "views_medio": 66.2,
-   "nota_media": 18.5,
+   "alcance_medio": 18.8,
+   "views_medio": 70.0,
+   "nota_media": 19.2,
    "confiavel": true
   },
   {
    "nome": "17:30",
    "posts": 4,
-   "alcance_medio": 17.8,
-   "views_medio": 62.5,
-   "nota_media": 18.2,
+   "alcance_medio": 15.8,
+   "views_medio": 55.5,
+   "nota_media": 16.2,
    "confiavel": true
   },
   {
@@ -125,8 +125,8 @@
    "formato": "reel",
    "objetivo": "compartilhar",
    "hora": "20:00",
-   "alcance": 77,
-   "nota": 77
+   "alcance": 78,
+   "nota": 78
   },
   {
    "id": "2026-12-09-casa-ferramentas-magalu",
@@ -162,15 +162,15 @@
   }
  ],
  "seguidores": {
-  "hoje": 555,
+  "hoje": 556,
   "ontem": 555,
-  "variacao_dia": 0,
-  "variacao_7_dias": 54
+  "variacao_dia": 1,
+  "variacao_7_dias": 52
  },
  "dicas": [
-  "Melhor formato até agora: reel (nota média 21.1 em 12 posts).",
-  "Melhor objetivo até agora: compartilhar (nota média 29.0 em 5 posts).",
-  "Melhor horário até agora: 12:30 (nota média 24.6 em 5 posts).",
+  "Melhor formato até agora: reel (nota média 20.5 em 13 posts).",
+  "Melhor objetivo até agora: compartilhar (nota média 29.2 em 5 posts).",
+  "Melhor horário até agora: 12:30 (nota média 24.8 em 4 posts).",
   "Nenhum post teve salvamento ou envio ainda: priorizar conteúdo que vale guardar (listas, comparativos, calendário de datas) e CTA claro de salvar/enviar."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
