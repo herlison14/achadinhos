@@ -1238,7 +1238,8 @@
    }
   ],
   "legenda": "Toalhas dobradas, armário em ordem e a casa pronta para o ano novo 🛁 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #casa #linknabio #binguinho",
-  "criado": "2026-12-15"
+  "criado": "2026-12-15",
+  "enviado_em": "2026-12-18 20:40"
  },
  {
   "id": "2027-01-27-reel-mascote-garrafa",
@@ -1345,5 +1346,111 @@
   ],
   "legenda": "Ferramenta guardada no lugar certo poupa tempo na hora do conserto 🔧 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #ferramentas #linknabio #binguinho",
   "criado": "2026-12-17"
+ },
+ {
+  "id": "2027-02-01-reel-mascote-carregadores",
+  "data_alvo": "2027-02-01",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho organiza a gaveta de carregadores",
+  "cena": "enrola os fios de carregadores e guarda cada um numa caixa lisa dentro da gaveta",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma mesa clara com uma gaveta aberta, três fios de carregador emaranhados e três caixinhas lisas e vazias ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho olha para os fios emaranhados e balança a cabeça de leve"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele desembaraça um fio e o enrola em círculo com as duas mãos"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele coloca o fio enrolado dentro de uma caixinha e sorri"
+     }
+    ],
+    "fala": "Fio enrolado não embola!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma mesa clara, com a gaveta aberta, uma caixinha cheia e os outros fios ainda soltos",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele enrola os outros dois fios e guarda cada um numa caixinha"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele alinha as três caixinhas na gaveta, fecha a gaveta e acena para a câmera"
+     }
+    ],
+    "fala": "Agora é só abrir e achar!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Fio no lugar, mesa em ordem 🔌 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #casa #linknabio #binguinho",
+  "criado": "2026-12-18"
+ },
+ {
+  "id": "2027-02-03-reel-mascote-cafe",
+  "data_alvo": "2027-02-03",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho arruma a mesa do café da manhã",
+  "cena": "põe xícaras, pães e uma jarra de suco na mesa da cozinha",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma cozinha clara e ensolarada com uma mesa de madeira lisa, uma toalha de mesa lisa dobrada, duas xícaras lisas, uma cesta de pães e uma jarra de suco de laranja",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho abre a toalha lisa e a estica sobre a mesa"
+     },
+     {
+      "de": 3,
+      "ate": 7,
+      "texto": "ele coloca as duas xícaras uma de cada lado da mesa"
+     },
+     {
+      "de": 7,
+      "ate": 9,
+      "texto": "ele ajeita a cesta de pães no centro e sorri"
+     }
+    ],
+    "fala": "Café da manhã com calma!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma cozinha ensolarada, com a mesa já posta com toalha, xícaras e cesta de pães, e a jarra de suco ainda ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pega a jarra com as duas mãos e coloca no meio da mesa"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele se afasta um passo, olha a mesa pronta e acena para a câmera"
+     }
+    ],
+    "fala": "Bom dia, ano novo!",
+    "fala_em_s": 3
+   }
+  ],
+  "legenda": "Começar o dia com a mesa pronta faz diferença ☀️ Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #casa #linknabio #binguinho",
+  "criado": "2026-12-18"
  }
 ]
