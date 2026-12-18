@@ -1866,5 +1866,286 @@
    }
   ],
   "legenda": "Conhece alguém que deixa tudo pra última hora? 🎁\n\nManda esse post pra essa pessoa: defina quem falta presentear, procure por categoria no site e confirme preço e prazo na loja antes de pagar.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #natal #presentes #dicasdecompra #ofertas"
+ },
+ {
+  "id": "2026-12-21-checklist-compra-ultima-hora",
+  "data": "2026-12-21",
+  "hora": "21:00",
+  "objetivo": "salvar",
+  "tema": "Checklist antes de pagar uma compra de última hora",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Compra de última hora",
+    "sub": "Checklist pra salvar"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Antes de pagar",
+    "titulo": "Confira o site",
+    "itens": [
+     "Veja se o endereço da loja está certo",
+     "Desconfie de link recebido por mensagem",
+     "Prefira abrir a loja pelo site oficial"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Antes de pagar",
+    "titulo": "Confira a entrega",
+    "itens": [
+     "Veja o prazo estimado pro seu CEP",
+     "Compare com a data que você precisa",
+     "Tenha um plano B se atrasar"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Antes de pagar",
+    "titulo": "Confira o preço",
+    "itens": [
+     "Veja o valor final com frete",
+     "Confira a data da conferência no site",
+     "Abra a loja e confirme antes de fechar"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Vai comprar em cima da hora? 🎁\n\nSalva esse checklist: confira o endereço da loja, o prazo de entrega pro seu CEP e o valor final com frete antes de pagar.\n\nNo site cada oferta mostra a data da conferência. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#natal #comprasonline #dicasdecompra #achadinhos #presentes"
+ },
+ {
+  "id": "2026-12-22-golpes-fim-de-ano",
+  "data": "2026-12-22",
+  "hora": "14:30",
+  "objetivo": "enviar",
+  "tema": "4 cuidados com golpe nas compras de fim de ano",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Cuidado com golpe",
+    "sub": "Manda pra quem compra online"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Fique atento",
+    "titulo": "4 sinais de alerta",
+    "itens": [
+     "Link recebido por mensagem ou rede social",
+     "Site com endereço parecido com o da loja",
+     "Pressão pra pagar rápido",
+     "Pedido de dados que a loja não precisa"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Boa prática",
+    "titulo": "Como se proteger",
+    "itens": [
+     "Abra a loja digitando o endereço",
+     "Confira o cadeado e o nome do site",
+     "Guarde o comprovante do pedido"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Quem compra de última hora precisa de atenção redobrada 👀\n\nManda esse post pra alguém que ainda está fechando as compras de Natal: desconfie de link recebido por mensagem, confira o endereço da loja e guarde o comprovante.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#natal #comprasseguras #dicasdecompra #achadinhos #comprasonline"
+ },
+ {
+  "id": "2026-12-23-faltam-2-dias-por-categoria",
+  "data": "2026-12-23",
+  "hora": "10:30",
+  "objetivo": "visita",
+  "tema": "Faltam 2 dias: ache por categoria no site",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Faltam 2 dias pro Natal",
+    "sub": "Ache por categoria"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "No site",
+    "titulo": "Sem perder tempo",
+    "itens": [
+     "Escolha a categoria do presente",
+     "Filtre pela loja que você prefere",
+     "Veja a data da conferência do preço"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Categorias",
+    "titulo": "Por onde começar",
+    "itens": [
+     "Casa e cozinha",
+     "Beleza e cuidados",
+     "Moda, esporte e eletrônicos",
+     "Infantil e brinquedos"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Procure no site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Faltam 2 dias pro Natal 🎄\n\nNo site as ofertas ficam separadas por categoria e por loja, e cada uma mostra a data da conferência do preço. Confirme prazo e valor na loja antes de pagar.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #ofertas #dicasdecompra"
+ },
+ {
+  "id": "2026-12-24-presente-mais-dificil",
+  "data": "2026-12-24",
+  "hora": "17:30",
+  "objetivo": "comentar",
+  "tema": "Qual foi o presente mais difícil de escolher?",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Véspera de Natal",
+    "sub": "Qual presente foi o mais difícil?"
+   },
+   {
+    "tipo": "pergunta",
+    "kicker": "Pergunta",
+    "titulo": "Pra quem foi mais difícil escolher?",
+    "opcoes": [
+     "Pai ou mãe",
+     "Amigo secreto",
+     "Criança",
+     "Casal"
+    ],
+    "chamada": "Conta nos comentários"
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as categorias no site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Véspera de Natal 🎄\n\nPra quem foi mais difícil escolher o presente este ano: pai ou mãe, amigo secreto, criança ou casal?\n\nConta nos comentários. As respostas ajudam a escolher os próximos posts.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #dicasdecompra #vesperadenatal"
+ },
+ {
+  "id": "2026-12-25-feliz-natal-pos-natal",
+  "data": "2026-12-25",
+  "hora": "14:30",
+  "objetivo": "enviar",
+  "tema": "Feliz Natal e dica pro pós-Natal",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Feliz Natal",
+    "sub": "Do Achadinhos do Binga pra você"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Depois da festa",
+    "titulo": "Guarde por perto",
+    "itens": [
+     "Nota fiscal ou comprovante do pedido",
+     "Embalagem original",
+     "Contato da loja"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Volte quando precisar",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Feliz Natal! 🎄\n\nQue o dia seja leve e cheio de gente querida. Manda esse post pra quem você quer abraçar hoje.\n\nDepois da festa, guarde comprovante e embalagem dos presentes: ajuda se precisar de troca. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#feliznatal #natal #achadinhos #familia #dicasdecompra"
+ },
+ {
+  "id": "2026-12-26-guia-de-troca",
+  "data": "2026-12-26",
+  "hora": "10:30",
+  "objetivo": "salvar",
+  "tema": "Presente não serviu? Guia rápido de troca",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Presente não serviu?",
+    "sub": "Guia rápido pra salvar"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Passo a passo",
+    "titulo": "Antes de trocar",
+    "itens": [
+     "Separe nota ou comprovante do pedido",
+     "Mantenha embalagem e etiquetas",
+     "Veja a política de troca da loja"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Compra online",
+    "titulo": "Fique de olho",
+    "itens": [
+     "Confira o prazo de arrependimento da loja",
+     "Peça a troca pelos canais oficiais",
+     "Guarde o protocolo do atendimento"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Ganhou presente que não serviu? 🎁\n\nSalva esse guia: separe o comprovante, mantenha embalagem e etiquetas, confira a política de troca da loja e peça pelos canais oficiais.\n\nPrazos variam por loja e por tipo de compra: confirme com a loja. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#postnatal #trocadepresente #dicasdecompra #achadinhos #comprasonline"
+ },
+ {
+  "id": "2026-12-27-virada-por-categoria",
+  "data": "2026-12-27",
+  "hora": "17:30",
+  "objetivo": "visita",
+  "tema": "Virada de ano: ache por categoria no site",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Ano Novo chegando",
+    "sub": "Organize a virada"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Ideias",
+    "titulo": "Antes do dia 31",
+    "itens": [
+     "Organização da casa",
+     "Cozinha e mesa",
+     "Beleza e cuidados pessoais"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "No site",
+    "titulo": "Como procurar",
+    "itens": [
+     "Escolha a categoria",
+     "Filtre pela loja",
+     "Veja a data da conferência do preço"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Procure no site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Faltam poucos dias pro Ano Novo 🎆\n\nNo site as ofertas ficam separadas por categoria e por loja, com a data da conferência do preço. Confirme na loja antes de pagar.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#anonovo #virada #achadinhos #ofertas #dicasdecompra"
  }
 ]
