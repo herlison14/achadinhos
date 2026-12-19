@@ -8944,11 +8944,13 @@
    "postagens/2026-12-19-story-d7b213e0/01.jpg"
   ],
   "legenda": "Story: Escova secadora Britânia Compact 1300 W bivolt: R$ 109,90 (conferido em 18/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "BELEZA",
-  "num": 262
+  "num": 262,
+  "ig_id": "18103440548413800",
+  "publicado_em": "2026-12-19 18:31"
  },
  {
   "id": "2026-12-20-story-17039bc2",
