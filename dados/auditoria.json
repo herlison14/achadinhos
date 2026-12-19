@@ -1,11 +1,23 @@
 {
- "gerado": "2026-12-19 05:29",
+ "gerado": "2026-12-19 13:53",
  "contagem": {
+  "MEDIO": 14,
   "INFO": 2,
-  "ALTO": 1,
-  "MEDIO": 13
+  "ALTO": 1
  },
  "achados": [
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "2026-12-21-natal-presente-ultima-hora está só 'planejado' para 2026-12-21 12:30 (não vai sair sozinho)",
+   "acao": "aprovar (agendado) ou cancelar"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "2026-12-19-reel-natal está só 'planejado' para 2026-12-20 17:30 (não vai sair sozinho)",
+   "acao": "aprovar (agendado) ou cancelar"
+  },
   {
    "nivel": "INFO",
    "area": "telegram",
@@ -15,13 +27,13 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "440 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "428 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "98 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "97 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
@@ -70,12 +82,6 @@
    "nivel": "MEDIO",
    "area": "preços",
    "texto": "nenhum item da loja hope conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja reserva conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
