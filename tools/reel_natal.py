@@ -7,7 +7,7 @@ O que faz, em ordem (mesmas regras do tools/reel_remotion.py):
      carrossel, Story...; o que sai primeiro vem primeiro) e depois o catálogo de Natal (dados/natal/ids.json), com preço e data
      de dados/itens.json (--fonte fila|natal|tudo; padrão tudo): conferidas há no máximo 7 dias,
      sem "a partir de", preço abaixo de R$ 1.000, foto local de pelo menos 400 px, no máximo 2 por loja, sem repetir produto de
-     Reel dos últimos 14 dias, SEM Amazon por padrão (política de imagens da Amazon Associates ainda não conferida);
+     Reel dos últimos 14 dias, COM Amazon por padrão (decisão do Herlison em 19/12/2026, "vale o risco", mesmo sem a política de imagens da Amazon Associates conferida; --sem-amazon tira);
   2. reserva o Nº do produto (tools/numeros.py) ANTES de renderizar: ele aparece em cada card e no final do vídeo
      ("Procure o produto Nº X") e a linha "🔗 Link na bio → produto Nº X" entra na legenda;
   3. escreve films/natal/data.json + fotos, roda o gerador (eventos de som, trilha, vídeo, mux com loudnorm) e confere a leitura
@@ -17,7 +17,7 @@ O que faz, em ordem (mesmas regras do tools/reel_remotion.py):
 
 Nunca inventa preço: o preço e a data de cada item vêm de dados/itens.json. Sem 3 ofertas atuais e boas, não gera nada (código 1).
 
-Uso: python3 -I tools/reel_natal.py [--n 3|4] [--id AAAA-MM-DD-reel-natal] [--ids id1,id2,id3] [--fonte fila|natal|tudo] [--incluir-amazon]
+Uso: python3 -I tools/reel_natal.py [--n 3|4] [--id AAAA-MM-DD-reel-natal] [--ids id1,id2,id3] [--fonte fila|natal|tudo] [--sem-amazon]
                                     [--sem-registrar] [--teste [--saida ARQUIVO.mp4]]
   --teste: SÓ PARA ANÁLISE, NÃO POSTAR. Aceita preço velho e Amazon, não registra nada e grava em /tmp (ou em --saida).
   --sem-registrar: gera postagens/<id>/reel.mp4, mas não mexe em dados/posts.json (o Nº mostrado no vídeo é provisório).
@@ -81,7 +81,7 @@ def escolher(n, incluir_amazon, teste, ids_manuais, fonte='tudo'):
 
     def ok(i, manual=False):
         if i.get('pre'): return 'a partir de'
-        if i['loja'] == 'amazon' and not (incluir_amazon or teste or manual): return 'Amazon (política de imagens pendente)'
+        if i['loja'] == 'amazon' and not (incluir_amazon or teste or manual): return 'Amazon desligada (--sem-amazon)'
         if not teste and (hoje - datetime.date.fromisoformat(i['conferido'])).days > IDADE_MAX_DIAS: return 'preço conferido há mais de %d dias' % IDADE_MAX_DIAS
         if RR.preco_num(i['preco']) > PRECO_MAX: return 'preço acima de R$ 1.000'
         if RR.foto_local(i) is None: return 'foto local menor que 400 px'
@@ -215,14 +215,15 @@ def main():
     ap.add_argument('--ids', default='')
     ap.add_argument('--fonte', choices=('tudo', 'fila', 'natal'), default='tudo',
                     help='de onde vêm as ofertas: fila de posts dos próximos 7 dias, catálogo de Natal ou os dois (padrão)')
-    ap.add_argument('--incluir-amazon', action='store_true')
+    ap.add_argument('--sem-amazon', action='store_true', help='tira a Amazon (ligada por padrão desde 19/12/2026)')
+    ap.add_argument('--incluir-amazon', action='store_true', help=argparse.SUPPRESS)   # antigo; agora é o padrão
     ap.add_argument('--sem-registrar', action='store_true')
     ap.add_argument('--teste', action='store_true')
     ap.add_argument('--saida', default='')
     a = ap.parse_args()
     if a.n not in (3, 4): raise SystemExit('--n deve ser 3 ou 4')
 
-    esc, motivos = escolher(a.n, a.incluir_amazon, a.teste, [x for x in a.ids.split(',') if x], a.fonte)
+    esc, motivos = escolher(a.n, not a.sem_amazon, a.teste, [x for x in a.ids.split(',') if x], a.fonte)
     if len(esc) < 3:
         print('poucas ofertas de Natal boas e atuais (%d de 3 necessárias): nada gerado' % len(esc))
         for m, q in sorted(motivos.items(), key=lambda kv: -kv[1]): print('  %3d fora: %s' % (q, m))
