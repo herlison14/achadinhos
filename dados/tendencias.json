@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-18",
+ "gerado_em": "2026-12-19",
  "datas_proximas": [
   {
    "nome": "Natal",
    "data": "2026-12-25",
-   "dias": 7,
+   "dias": 6,
    "fase": "contagem",
    "pauta": "presentes, decoração, ceia, amigo secreto"
   },
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 14,
+   "dias": 13,
    "fase": "contagem",
    "pauta": "organização, casa, virada, metas"
   }
@@ -19,7 +19,7 @@
  "categorias_com_quedas": [
   {
    "categoria": "Moda, esporte e eletrônicos",
-   "quedas": 15
+   "quedas": 17
   },
   {
    "categoria": "Casa e cozinha",
@@ -34,7 +34,7 @@
    "quedas": 3
   },
   {
-   "categoria": "Pet",
+   "categoria": "Infantil e brinquedos",
    "quedas": 1
   }
  ],

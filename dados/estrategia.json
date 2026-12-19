@@ -1,121 +1,121 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "posts_analisados": 30,
  "por_formato": [
   {
-   "nome": "reel",
-   "posts": 13,
-   "alcance_medio": 19.9,
-   "views_medio": 32.6,
-   "nota_media": 20.5,
+   "nome": "carrossel",
+   "posts": 17,
+   "alcance_medio": 19.6,
+   "views_medio": 67.8,
+   "nota_media": 20.9,
    "confiavel": true
   },
   {
-   "nome": "carrossel",
-   "posts": 17,
-   "alcance_medio": 18.9,
-   "views_medio": 66.8,
-   "nota_media": 20.2,
+   "nome": "reel",
+   "posts": 13,
+   "alcance_medio": 20.4,
+   "views_medio": 32.6,
+   "nota_media": 20.8,
    "confiavel": true
   }
  ],
  "por_objetivo": [
   {
    "nome": "compartilhar",
-   "posts": 5,
-   "alcance_medio": 28.6,
-   "views_medio": 43.6,
-   "nota_media": 29.2,
+   "posts": 4,
+   "alcance_medio": 31.8,
+   "views_medio": 48.0,
+   "nota_media": 32.0,
    "confiavel": true
   },
   {
    "nome": "produto",
    "posts": 4,
-   "alcance_medio": 22.2,
-   "views_medio": 81.0,
-   "nota_media": 24.8,
+   "alcance_medio": 23.2,
+   "views_medio": 85.5,
+   "nota_media": 25.8,
+   "confiavel": true
+  },
+  {
+   "nome": "comentar",
+   "posts": 3,
+   "alcance_medio": 19.0,
+   "views_medio": 66.3,
+   "nota_media": 20.0,
    "confiavel": true
   },
   {
    "nome": "visita",
-   "posts": 5,
-   "alcance_medio": 18.4,
-   "views_medio": 58.6,
-   "nota_media": 19.8,
+   "posts": 4,
+   "alcance_medio": 18.2,
+   "views_medio": 54.0,
+   "nota_media": 20.0,
    "confiavel": true
   },
   {
    "nome": "enviar",
    "posts": 5,
-   "alcance_medio": 15.4,
-   "views_medio": 43.0,
-   "nota_media": 16.0,
+   "alcance_medio": 17.4,
+   "views_medio": 48.8,
+   "nota_media": 18.0,
    "confiavel": true
   },
   {
    "nome": "salvar",
-   "posts": 9,
-   "alcance_medio": 15.2,
-   "views_medio": 39.2,
-   "nota_media": 15.6,
+   "posts": 10,
+   "alcance_medio": 16.1,
+   "views_medio": 38.3,
+   "nota_media": 16.5,
    "confiavel": true
-  },
-  {
-   "nome": "comentar",
-   "posts": 2,
-   "alcance_medio": 21.0,
-   "views_medio": 78.5,
-   "nota_media": 22.5,
-   "confiavel": false
   }
  ],
  "por_hora": [
   {
    "nome": "12:30",
    "posts": 4,
-   "alcance_medio": 22.2,
-   "views_medio": 81.0,
-   "nota_media": 24.8,
+   "alcance_medio": 23.2,
+   "views_medio": 85.5,
+   "nota_media": 25.8,
    "confiavel": true
   },
   {
    "nome": "10:30",
    "posts": 4,
-   "alcance_medio": 19.0,
-   "views_medio": 65.2,
-   "nota_media": 21.0,
+   "alcance_medio": 19.2,
+   "views_medio": 65.8,
+   "nota_media": 21.2,
    "confiavel": true
   },
   {
    "nome": "20:00",
    "posts": 13,
-   "alcance_medio": 19.9,
+   "alcance_medio": 20.4,
    "views_medio": 32.6,
-   "nota_media": 20.5,
-   "confiavel": true
-  },
-  {
-   "nome": "14:30",
-   "posts": 4,
-   "alcance_medio": 18.8,
-   "views_medio": 70.0,
-   "nota_media": 19.2,
+   "nota_media": 20.8,
    "confiavel": true
   },
   {
    "nome": "17:30",
    "posts": 4,
-   "alcance_medio": 15.8,
-   "views_medio": 55.5,
-   "nota_media": 16.2,
+   "alcance_medio": 18.2,
+   "views_medio": 62.8,
+   "nota_media": 18.8,
+   "confiavel": true
+  },
+  {
+   "nome": "14:30",
+   "posts": 4,
+   "alcance_medio": 17.8,
+   "views_medio": 61.2,
+   "nota_media": 18.2,
    "confiavel": true
   },
   {
    "nome": "21:00",
    "posts": 1,
-   "alcance_medio": 18.0,
-   "views_medio": 49.0,
-   "nota_media": 18.0,
+   "alcance_medio": 19.0,
+   "views_medio": 51.0,
+   "nota_media": 19.0,
    "confiavel": false
   }
  ],
@@ -133,6 +133,14 @@
    "formato": "carrossel",
    "objetivo": "produto",
    "hora": "12:30",
+   "alcance": 25,
+   "nota": 27
+  },
+  {
+   "id": "2026-12-12-airfryer-panelas-magalu",
+   "formato": "carrossel",
+   "objetivo": "produto",
+   "hora": "12:30",
    "alcance": 24,
    "nota": 26
   },
@@ -145,32 +153,24 @@
    "nota": 25
   },
   {
-   "id": "2026-12-12-airfryer-panelas-magalu",
-   "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "12:30",
-   "alcance": 22,
-   "nota": 24
-  },
-  {
    "id": "2026-12-10-uteis-amazon",
    "formato": "carrossel",
    "objetivo": "produto",
    "hora": "12:30",
-   "alcance": 22,
-   "nota": 24
+   "alcance": 23,
+   "nota": 25
   }
  ],
  "seguidores": {
-  "hoje": 556,
-  "ontem": 555,
-  "variacao_dia": 1,
-  "variacao_7_dias": 52
+  "hoje": 593,
+  "ontem": 556,
+  "variacao_dia": 37,
+  "variacao_7_dias": 90
  },
  "dicas": [
-  "Melhor formato até agora: reel (nota média 20.5 em 13 posts).",
-  "Melhor objetivo até agora: compartilhar (nota média 29.2 em 5 posts).",
-  "Melhor horário até agora: 12:30 (nota média 24.8 em 4 posts).",
+  "Melhor formato até agora: carrossel (nota média 20.9 em 17 posts).",
+  "Melhor objetivo até agora: compartilhar (nota média 32.0 em 4 posts).",
+  "Melhor horário até agora: 12:30 (nota média 25.8 em 4 posts).",
   "Nenhum post teve salvamento ou envio ainda: priorizar conteúdo que vale guardar (listas, comparativos, calendário de datas) e CTA claro de salvar/enviar."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
