@@ -31,3 +31,20 @@ Instagram de uma conta de ofertas no Brasil. Antes de gerar qualquer coisa, anal
 5) Gera áudio ou fala em português do Brasil?
 6) Qual a melhor forma de pedir para o personagem não mudar entre os vídeos?
 Responda em tópicos curtos.
+
+
+---
+## Atualização 19/12/2026 — ficha fixa e rotina diária (Muse)
+
+**Ficha fixa:** o texto oficial está em `dados/muse/FICHA.txt` (e na constante `FICHA_MUSE` de `tools/ideias_video.py`, que monta os prompts). Em conversa nova no Muse: colar a ficha, anexar a imagem-mestra e começar todo pedido com "Aplique a FICHA FIXA DO BINGUINHO". Se o Muse só guardar por conversa, colar de novo a cada vez.
+
+**O que aprendemos no teste de 19/12/2026 (2 clipes de 10 s, 1080x1920, 24 fps):**
+- Cada clipe é uma geração nova: o desenho muda entre clipes (alças finas com ilhós, pernas longas, punhos, olhos menores no clipe 2). Clipe 1 foi o mais fiel (alças roxas largas e achatadas, pernas curtas e grossas, mãos com dedos).
+- Por isso: clipe 2 sempre parte do ÚLTIMO QUADRO do clipe 1 (anexar a imagem) e eu confiro alças, pernas, mãos, olhos e o b do peito contra a ficha antes de unir. Se mudou, pedir o clipe de novo; nunca juntar clipes de designs diferentes.
+- Sem cílios, sem fala, sem texto na imagem, sem "Pixar" nem estilo de marca de terceiros.
+- Áudio do Muse não é usado (não dá para eu ouvir e chegou perto de estourar): a montagem troca por trilha original (`unir --trilha`, `tools/reel_audio.py`) e o post entra com `--audio mudo`.
+- Os primeiros ~2 s do clipe 2 saem com o personagem pequeno e fora do centro: cortar com `unir --corte-b 2`.
+- Texto na tela é nosso (`unir --texto`, fonte Baloo, embaixo, do 0,8 s ao fim); personagem fica no terço de cima.
+- A licença de uso comercial, a marca d'água e a exigência de rótulo de IA do Muse NÃO estão confirmadas: o Herlison confere nos termos do Muse e no rótulo "Feito com IA" do Instagram antes de postar.
+
+**Rotina diária (20:00):** a tarefa agendada "Prompt diário do Binguinho (Muse)" roda às 20:26 e manda o par de prompts do dia seguinte (`ideias_video.py prompt ID`, padrão Muse). O Herlison gera os 2 clipes no Muse (manual, não há API) e manda os `.mp4` no chat; eu confiro, junto (`unir ... --trilha --corte-b 2 --texto "..."`) e registro com `registrar ... --audio mudo --origem muse`. O Reel só vira `agendado` com o OK dele; se os clipes não chegarem a tempo, sai o Reel de reserva sem preço das 20:00.

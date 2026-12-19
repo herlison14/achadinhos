@@ -8,8 +8,9 @@ Comandos (tudo local, sem rede, sem preço):
   checar   "tema" ["cena"]       compara uma ideia com tudo que já saiu; sai com código 1 se parecer repetida (>= 0,5)
   fila                           mostra dados/dreamina/fila.json (ideias esperando o vídeo do Herlison)
   validar                        confere cada ideia aberta da fila (id, legenda, prompt, repetição entre elas); código 1 se algo falhar
-  prompt   ID                    imprime os prompts em português do Brasil, prontos para colar no Dreamina (1 por clipe)
-  unir     A.mp4 B.mp4 --saida ARQ.mp4 [--texto "..."] [--ate 17.5]
+  prompt   ID [--ferramenta muse|dreamina]
+                                 imprime os prompts em português do Brasil (1 por clipe); padrão Muse (ficha fixa, sem fala, 10 s por clipe)
+  unir     A.mp4 B.mp4 --saida ARQ.mp4 [--texto "..."] [--pos baixo|topo] [--trilha] [--corte-b S] [--ate 17.5]
                                  junta os 2 clipes em 1080x1920/30 fps, corta em até 18 s e confere 16 a 18 s;
                                  --texto escreve uma frase na tela (fonte da marca) em vez de depender da IA para escrever.
   registrar ID --video ARQ.mp4 --data AAAA-MM-DD [--hora 20:00] --tema "..." --legenda ARQ_OU_TEXTO --audio ouvido|mudo [--substitui ID_RESERVA]
@@ -51,6 +52,22 @@ PREFIXO = ('Use a imagem anexada como referência do personagem e mantenha exata
 PREFIXO_CONT = ('Continue a cena do clipe anterior: o PRIMEIRO QUADRO é o último quadro do clipe 1. Mantenha o mesmo cenário, '
                 'a mesma luz e exatamente o mesmo personagem, ' + IDENTIDADE + '. Nunca mude as cores, o formato, o rosto nem as proporções. '
                 'Formato vertical 9:16, animação 3D fofa, câmera suave.')
+# --- Muse (Meta), ferramenta principal desde 19/12/2026: clipes de ~10 s, sem fala (a trilha e o texto são nossos) ---
+CLIPE_MAX_MUSE = 10
+FICHA_MUSE = ('FICHA FIXA DO BINGUINHO (nunca mudar): sacola de compras amarela 3D em formato de trapézio, mais larga em cima e um pouco mais estreita '
+              'embaixo, com a dobra da sacola visível na lateral; duas alças roxas largas e achatadas, tipo fita grossa (nunca argolas finas, nunca ilhós); '
+              'rosto desenhado no corpo, com olhos grandes e redondos castanhos com brilho branco e SEM cílios, sobrancelhas finas e arqueadas, bochechas '
+              'rosadas e sorriso aberto com a língua rosa; um b roxo minúsculo no centro do peito, sempre legível; braços curtos e grossos com mãos '
+              'arredondadas de dedos curtos e polegar (nunca punho sem polegar); pernas curtas e grossas com pés arredondados, sem sapato; amarelo da marca '
+              '(#FFC93B) e roxo escuro (#291258)')
+PREFIXO_MUSE = ('Aplique a FICHA FIXA DO BINGUINHO e use a imagem-mestra anexada como referência, sem mudar nada no personagem. ' + FICHA_MUSE + '. '
+                'Se o cenário não for descrito, use fundo roxo escuro liso. Proibido: mudar o formato do corpo, trocar as alças, alongar ou afinar as pernas, acrescentar cílios, mudar as cores, virar outro objeto ou bicho, '
+                'estilo de marca ou personagem de terceiros. Vertical 9:16 (1080x1920), animação 3D suave e moderna, câmera parada ou com movimento bem leve, '
+                'personagem inteiro no quadro.')
+PREFIXO_CONT_MUSE = ('Continue exatamente do quadro anexado, que é o último quadro do clipe 1: use-o como primeiro quadro e mantenha o mesmo cenário, a mesma luz e o mesmo '
+                     'personagem sem alterar nada, conforme a ficha. ' + FICHA_MUSE + '. Vertical 9:16 (1080x1920), animação 3D suave e moderna.')
+SUFIXO_MUSE = ('Restrições: sem nenhuma fala, sem texto escrito na imagem, sem letras, sem números, sem logotipos nem marcas, sem pessoas. '
+               'Pode ter música de fundo animada e efeitos sonoros leves (o som será trocado depois). Um movimento principal por vez, sem cortes de cena.')
 PROIBIDO_NO_PERSONAGEM = ['óculos', 'oculos', 'máscara', 'mascara', 'capuz', 'fantasia', 'roupa', 'vestido', 'capacete', 'sapato', 'tênis']
 SUFIXO = ('Áudio: uma única voz infantil brasileira, alegre e clara, falando português do Brasil, sem cantar, '
           'devagar e bem articulada, dizendo somente a frase indicada. Trilha instrumental suave ao fundo, em volume baixo. '
@@ -58,8 +75,16 @@ SUFIXO = ('Áudio: uma única voz infantil brasileira, alegre e clara, falando p
           'sem letras, sem números, sem logotipos nem marcas, sem pessoas, nenhuma outra fala além da frase indicada.')
 
 
-def montar_prompt(f, n):
+def montar_prompt(f, n, ferramenta='muse'):
     c = f['clipes'][n]
+    if ferramenta == 'muse':
+        d = min(c['duracao_s'], CLIPE_MAX_MUSE)
+        return '\n'.join([PREFIXO_MUSE if n == 0 else PREFIXO_CONT_MUSE,
+                          'Duração: %d segundos (se o Muse entregar 10 s, tudo bem: eu corto na montagem).' % d,
+                          'Cenário: %s.' % c['cenario'],
+                          'Ação: ' + ' '.join('De %s a %s s: %s.' % (a['de'], a['ate'], a['texto']) for a in c['acao']),
+                          'Termine o clipe de frente para a câmera, sorrindo, em posição estável.' if n == 0 else 'Termine de frente, sorrindo e acenando.',
+                          SUFIXO_MUSE])
     partes = [PREFIXO if n == 0 else PREFIXO_CONT,
               'Duração: %d segundos.' % c['duracao_s'],
               'Cenário: %s.' % c['cenario'],
@@ -108,11 +133,21 @@ def cmd_prompt(a):
     f = f[0]
     erros = erros_clipes(f)
     if erros: print('Ideia com erro, corrija antes de usar:'); [print('  - ' + e) for e in erros]; return 1
-    print('%s — %s (total %s s)\n' % (f['id'], f['tema'], sum(c['duracao_s'] for c in f['clipes'])))
+    print('%s — %s (total %s s) — ferramenta: %s\n' % (f['id'], f['tema'], sum(c['duracao_s'] for c in f['clipes']), a.ferramenta))
+    if a.ferramenta == 'muse':
+        print('ANTES: cole no Muse a FICHA FIXA (dados/muse/FICHA.txt) se for uma conversa nova e anexe a imagem-mestra do Binguinho.\n')
     for n in range(2):
         print('===== CLIPE %d (%s s) =====' % (n + 1, f['clipes'][n]['duracao_s']))
-        print(montar_prompt(f, n)); print()
-    print('Depois: baixe os 2 clipes e mande aqui. Eu uno (16 a 18 s) e agendo. Ouça a voz antes de mandar.')
+        if a.ferramenta == 'muse' and n == 1: print('(anexe o ÚLTIMO QUADRO do clipe 1 como primeiro quadro)')
+        print(montar_prompt(f, n, a.ferramenta)); print()
+    if a.ferramenta == 'muse':
+        fala = f['clipes'][-1].get('fala', '')
+        txt = fala if fala and fala != '-' else f['tema']
+        print('Texto sugerido na tela (escrito por nós na montagem): %s' % txt)
+        print('Depois: baixe os 2 .mp4 ORIGINAIS e mande aqui. Eu confiro alças, pernas, mãos e rosto contra a ficha; se o desenho mudar, peça o clipe de novo.')
+        print('Montagem: python3 -I tools/ideias_video.py unir A.mp4 B.mp4 --saida X.mp4 --texto "..." --trilha --corte-b 2')
+    else:
+        print('Depois: baixe os 2 clipes e mande aqui. Eu uno (16 a 18 s) e agendo. Ouça a voz antes de mandar.')
     return 0
 
 
@@ -249,12 +284,14 @@ def cmd_unir(a):
     infos = [ffprobe_full(x) for x in (a.a, a.b)]
     if any(not os.path.isfile(x) for x in (a.a, a.b)): print('clipe não encontrado'); return 2
     if any(i['dur'] < 1 for i in infos): print('clipe ilegível'); return 2
-    soma = infos[0]['dur'] + infos[1]['dur']
+    soma = infos[0]['dur'] + infos[1]['dur'] - max(a.corte_b, 0)
     if soma < DUR_MIN: print('os dois clipes somam %.1f s, menos que %d s: gere clipes mais longos' % (soma, DUR_MIN)); return 1
     alvo = min(a.ate, DUR_MAX)
     ent, fil = [], []
+    if a.corte_b > 0:
+        infos[1] = dict(infos[1]); infos[1]['dur'] = max(infos[1]['dur'] - a.corte_b, 0.5)
     for k, (x, inf) in enumerate(zip((a.a, a.b), infos)):
-        ent += ['-i', x]
+        ent += (['-ss', '%.2f' % a.corte_b] if (k == 1 and a.corte_b > 0) else []) + ['-i', x]
         fil.append('[%d:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1,format=yuv420p[v%d]' % (k, k))
         if inf['audio']: fil.append('[%d:a]aresample=44100,aformat=channel_layouts=stereo[a%d]' % (k, k))
         else: fil.append('anullsrc=r=44100:cl=stereo,atrim=duration=%.3f[a%d]' % (inf['dur'], k))
@@ -265,9 +302,19 @@ def cmd_unir(a):
         if not os.path.isfile(fonte): print('fonte da marca não encontrada em FONTES (rode tools/cards.py uma vez ou aponte FONTES)'); return 2
         txt = os.path.join(os.path.dirname(os.path.abspath(a.saida)), '.texto_unir.txt')
         open(txt, 'w', encoding='utf-8').write(a.texto)
-        fil.append("[v]drawtext=fontfile=%s:textfile=%s:fontsize=60:fontcolor=white:box=1:boxcolor=0x291258@0.85:boxborderw=28:x=(w-text_w)/2:y=200:enable='lt(t,4.5)'[vt]" % (fonte, txt))
+        fil.append("[v]drawtext=fontfile=%s:textfile=%s:fontsize=60:fontcolor=white:box=1:boxcolor=0x291258@0.85:boxborderw=28:x=(w-text_w)/2:y=%s:enable='gte(t,0.8)'[vt]" % (fonte, txt, '1580' if a.pos == 'baixo' else '200'))
         saida_v = '[vt]'
-    cmd = ['ffmpeg', '-loglevel', 'error', '-y'] + ent + ['-filter_complex', ';'.join(fil), '-map', saida_v, '-map', '[a]',
+    saida_a = '[a]'
+    if a.trilha:
+        sys.path.insert(0, os.path.join(RAIZ, 'tools'))
+        import reel_audio
+        wav = os.path.join(os.path.dirname(os.path.abspath(a.saida)), '.trilha_unir.wav')
+        reel_audio.salvar(wav, reel_audio.sintetizar(alvo + 0.5, 120, [(0.2, 'brilho'), (max(min(infos[0]['dur'], alvo - 1), 1), 'pop')]))
+        ent += ['-i', wav]
+        fil.append('[2:a]volume=-3dB,afade=t=out:st=%.2f:d=0.6[a_t]' % max(alvo - 0.6, 0.1))
+        saida_a = '[a_t]'
+        fil.append('[a]anullsink')
+    cmd = ['ffmpeg', '-loglevel', 'error', '-y'] + ent + ['-filter_complex', ';'.join(fil), '-map', saida_v, '-map', saida_a,
                                                           '-t', '%.3f' % alvo, '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
                                                           '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', a.saida]
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -324,7 +371,7 @@ def cmd_registrar(a):
     pasta = os.path.join(RAIZ, 'postagens', a.id); os.makedirs(pasta, exist_ok=True)
     shutil.copyfile(a.video, os.path.join(pasta, 'reel.mp4'))
     novo = {'id': a.id, 'data': a.data, 'hora': a.hora, 'formato': 'reel', 'loja': 'todas',
-            'tema': a.tema + ' (vídeo Dreamina)', 'canal': 'ig', 'produtos': [], 'sem_preco': True,
+            'tema': a.tema + ' (vídeo %s)' % ('Muse' if a.origem == 'muse' else 'Dreamina'), 'canal': 'ig', 'produtos': [], 'sem_preco': True,
             'objetivo': 'compartilhar', 'status': 'agendado', 'video': 'postagens/%s/reel.mp4' % a.id, 'legenda': legenda,
             'audio': a.audio}
     raiz = carregar(POSTS, [])
@@ -354,10 +401,14 @@ def main():
     s = sp.add_parser('registrar'); s.add_argument('id'); s.add_argument('--video', required=True)
     s.add_argument('--data', required=True); s.add_argument('--hora', default='20:00'); s.add_argument('--tema', required=True)
     s.add_argument('--legenda', required=True); s.add_argument('--substitui')
-    s.add_argument('--audio', required=True, choices=['ouvido', 'mudo']); s.set_defaults(f=cmd_registrar)
-    s = sp.add_parser('prompt'); s.add_argument('id'); s.set_defaults(f=cmd_prompt)
+    s.add_argument('--audio', required=True, choices=['ouvido', 'mudo']); s.add_argument('--origem', choices=['muse', 'dreamina'], default='muse'); s.set_defaults(f=cmd_registrar)
+    s = sp.add_parser('prompt'); s.add_argument('id'); s.add_argument('--ferramenta', choices=['muse', 'dreamina'], default='muse'); s.set_defaults(f=cmd_prompt)
     s = sp.add_parser('unir'); s.add_argument('a'); s.add_argument('b'); s.add_argument('--saida', required=True)
-    s.add_argument('--texto'); s.add_argument('--ate', type=float, default=17.5); s.set_defaults(f=cmd_unir)
+    s.add_argument('--texto'); s.add_argument('--ate', type=float, default=17.5)
+    s.add_argument('--pos', choices=['baixo', 'topo'], default='baixo', help='posição do texto (padrão: baixo, onde o Muse deixa espaço livre)')
+    s.add_argument('--trilha', action='store_true', help='troca o áudio dos clipes pela trilha original do projeto (reel_audio.py)')
+    s.add_argument('--corte-b', dest='corte_b', type=float, default=0, help='segundos cortados do começo do clipe B (ex.: 2 para tirar o começo instável)')
+    s.set_defaults(f=cmd_unir)
     a = ap.parse_args()
     sys.exit(a.f(a) or 0)
 

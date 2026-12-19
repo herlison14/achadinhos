@@ -94,3 +94,8 @@ via ffmpeg, não gerados pela IA.
 - Anexar `binguinho_acenando.jpg` no Dreamina como **referência de personagem** quando o cenário muda (sala, praia, porta). Só usar como primeiro quadro se o clipe começar no mesmo fundo roxo. O clipe 2 sempre começa no último quadro do clipe 1.
 - Acessório só se não cobrir os olhos, o rosto nem o "b" do peito (gorro, chapéu, laço podem; óculos, máscara e fantasia não). `ideias_video.py validar` recusa ideia com essas palavras.
 - Conferir o resultado contra a referência antes de agendar: cor do amarelo, alças, "b", olhos abertos. Personagem diferente = gerar de novo, nunca publicar.
+
+
+## Muse (Meta) — ficha fixa e regras de fidelidade (19/12/2026)
+Texto oficial da ficha: `dados/muse/FICHA.txt`. Resumo: corpo em trapézio mais largo em cima; DUAS alças roxas largas e achatadas (nunca argolas finas nem ilhós); olhos grandes castanhos com brilho branco, SEM cílios; sobrancelhas finas e arqueadas; bochechas rosadas; sorriso aberto com língua rosa; "b" roxo minúsculo no peito; braços curtos e grossos com mãos de dedos e polegar; pernas curtas e grossas, pés arredondados; #FFC93B e #291258.
+Regras: (1) todo vídeo parte da imagem-mestra e da ficha; (2) clipe 2 parte do último quadro do clipe 1; (3) antes de unir, conferir alças, pernas, mãos, olhos e o b contra a ficha, e pedir o clipe de novo se mudou; (4) o Muse muda o desenho entre gerações separadas (visto em 19/12/2026), então não confiar na primeira impressão; (5) sem fala e sem texto gerado pela IA. Fluxo e rotina diária em `dados/muse/PROMPTS.md`.
