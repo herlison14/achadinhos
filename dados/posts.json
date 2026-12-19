@@ -8922,11 +8922,13 @@
    "postagens/2026-12-19-story-0ef7094d/01.jpg"
   ],
   "legenda": "Story: Garrafa térmica 1 L Termolar Magic Pump: R$ 61,64 (conferido em 18/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 261
+  "num": 261,
+  "ig_id": "18657678367049994",
+  "publicado_em": "2026-12-19 11:31"
  },
  {
   "id": "2026-12-19-story-d7b213e0",
