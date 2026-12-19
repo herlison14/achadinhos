@@ -9438,5 +9438,26 @@
    "postagens/2026-12-20-amigo-secreto-cea/07.jpg",
    "postagens/2026-12-20-amigo-secreto-cea/08.jpg"
   ]
+ },
+ {
+  "id": "2026-12-19-reel-natal",
+  "data": "2026-12-19",
+  "hora": "20:00",
+  "formato": "reel",
+  "loja": "misto",
+  "tema": "4 achadinhos de Natal",
+  "canal": "ig",
+  "produtos": [
+   "0ef7094d",
+   "0d89731a",
+   "3428bdb1",
+   "d7b213e0"
+  ],
+  "status": "planejado",
+  "num": 274,
+  "video": "postagens/2026-12-19-reel-natal/reel.mp4",
+  "objetivo": "descoberta",
+  "legenda": "4 achadinhos de Natal 🎄\n\n1. Garrafa térmica 1 L Termolar Magic Pump: R$ 61,64 (Magalu, conferido em 18/12/2026)\n2. Mouse Gamer Redragon Cobra, Chroma RGB, 12400 DPI, 8 Botões: R$ 69,99 (KaBuM!, conferido em 16/12/2026)\n3. Power Bank Universal Geonav, 10000 mAh, Preto: R$ 79,99 (KaBuM!, conferido em 15/12/2026)\n4. Escova secadora Britânia Compact 1300 W bivolt: R$ 109,90 (Magalu, conferido em 18/12/2026)\n\nO preço pode mudar: confirme na loja antes de comprar.\nTodas as ofertas, com preço e data, no site: link na bio 🔗\nGostou? Salva e manda pra quem está montando a ceia ou a árvore.\n\n🔗 Link na bio → produto Nº 274\nPublicidade: links de afiliado.\n\n#natal #presentesdenatal #ofertas #achadinhos #achadinhosdobinga",
+  "nota": "Reel de Natal com trilha sintetizada (tools/reel_natal.py). Ouvir o áudio antes de agendar: o Claude não escuta. Preços e datas valem só até 7 dias após a conferência."
  }
 ]

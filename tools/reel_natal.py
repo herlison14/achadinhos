@@ -3,7 +3,9 @@
 em código tools/video_lemo (parte MIT da biblioteca Lemo-Opuscar; ver tools/video_lemo/LICENCAS.md).
 
 O que faz, em ordem (mesmas regras do tools/reel_remotion.py):
-  1. escolhe 3 ou 4 ofertas REAIS do catálogo de Natal (dados/natal/ids.json + dados/itens.json): conferidas há no máximo 7 dias,
+  1. escolhe 3 ou 4 ofertas REAIS, de QUALQUER loja, entre as que estão sendo postadas nos próximos 7 dias (dados/posts.json:
+     carrossel, Story...; o que sai primeiro vem primeiro) e depois o catálogo de Natal (dados/natal/ids.json), com preço e data
+     de dados/itens.json (--fonte fila|natal|tudo; padrão tudo): conferidas há no máximo 7 dias,
      sem "a partir de", preço abaixo de R$ 1.000, foto local de pelo menos 400 px, no máximo 2 por loja, sem repetir produto de
      Reel dos últimos 14 dias, SEM Amazon por padrão (política de imagens da Amazon Associates ainda não conferida);
   2. reserva o Nº do produto (tools/numeros.py) ANTES de renderizar: ele aparece em cada card e no final do vídeo
@@ -15,7 +17,7 @@ O que faz, em ordem (mesmas regras do tools/reel_remotion.py):
 
 Nunca inventa preço: o preço e a data de cada item vêm de dados/itens.json. Sem 3 ofertas atuais e boas, não gera nada (código 1).
 
-Uso: python3 -I tools/reel_natal.py [--n 3|4] [--id AAAA-MM-DD-reel-natal] [--ids id1,id2,id3] [--incluir-amazon]
+Uso: python3 -I tools/reel_natal.py [--n 3|4] [--id AAAA-MM-DD-reel-natal] [--ids id1,id2,id3] [--fonte fila|natal|tudo] [--incluir-amazon]
                                     [--sem-registrar] [--teste [--saida ARQUIVO.mp4]]
   --teste: SÓ PARA ANÁLISE, NÃO POSTAR. Aceita preço velho e Amazon, não registra nada e grava em /tmp (ou em --saida).
   --sem-registrar: gera postagens/<id>/reel.mp4, mas não mexe em dados/posts.json (o Nº mostrado no vídeo é provisório).
@@ -50,7 +52,28 @@ def ids_de_natal():
     return list(d['ids'])
 
 
-def escolher(n, incluir_amazon, teste, ids_manuais):
+def ids_da_fila(hoje, dias=7):
+    """Produtos dos posts que vão ao ar nos próximos dias (carrossel, Story, etc.), do mais próximo ao mais distante.
+    O Reel acompanha o que o perfil está postando, de qualquer loja."""
+    fila = []
+    for p in NU.ler_posts():
+        if p.get('formato') == 'reel' or p.get('sem_preco') or not p.get('produtos'): continue
+        if p.get('status') not in ('agendado', 'planejado'): continue
+        try:
+            d = datetime.date.fromisoformat(p['data'])
+        except (KeyError, ValueError):
+            continue
+        if 0 <= (d - hoje).days <= dias:
+            fila.append((p['data'], p.get('hora', ''), p['produtos']))
+    fila.sort(key=lambda x: (x[0], x[1]))
+    ordem = []
+    for _, _, prods in fila:
+        for pid in prods:
+            if pid not in ordem: ordem.append(pid)
+    return ordem
+
+
+def escolher(n, incluir_amazon, teste, ids_manuais, fonte='tudo'):
     itens = {i['id']: i for i in json.load(open(os.path.join(RAIZ, 'dados', 'itens.json'), encoding='utf-8'))}
     hoje = datetime.date.today()
     usados = RR.recentes_em_reels(NU.ler_posts(), hoje)
@@ -74,20 +97,23 @@ def escolher(n, incluir_amazon, teste, ids_manuais):
         return esc, {}
 
     cand = []
-    for pid in ids_de_natal():
+    ordem = []
+    if fonte in ('tudo', 'fila'): ordem += ids_da_fila(hoje)
+    if fonte in ('tudo', 'natal'): ordem += [x for x in ids_de_natal() if x not in ordem]
+    for pid in ordem:
         i = itens.get(pid)
         if not i: continue
         m = ok(i)
         if m: motivos[m] = motivos.get(m, 0) + 1
         elif pid in usados: motivos['já saiu em Reel recente'] = motivos.get('já saiu em Reel recente', 0) + 1
         else: cand.append(i)
-    cand.sort(key=lambda i: (i['conferido'], RR.foto_local(i)[1]), reverse=True)
+    # a ordem já é a de postagem (o que sai primeiro vem primeiro); no catálogo de Natal, o mais recente antes
     esc, por_loja = [], {}
     for i in cand:
         if len(esc) == n: break
         if por_loja.get(i['loja'], 0) >= 2: continue      # variedade: no máximo 2 por loja...
         esc.append(i); por_loja[i['loja']] = por_loja.get(i['loja'], 0) + 1
-    for i in cand:                                          # ...mas o catálogo de Natal só tem Magalu e Amazon: completa o mínimo de 3
+    for i in cand:                                          # ...mas se faltar variedade, completa o mínimo de 3 com a mesma loja
         if len(esc) >= max(3, min(n, 3)): break
         if i not in esc: esc.append(i)
     return esc, motivos
@@ -106,7 +132,8 @@ def partir_nome(nome):
         txt, k = '', ini
         while k < len(pal) and len((txt + ' ' + pal[k]).strip()) <= limite:
             txt = (txt + ' ' + pal[k]).strip(); k += 1
-        while k > ini + 1 and pal[k - 1].lower() in LIGACOES:      # não deixa "de", "da", "com"… pendurados no fim
+        # não deixa "de", "da", "com"… nem um número solto ("1", "1,80") pendurados no fim: o número vai junto da unidade
+        while k > ini + 1 and k < len(pal) and (pal[k - 1].lower() in LIGACOES or re.fullmatch(r'[\d.,]+', pal[k - 1])):
             k -= 1; txt = ' '.join(pal[ini:k])
         return txt, k
 
@@ -115,7 +142,7 @@ def partir_nome(nome):
     if k >= len(pal): return cab, ''
     sub, k2 = pega(k, 18)                   # 18 + "…" = 19
     if not sub: sub, k2 = pal[k][:17], k + 1
-    if k2 < len(pal): sub += '…'
+    if k2 < len(pal): sub = sub.rstrip(' ,;:-–/') + '…'
     return cab, sub
 
 
@@ -186,6 +213,8 @@ def main():
     ap.add_argument('--n', type=int, default=4)
     ap.add_argument('--id', default=datetime.date.today().isoformat() + '-reel-natal')
     ap.add_argument('--ids', default='')
+    ap.add_argument('--fonte', choices=('tudo', 'fila', 'natal'), default='tudo',
+                    help='de onde vêm as ofertas: fila de posts dos próximos 7 dias, catálogo de Natal ou os dois (padrão)')
     ap.add_argument('--incluir-amazon', action='store_true')
     ap.add_argument('--sem-registrar', action='store_true')
     ap.add_argument('--teste', action='store_true')
@@ -193,7 +222,7 @@ def main():
     a = ap.parse_args()
     if a.n not in (3, 4): raise SystemExit('--n deve ser 3 ou 4')
 
-    esc, motivos = escolher(a.n, a.incluir_amazon, a.teste, [x for x in a.ids.split(',') if x])
+    esc, motivos = escolher(a.n, a.incluir_amazon, a.teste, [x for x in a.ids.split(',') if x], a.fonte)
     if len(esc) < 3:
         print('poucas ofertas de Natal boas e atuais (%d de 3 necessárias): nada gerado' % len(esc))
         for m, q in sorted(motivos.items(), key=lambda kv: -kv[1]): print('  %3d fora: %s' % (q, m))
