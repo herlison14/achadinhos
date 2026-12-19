@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Achados de Natal</title>
+<style>html,body{margin:0;background:#120830;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style></head>
+<body><canvas id="c"></canvas>
+<script type="module">
+import { clamp, lerp, seg, ss, eio, eo, ei, back, spring, mulberry, hash } from '/core/lib.js';
+const BASE = '/films/natal/';
+const W = 1080, H = 1920;
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+cv.width = innerWidth; cv.height = innerHeight;
+const S = cv.width / W;
+
+// ---------- palette (Achadinhos do Binga brand on the news-package structure) ----------
+const INK = '#1A0C3F', INK2 = '#251356', INK3 = '#33206F', ACC = '#FFC93C', ACC_L = '#FFDB74', ACC_D = '#E0A800';
+const LIL = '#B6A6F0', PAPER = '#FFF8E7', OLIVE = '#4A3A8A', ALARM = '#FF5A5F';
+const RED = '#D7263D', GRN = '#1F8A5B', GRN_L = '#3DDC97', WHITE = '#FFFFFF';
+
+// ---------- dados: lidos de data.json (escrito por tools/reel_natal.py; nunca digitados aqui) ----------
+const D = await (await fetch(BASE + 'data.json')).json();
+const PRODUCT_NO = D.num;
+const DATE = D.dateConf;           // texto da data de conferência, ex. "19/12/2026"
+const ITEMS = D.items;             // [{ id, head, sub, store, price, pix, date, file }]
+const ROWNAME = [];
+
+// ---------- timeline: the single source for picture and sound (120 BPM, beat 0 = 1.5 s) ----------
+const BEAT = .5, T0 = 2.5, IT = 2.5, END = T0 + IT * ITEMS.length;
+const SC = [{ n: 'sting', a: 0, b: T0 }];
+ITEMS.forEach((_, i) => SC.push({ n: 'it' + i, a: T0 + IT * i, b: T0 + IT * (i + 1), i }));
+const DUR = END + 3;
+SC.push({ n: 'end', a: END, b: DUR });
+const BUG = { x: 850, y: 205, s: .36 };
+// price tiles: start / settle times (local u), shared by the picture and the sound
+const tileSet = (price) => ['R$', ...price.split('')];
+const tSettle = k => 0.85 + k * .06, tStart = k => .35 + k * .06;
+
+// ---------- fonts and images ----------
+const FONTS = [['BC', 800, 'BarlowCondensed-ExtraBold.ttf'], ['BC', 700, 'BarlowCondensed-Bold.ttf'], ['BC', 600, 'BarlowCondensed-SemiBold.ttf'], ['PM', 500, 'IBMPlexMono-Medium.ttf']];
+const IMG = {};
+const loadImg = (k, f) => new Promise((res, rej) => { const im = new Image(); im.onload = () => { IMG[k] = im; res(); }; im.onerror = rej; im.src = BASE + 'assets/' + f; });
+await Promise.all([
+  ...FONTS.map(async ([n, w, f]) => { const ff = new FontFace(n, `url(${BASE}fonts/${f})`, { weight: String(w) }); await ff.load(); document.fonts.add(ff); }),
+  ...ITEMS.map(it => loadImg(it.id, it.file)), loadImg('marca', 'marca.webp'),
+]);
+await document.fonts.ready;
+
+// ---------- drawing helpers ----------
+let REG = [];
+function T(id, str, x, y, o = {}) {
+  ctx.save();
+  const size = o.size || 40;
+  ctx.font = `${o.w || 800} ${size}px ${o.fam || 'BC'}`;
+  ctx.letterSpacing = (o.ls || 0) + 'px'; ctx.textAlign = o.align || 'left'; ctx.fillStyle = o.color || PAPER;
+  ctx.globalAlpha *= (o.alpha ?? 1);
+  const wd = ctx.measureText(str).width;
+  if (o.alpha === undefined || o.alpha > 0) ctx.fillText(str, x, y);
+  // the box goes through the current transform (zoomed, rotated or moved elements report where they really are)
+  const m = ctx.getTransform(), lx0 = o.align === 'right' ? x - wd : o.align === 'center' ? x - wd / 2 : x, ly0 = y - size, ly1 = y + size * .25;
+  const pts = [[lx0, ly0], [lx0 + wd, ly0], [lx0, ly1], [lx0 + wd, ly1]].map(([px, py]) => [m.a * px + m.c * py + m.e, m.b * px + m.d * py + m.f]);
+  ctx.restore();
+  if (id && (o.alpha === undefined || o.alpha > 0)) REG.push({ id, text: str, x0: Math.min(...pts.map(q => q[0])), y0: Math.min(...pts.map(q => q[1])), x1: Math.max(...pts.map(q => q[0])), y1: Math.max(...pts.map(q => q[1])), ...(o.pass ? { pass: true } : {}) });
+  return wd;
+}
+const para = (cx, cy, w, h, sk) => { ctx.beginPath(); ctx.moveTo(cx - w / 2 + sk, cy - h / 2); ctx.lineTo(cx + w / 2 + sk, cy - h / 2); ctx.lineTo(cx + w / 2 - sk, cy + h / 2); ctx.lineTo(cx - w / 2 - sk, cy + h / 2); ctx.closePath(); };
+const rr = (x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
+
+function drawBG(t) {
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1F0F4D'); g.addColorStop(1, '#120830');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // soft light fins drifting slowly (deterministic in t)
+  ctx.save();
+  for (let k = 0; k < 4; k++) {
+    const x = ((k * 330 + t * 26 * (1 + k * .12)) % (W + 700)) - 350;
+    ctx.fillStyle = `rgba(182,166,240,${.03 + (k % 2) * .015})`;
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + 120 + k * 22, 0); ctx.lineTo(x - 520 + 120 + k * 22, H); ctx.lineTo(x - 520, H); ctx.closePath(); ctx.fill();
+  }
+  ctx.restore();
+  // twinkling stars
+  for (let k = 0; k < 26; k++) {
+    const sx = hash(k * 4.1) * W, sy = 260 + hash(k * 6.7) * 1300, tw = .5 + .5 * Math.sin(t * (1.6 + hash(k * 2.9) * 2.4) + k * 2.1);
+    ctx.save(); ctx.globalAlpha = .18 + .5 * tw; ctx.translate(sx, sy); ctx.fillStyle = k % 3 === 0 ? ACC_L : WHITE;
+    const r = 3 + hash(k * 8.3) * 5 * (.6 + tw * .6);
+    ctx.beginPath(); for (let q = 0; q < 8; q++) { const a = q * Math.PI / 4, rr2 = q % 2 ? r * .35 : r * 1.9; ctx.lineTo(Math.cos(a) * rr2, Math.sin(a) * rr2); } ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+  // snow: two depth layers, falling and swaying (all driven by t)
+  for (let k = 0; k < 90; k++) {
+    const far = k % 3 !== 0, sp = (far ? 55 : 120) + hash(k * 3.1) * (far ? 50 : 90), sz = (far ? 2.2 : 5) + hash(k * 5.3) * (far ? 2.4 : 4.5);
+    const y = ((hash(k * 2.3) * (H + 80) + t * sp) % (H + 80)) - 40, x = hash(k * 1.7) * W + Math.sin(t * (.5 + hash(k * 9.1)) + k) * (far ? 18 : 38);
+    ctx.fillStyle = `rgba(255,255,255,${far ? .38 : .72})`; ctx.beginPath(); ctx.arc(x, y, sz, 0, 7); ctx.fill();
+  }
+  garland(t);
+}
+// string of lights across the top: red / gold / green / white bulbs chasing on every beat
+function garland(t) {
+  const beat = Math.floor((t - T0) / BEAT), COLS = [RED, ACC, GRN_L, WHITE];
+  ctx.save();
+  let idx = 0;
+  for (let j = 0; j < 4; j++) {
+    const x0 = j * 270, cx = x0 + 135, x1 = x0 + 270, y0 = 12, cy = 150;
+    ctx.strokeStyle = '#0E3B2A'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(cx, cy, x1, y0); ctx.stroke();
+    ctx.strokeStyle = '#1B7A52'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(cx, cy, x1, y0); ctx.stroke();
+    for (let q = 1; q <= 7; q++, idx++) {
+      const u = q / 8, px = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * cx + u * u * x1, py = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * cy + u * u * y0 + 14;
+      const lit = ((beat + idx) % 3 + 3) % 3 === 0 ? 1 : .42, col = COLS[idx % 4];
+      const gl = ctx.createRadialGradient(px, py, 2, px, py, 40 * lit + 10); gl.addColorStop(0, col); gl.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.globalAlpha = .55 * lit; ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(px, py, 40 * lit + 10, 0, 7); ctx.fill();
+      ctx.globalAlpha = 1; ctx.fillStyle = '#1B1B1B'; ctx.fillRect(px - 4, py - 20, 8, 9);
+      ctx.fillStyle = col; ctx.globalAlpha = .55 + .45 * lit; ctx.beginPath(); ctx.ellipse(px, py, 9, 13, 0, 0, 7); ctx.fill();
+      ctx.globalAlpha = .7 * lit; ctx.fillStyle = WHITE; ctx.beginPath(); ctx.arc(px - 3, py - 4, 3, 0, 7); ctx.fill(); ctx.globalAlpha = 1;
+    }
+  }
+  ctx.restore();
+}
+
+// Santa hat on the brand badge (badge coordinates, centre 0,0, size 170)
+function santaHat() {
+  ctx.save(); ctx.translate(-4, -80); ctx.rotate(-.2);
+  ctx.beginPath(); ctx.moveTo(-72, 4); ctx.bezierCurveTo(-70, -64, -6, -108, 52, -92); ctx.bezierCurveTo(88, -84, 112, -62, 118, -34); ctx.lineTo(70, 2); ctx.closePath();
+  ctx.fillStyle = RED; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = '#9C1428'; ctx.stroke();
+  ctx.fillStyle = WHITE; ctx.shadowColor = 'rgba(0,0,0,.25)'; ctx.shadowBlur = 8; rr(-84, -8, 160, 38, 19); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.beginPath(); ctx.arc(120, -30, 21, 0, 7); ctx.fill();
+  ctx.restore();
+}
+
+// brand plate: the sting, the bug and the end card are the same object
+function plate(cx, cy, sc, o = {}) {
+  const w = 860, h = 250, sk = 40, lt = o.letters ?? 99;   // lt = how many letters have dropped
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(sc, sc); if (o.rot) ctx.rotate(o.rot);
+  ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 34; ctx.shadowOffsetY = 12;
+  const g = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2); g.addColorStop(0, ACC_L); g.addColorStop(.55, ACC); g.addColorStop(1, ACC_D);
+  para(0, 0, w, h, sk); ctx.fillStyle = g; ctx.fill(); ctx.shadowColor = 'transparent';
+  // ink and lilac bars on the left edge
+  ctx.fillStyle = INK; para(-w / 2 + 14, 0, 22, h, sk); ctx.fill();
+  ctx.fillStyle = RED; para(-w / 2 + 44, 0, 8, h, sk); ctx.fill();
+  // logo badge
+  ctx.save(); ctx.translate(-w / 2 + 160, 0); const bs = o.badge ?? 1; ctx.scale(bs, bs);
+  rr(-85, -85, 170, 170, 26); ctx.save(); ctx.clip(); ctx.drawImage(IMG.marca, -85, -85, 170, 170); ctx.restore();
+  ctx.lineWidth = 6; ctx.strokeStyle = INK; rr(-85, -85, 170, 170, 26); ctx.stroke(); if (!o.nohat) santaHat(); ctx.restore();
+  // name, letter by letter
+  const L1 = 'ACHADINHOS', L2 = 'DO BINGA';
+  ctx.font = '800 108px BC'; ctx.letterSpacing = '2px'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = INK;
+  let x = -w / 2 + 270;
+  for (let i = 0; i < L1.length; i++) {
+    const p = clamp(lt - i, 0, 1), cw = ctx.measureText(L1[i]).width;
+    if (p > 0) { ctx.save(); ctx.globalAlpha = Math.min(1, p * 2); ctx.fillText(L1[i], x, 6 - (1 - eo(p)) * 70); ctx.restore(); }
+    x += cw;
+  }
+  ctx.font = '700 70px BC'; ctx.letterSpacing = '10px';
+  const p2 = clamp(lt - L1.length * .6, 0, 1); if (p2 > 0) { ctx.save(); ctx.globalAlpha = p2; ctx.fillText(L2, -w / 2 + 272, 84 + (1 - eo(p2)) * 24); ctx.restore(); }
+  if (o.glint != null) {   // diagonal glint across the plate
+    ctx.save(); para(0, 0, w, h, sk); ctx.clip();
+    const gx = lerp(-w * .7, w * .7, o.glint); ctx.fillStyle = 'rgba(255,255,255,.55)';
+    ctx.beginPath(); ctx.moveTo(gx, -h); ctx.lineTo(gx + 70, -h); ctx.lineTo(gx - 40, h); ctx.lineTo(gx - 110, h); ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+  ctx.restore();
+  if (o.reg) REG.push({ id: o.reg, text: 'ACHADINHOS DO BINGA', x0: (cx - 330 * sc) * S, y0: (cy - 60 * sc) * S, x1: (cx + 330 * sc) * S, y1: (cy + 90 * sc) * S, pass: true });
+}
+
+// vertical band wipe: accent 84 + ink 5 + lilac 14, slanted
+function band(bx) {
+  const sk = 120;
+  const poly = (x0, w) => { ctx.beginPath(); ctx.moveTo(x0 + sk, 0); ctx.lineTo(x0 + w + sk, 0); ctx.lineTo(x0 + w - sk, H); ctx.lineTo(x0 - sk, H); ctx.closePath(); };
+  ctx.fillStyle = ACC; poly(bx - 42, 84); ctx.fill();
+  ctx.fillStyle = INK; poly(bx + 42, 5); ctx.fill();
+  ctx.fillStyle = RED; poly(bx + 47, 14); ctx.fill();
+}
+
+const clip = (x0, x1, fn) => { ctx.save(); ctx.beginPath(); ctx.rect(x0, 0, x1 - x0, H); ctx.clip(); fn(); ctx.restore(); };
+// slanted edge of the band at a given y: the clip is a plain rectangle at bx (the slant lives in the band graphic only)
+
+// ---------- split-flap ----------
+function flapHalf(ch, x, y, w, h, top, sy) {
+  if (sy <= 0.001) return;
+  ctx.save(); ctx.beginPath(); ctx.rect(x, top ? y : y + h / 2, w, h / 2); ctx.clip();
+  const cy = top ? y + h / 2 : y + h / 2; ctx.translate(0, cy); ctx.scale(1, sy); ctx.translate(0, -cy);
+  const g = ctx.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, INK3); g.addColorStop(.5, '#2A1861'); g.addColorStop(.5, '#241356'); g.addColorStop(1, INK2);
+  rr(x, y, w, h, 14); ctx.fillStyle = g; ctx.fill();
+  ctx.font = ch.length > 1 ? '800 84px BC' : '800 150px BC'; ctx.textAlign = 'center'; ctx.fillStyle = ch === 'R$' ? ACC : PAPER; ctx.fillText(ch, x + w / 2, y + h / 2 + (ch.length > 1 ? 30 : 52));
+  ctx.restore();
+}
+function tile(k, ch, x, y, w, h, u) {
+  const isNum = /\d/.test(ch), s = tStart(k), e = tSettle(k), P = .05;
+  let cur = ch, prev = ch, p = 1;
+  if (isNum && u < e) {
+    if (u < s) { cur = prev = '0'; p = 1; }
+    else {
+      const n = Math.floor((u - s) / P), seed = Math.floor(hash(k * 7.3) * 10);
+      cur = String((seed + n + 1) % 10); prev = String((seed + n) % 10); p = ((u - s) / P) - n;
+    }
+  } else if (isNum && u >= e && u < e + P) { prev = String((Math.floor(hash(k * 7.3) * 10) + 9) % 10); cur = ch; p = (u - e) / P; }
+  // static halves
+  flapHalf(cur, x, y, w, h, true, 1);
+  flapHalf(prev, x, y, w, h, false, 1);
+  if (p < 1) {
+    if (p < .5) flapHalf(prev, x, y, w, h, true, 1 - p * 2);
+    else flapHalf(cur, x, y, w, h, false, (p - .5) * 2);
+  }
+  ctx.fillStyle = 'rgba(0,0,0,.5)'; ctx.fillRect(x + 4, y + h / 2 - 1.5, w - 8, 3);
+}
+
+// ---------- scenes ----------
+const ev = (a, b) => seg(a, 0, 1) * 0 + 0;   // (unused placeholder to keep helper names short)
+
+function sting(t) {
+  drawBG(t);
+  // slashes
+  for (const [st, dx] of [[.04, 0], [.10, 90]]) {
+    const p = seg(t, st, st + .14), q = seg(t, st + .14, st + .3);
+    if (p > 0 && q < 1) { ctx.save(); ctx.fillStyle = ACC; ctx.beginPath(); const x0 = lerp(-200, W + 200, p) - dx, x1 = lerp(-200, W + 200, q) - dx;
+      ctx.moveTo(x0 + 120, 560); ctx.lineTo(x1 + 120, 560); ctx.lineTo(x1 - 120, 840); ctx.lineTo(x0 - 120, 840); ctx.closePath(); ctx.globalAlpha = .9; ctx.fill(); ctx.restore(); }
+  }
+  // plate: slam, hold, fly to the bug
+  const slam = seg(t, .16, .42), fly = eio(seg(t, 2.1, 2.5));
+  let sc = lerp(1.9, 1, back(slam, 2.2)); if (t < .16) sc = 0;
+  const shake = t > .16 && t < .6 ? Math.sin(t * 90) * 10 * (1 - seg(t, .16, .6)) : 0;
+  const cx = lerp(540 + shake, BUG.x, fly), cy = lerp(720 + shake * .6, BUG.y, fly), s2 = sc * lerp(1, BUG.s, fly);
+  // impact ring
+  const rp = seg(t, .2, .62);
+  if (rp > 0 && rp < 1) { ctx.save(); ctx.globalAlpha = (1 - rp) * .8; ctx.strokeStyle = ACC; ctx.lineWidth = 10 * (1 - rp) + 2; ctx.beginPath(); ctx.ellipse(540, 720, 120 + 520 * eo(rp), 60 + 260 * eo(rp), 0, 0, Math.PI * 2); ctx.stroke(); ctx.restore(); }
+  if (t >= .16) plate(cx, cy, s2, { letters: (t - .40) / .04, badge: spring(seg(t, .3, .9), 8, .4), glint: seg(t, .95, 1.2) > 0 && seg(t, .95, 1.2) < 1 ? seg(t, .95, 1.2) : null, reg: 'plate.sting' });
+  const hp = eo(seg(t, .4, .7)); if (hp > 0) { ctx.save(); ctx.globalAlpha = hp; ctx.translate(0, (1 - hp) * 30); T('sting.h', 'NATAL', 540, 1040, { size: 250, color: ACC, align: 'center', ls: 10 }); ctx.restore(); }
+}
+
+function rundownRows(t0, base, o = {}) {
+  // rows 1000 x 128; local time tl; ticks[i] = time each row gets ticked (recap)
+  for (let i = 0; i < 5; i++) {
+    const ti = o.ticks ? 0 : i * .25, p = o.ticks ? 1 : back(seg(o.tl, ti, ti + .22), 1.7);
+    if (p <= 0) continue;
+    const y = base + i * 152;
+    ctx.save(); ctx.translate(540, y + 64); ctx.scale(1, Math.max(.001, p)); ctx.translate(-540, -(y + 64));
+    rr(40, y, 1000, 128, 16); ctx.fillStyle = INK2; ctx.fill();
+    ctx.fillStyle = i % 2 ? GRN : RED; rr(40, y, 128, 128, 16); ctx.fill();
+    T(o.pre + 'n' + i, String(i + 1), 104, y + 100, { size: 100, color: PAPER, align: 'center', pass: o.pass });
+    T(o.pre + 'r' + i, ROWNAME[i], 196, y + 82, { size: 62, w: 800, color: PAPER, pass: o.pass });
+    T(o.pre + 'p' + i, 'R$ ' + ITEMS[i].price, 930, y + 82, { size: 56, w: 700, color: ACC, align: 'right', pass: o.pass });
+    ctx.restore();
+    if (o.ticks) {   // tick, a pop and a glint
+      const tp = seg(o.tl, o.ticks[i], o.ticks[i] + .18);
+      if (tp > 0) {
+        ctx.save(); ctx.translate(1040 - 36, y + 64); const k = back(tp, 2.2);
+        ctx.fillStyle = ACC; ctx.beginPath(); ctx.arc(-6, 0, 38 * k, 0, 7); ctx.fill();
+        ctx.strokeStyle = INK; ctx.lineWidth = 10 * k; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.beginPath(); ctx.moveTo(-24, 2); ctx.lineTo(-10, 18); ctx.lineTo(14, -16); ctx.stroke();
+        ctx.restore();
+      }
+    }
+  }
+}
+
+function rundown(t) {
+  const tl = t - 1.5; drawBG(t);
+  T('rund.eye', 'NATAL 2026 · CONFERIDOS EM ' + DATE, 60, 330, { size: 30, w: 500, fam: 'PM', color: LIL, ls: 2 });
+  const p = eo(seg(tl, 0, .35));
+  ctx.save(); ctx.globalAlpha = p; ctx.translate(0, (1 - p) * 40);
+  T('rund.h1', '5 PRESENTES', 56, 500, { size: 168, color: PAPER });
+  ctx.fillStyle = RED; ctx.fillRect(60, 530, 280, 12);
+  T('rund.upto', 'ATÉ R$ 110', 60, 588, { size: 52, w: 700, color: ACC, ls: 3 });
+  ctx.restore();
+  rundownRows(tl, 600, { tl, pre: 'rd.', pass: false });
+}
+
+function itemScene(i, t) {
+  const sc = SC.find(s => s.i === i), u = Math.max(0, t - sc.a), it = ITEMS[i]; drawBG(t);
+  const pin = eo(seg(u, 0, .35));
+  // eyebrow (source + date) and progress dots
+  T('it' + i + '.eye', `NATAL ${i + 1}/${ITEMS.length}`, 60, 330, { size: 30, w: 500, fam: 'PM', color: LIL, ls: 2 });
+  for (let k = 0; k < ITEMS.length; k++) { ctx.fillStyle = k < i ? ACC : k === i ? ACC : 'rgba(182,166,240,.3)'; const r = k === i ? 11 + 3 * Math.sin(u * 9) * (u > 2.5 ? 1 : 0) : 8; ctx.beginPath(); ctx.arc(996 - (ITEMS.length - 1 - k) * 44, 318, r, 0, 7); ctx.fill(); }
+  // photo card
+  ctx.save(); ctx.globalAlpha = pin; ctx.translate(0, (1 - pin) * 70);
+  rr(90, 360, 900, 650, 22); ctx.fillStyle = INK2; ctx.fill();
+  ctx.save(); rr(90, 360, 900, 650, 22); ctx.clip(); ctx.fillStyle = WHITE; ctx.fillRect(90, 360, 900, 12); ctx.fillStyle = RED; for (let x = 60; x < 1000; x += 48) { ctx.beginPath(); ctx.moveTo(x, 360); ctx.lineTo(x + 24, 360); ctx.lineTo(x + 12, 372); ctx.lineTo(x - 12, 372); ctx.closePath(); ctx.fill(); } ctx.restore();
+  rr(130, 400, 820, 570, 14); ctx.fillStyle = '#FFFFFF'; ctx.fill();
+  const im = IMG[it.id], push = 1 + .06 * seg(u, 0, IT), fit = Math.min(2.3, 520 / im.height, 760 / im.width) * push;
+  ctx.save(); rr(130, 400, 820, 570, 14); ctx.clip();
+  ctx.imageSmoothingQuality = 'high'; ctx.drawImage(im, 540 - im.width * fit / 2, 685 - im.height * fit / 2, im.width * fit, im.height * fit);
+  const gp = seg(u, 1.7, 2.3);   // light sweep over the photo
+  if (gp > 0 && gp < 1) { const gx = lerp(60, 1040, gp); ctx.fillStyle = 'rgba(255,201,60,.30)'; ctx.beginPath(); ctx.moveTo(gx, 400); ctx.lineTo(gx + 90, 400); ctx.lineTo(gx - 50, 970); ctx.lineTo(gx - 140, 970); ctx.closePath(); ctx.fill(); }
+  ctx.restore(); ctx.restore();
+  // split-flap price board
+  const chars = tileSet(it.price), wd = c => c === 'R$' ? 132 : c === ',' ? 52 : 104, gap = 10;
+  let tot = chars.reduce((a, c) => a + wd(c), 0) + gap * (chars.length - 1), x = (W - tot) / 2;
+  const bp = eo(seg(u, .1, .45)); ctx.save(); ctx.globalAlpha = bp;
+  REG.push({ id: 'it' + i + '.price', text: 'R$ ' + it.price, x0: x * S, y0: 1048 * S, x1: (x + tot) * S, y1: 1216 * S });
+  chars.forEach((c, k) => { const w = wd(c); if (c === ',') { ctx.font = '800 150px BC'; ctx.textAlign = 'center'; ctx.fillStyle = ACC; ctx.fillText(',', x + w / 2, 1048 + 150); } else tile(k, c, x, 1048, w, 168, u); x += w + gap; });
+  ctx.restore();
+  // stamp: PREÇO CONFERIDO
+  const sp = seg(u, 1.0, 1.16);
+  if (sp > 0) {
+    const k = lerp(1.9, 1, eo(sp));
+    ctx.save(); ctx.translate(790, 968); ctx.rotate(-8 * Math.PI / 180); ctx.scale(k, k); ctx.globalAlpha = Math.min(1, sp * 2.5);
+    rr(-190, -58, 380, 116, 10); ctx.fillStyle = INK; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = ACC; ctx.stroke(); ctx.strokeStyle = ACC; ctx.lineWidth = 2; rr(-180, -48, 360, 96, 6); ctx.stroke();
+    T('it' + i + '.stamp', 'PREÇO CONFERIDO', 0, 8, { size: 56, color: ACC, align: 'center', pass: true });
+    T('it' + i + '.stampd', it.date, 0, 38, { size: 24, w: 500, fam: 'PM', color: PAPER, align: 'center', pass: true, ls: 3 });
+    ctx.restore();
+    const rp = seg(u, 1.0, 1.4); if (rp < 1) { ctx.save(); ctx.globalAlpha = (1 - rp) * .7; ctx.strokeStyle = ACC; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(790, 985, 200 * (.6 + rp * 1.6), 70 * (.6 + rp * 1.6), -.14, 0, 7); ctx.stroke(); ctx.restore(); }
+  }
+  // NO PIX chip
+  const cp = seg(u, .45, .65);   // chip "NO PIX": entra logo após o Nº, para ficar tempo suficiente na tela
+  if (it.pix && cp > 0) { const k = back(cp, 2); ctx.save(); ctx.translate(880, 440); ctx.scale(k, k); rr(-80, -32, 160, 64, 32); ctx.fillStyle = GRN; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = PAPER; ctx.stroke(); T('it' + i + '.pix', 'NO PIX', 0, 15, { size: 44, color: PAPER, align: 'center' }); ctx.restore(); }
+  // product number chip (rule: every product post shows its Nº)
+  { const np = back(seg(u, .3, .5), 2); ctx.save(); ctx.translate(222, 440); ctx.scale(np, np); rr(-92, -32, 184, 64, 32); ctx.fillStyle = INK; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = ACC; ctx.stroke(); T('it' + i + '.no', 'Nº ' + PRODUCT_NO, 0, 14, { size: 44, color: ACC, align: 'center' }); ctx.restore(); }
+  // strap (tab = store, headline, sub) + source line
+  const sin = eo(seg(u, 0, .3)), tflash = seg(u, .5, .62);
+  ctx.save(); ctx.globalAlpha = sin; ctx.translate((1 - sin) * -60, 0);
+  ctx.fillStyle = tflash > 0 && tflash < 1 ? '#FFFFFF' : ACC; rr(60, 1290, 56 + it.store.length * 22 + 40, 58, 8); ctx.fill();
+  T('it' + i + '.store', it.store, 80, 1334, { size: 42, color: INK, ls: 2 });
+  rr(60, 1348, 960, 168, 6); ctx.fillStyle = PAPER; ctx.fill();
+  ctx.fillStyle = INK; ctx.fillRect(920, 1348, 100, 168); ctx.fillStyle = ACC; ctx.fillRect(920, 1348, 10, 168);
+  T('it' + i + '.head', it.head, 90, 1428, { size: 84, color: INK });
+  T('it' + i + '.sub', it.sub, 92, 1488, { size: 46, w: 600, color: OLIVE, ls: 1 });
+  ctx.restore();
+  T('it' + i + '.src', 'FONTE: ' + it.store, 1020, 1560, { size: 24, w: 500, fam: 'PM', color: LIL, align: 'right', ls: 1 });
+}
+
+function recap(t) {
+  const tl = t - 22.5; drawBG(t);
+  T('rc.eye', 'NATAL 2026 · CONFERIDOS EM ' + DATE, 60, 330, { size: 30, w: 500, fam: 'PM', color: LIL, ls: 2, pass: true });
+  T('rc.h1', '5 PRESENTES', 56, 500, { size: 168, color: PAPER, pass: true }); ctx.fillStyle = RED; ctx.fillRect(60, 530, 280, 12);
+  T('rc.upto', 'ATÉ R$ 110', 60, 588, { size: 52, w: 700, color: ACC, ls: 3, pass: true });
+  rundownRows(tl, 600, { tl, pre: 'rc.', ticks: [.3, .55, .8, 1.05, 1.3], pass: true });
+}
+
+function endCard(t) {
+  const tl = t - END; drawBG(t);
+  const fly = eio(seg(tl, 0, .5));
+  plate(lerp(BUG.x, 540, fly), lerp(BUG.y, 470, fly), lerp(BUG.s, .95, fly), { glint: seg(tl, .55, .9) > 0 && seg(tl, .55, .9) < 1 ? seg(tl, .55, .9) : null, reg: 'plate.end' });
+  const p1 = eo(seg(tl, .15, .5));
+  ctx.save(); ctx.globalAlpha = eo(seg(tl, .1, .45)); T('end.xmas', 'FELIZ NATAL', 540, 650, { size: 64, w: 700, color: PAPER, align: 'center', ls: 10 }); ctx.restore();
+  ctx.save(); ctx.globalAlpha = p1; ctx.translate(0, (1 - p1) * 40);
+  T('end.l1', 'PROCURE O PRODUTO', 540, 790, { size: 84, w: 700, color: PAPER, align: 'center', ls: 3 });
+  ctx.restore();
+  const p2 = back(seg(tl, .3, .7), 1.8);
+  ctx.save(); ctx.translate(540, 1010); ctx.scale(p2, p2);
+  T('end.no', 'Nº ' + PRODUCT_NO, 0, 90, { size: 330, color: ACC, align: 'center' });
+  ctx.restore();
+  // CTA: coral tab with an arrow that points to the bio
+  const p3 = back(seg(tl, .8, 1.15), 1.8);
+  ctx.save(); ctx.translate(540, 1280); ctx.scale(p3, p3);
+  rr(-400, -62, 800, 124, 14); ctx.fillStyle = ALARM; ctx.fill();
+  T('end.cta', 'ACESSE O LINK NA BIO', 0, 24, { size: 84, color: PAPER, align: 'center', ls: 2 });
+  ctx.restore();
+  // bouncing arrow (up, toward the bio)
+  const bounce = Math.abs(Math.sin(Math.max(0, tl - 1.2) * Math.PI / (BEAT * 2))) * 26, ap = seg(tl, 1.2, 1.4);
+  if (ap > 0) { ctx.save(); ctx.globalAlpha = ap; ctx.translate(540, 1420 - bounce); ctx.fillStyle = ACC; ctx.beginPath(); ctx.moveTo(0, -46); ctx.lineTo(56, 18); ctx.lineTo(20, 18); ctx.lineTo(20, 50); ctx.lineTo(-20, 50); ctx.lineTo(-20, 18); ctx.lineTo(-56, 18); ctx.closePath(); ctx.fill(); ctx.restore(); }
+  T('end.pub', 'PUBLI · PREÇOS PODEM MUDAR', 540, 1560, { size: 32, w: 500, fam: 'PM', color: LIL, align: 'center', ls: 2 });
+}
+
+// ---------- compositing ----------
+const DRAW = { sting, end: endCard };
+function drawScene(sc, t) { if (sc.n.startsWith('it')) itemScene(sc.i, t); else DRAW[sc.n](t); }
+function render(t) {
+  REG = [];
+  ctx.setTransform(S, 0, 0, S, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  let k = SC.findIndex(s => t >= s.a && t < s.b); if (k < 0) k = SC.length - 1;
+  // is a band wipe running? centre at the start of each scene, ±.15 s
+  const nxt = SC[k + 1], prv = SC[k - 1];
+  let wipeP = 0, newSc = null, oldSc = null;
+  if (nxt && t > nxt.a - .15) { wipeP = seg(t, nxt.a - .15, nxt.a + .15); oldSc = SC[k]; newSc = nxt; }
+  else if (prv && t < SC[k].a + .15) { wipeP = seg(t, SC[k].a - .15, SC[k].a + .15); oldSc = prv; newSc = SC[k]; }
+  if (wipeP > 0 && wipeP < 1) {
+    const bx = lerp(-200, W + 200, wipeP);
+    clip(0, bx, () => drawScene(newSc, Math.max(t, newSc.a)));
+    clip(bx, W, () => drawScene(oldSc, Math.min(t, oldSc.b - .001)));
+    band(bx);
+  } else drawScene(wipeP >= 1 && newSc ? newSc : SC[k], t);
+  // channel bug, from the end of the sting until the end card takes over
+  if (t >= T0 && t < END - .15) plate(BUG.x, BUG.y, BUG.s, { reg: 'bug' });
+}
+window.DUR = DUR;
+window.render = render;
+window.TEXTS = (t) => { render(t); return REG; };
+
+// ---------- sound events (same timeline) ----------
+const EV = [{ t: .04, type: 'slash' }, { t: .10, type: 'slash' }, { t: .16, type: 'slam' }];
+for (let i = 0; i < 10; i++) EV.push({ t: .40 + i * .04, type: 'letter', k: i });
+EV.push({ t: .95, type: 'glint' }, { t: 2.1, type: 'fly' });
+SC.slice(1).forEach(s => EV.push({ t: s.a - .15, type: 'wipe', to: s.n }));
+ITEMS.forEach((it, i) => {
+  const a = SC[1 + i].a;
+  EV.push({ t: a + .5, type: 'tab' });
+  tileSet(it.price).forEach((c, k) => { if (/\d/.test(c)) EV.push({ t: a + tSettle(k), type: 'flap', k }); });
+  EV.push({ t: a + 1.0, type: 'stamp' });
+  EV.push({ t: a + 1.7, type: 'glint' });
+});
+EV.push({ t: END - .5, type: 'silence', dur: .5 }, { t: END, type: 'endhit' }, { t: END + .3, type: 'row', k: 4 }, { t: END + .8, type: 'cta' });
+for (let k = 0; k < 2; k++) EV.push({ t: END + 1.2 + k * 1.0, type: 'bounce' });
+window.EV = EV;
+window.READY = true;
+</script></body></html>

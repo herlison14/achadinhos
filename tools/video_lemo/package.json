@@ -1,0 +1,9 @@
+{
+  "name": "video-lemo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gerador de vídeo em código (Lemo-Opuscar, MIT) usado pelo tools/reel_natal.py",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright-core": "^1.63.0" }
+}

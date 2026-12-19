@@ -1,0 +1,5 @@
+node_modules/
+out/
+films/*/events.json
+films/*/data.json
+films/natal/assets/item_*
