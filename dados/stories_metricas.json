@@ -4040,26 +4040,50 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-19 10:38",
-   "horas_no_ar": 16.1,
-   "views": 31,
-   "reach": 28,
+   "lido_em": "2026-12-19 14:56",
+   "horas_no_ar": 20.4,
+   "views": 38,
+   "reach": 31,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 2,
    "navegacao": {
-    "tap_back": 1,
-    "swipe_forward": 3,
+    "tap_forward": 22,
     "tap_exit": 5,
-    "tap_forward": 20
+    "swipe_forward": 6,
+    "tap_back": 3
+   }
+  },
+  "2026-12-19-story-0ef7094d": {
+   "publicado_em": "2026-12-19 11:31",
+   "hora": "11:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "0ef7094d"
+   ],
+   "tema": "Story: Garrafa térmica 1 L Termolar Magic Pump",
+   "lido_em": "2026-12-19 14:56",
+   "horas_no_ar": 3.4,
+   "views": 13,
+   "reach": 12,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "swipe_forward": 2,
+    "tap_forward": 9,
+    "tap_back": 2
    }
   }
  },
- "atualizado": "2026-12-19 10:38",
+ "atualizado": "2026-12-19 14:56",
  "resumo": {
-  "stories_com_leitura_final": 138,
+  "stories_com_leitura_final": 139,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4383,13 +4407,13 @@
    },
    {
     "nome": "2026-12-18",
-    "stories": 1,
-    "views_medio": 37.0,
-    "alcance_medio": 34.0,
-    "views_total": 37,
+    "stories": 2,
+    "views_medio": 37.5,
+    "alcance_medio": 32.5,
+    "views_total": 75,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 5.4
+    "saidas_pct": 9.3
    }
   ],
   "por_hora": [
@@ -4475,13 +4499,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 24,
-    "views_medio": 17.9,
-    "alcance_medio": 15.3,
-    "views_total": 412,
+    "stories": 25,
+    "views_medio": 18.8,
+    "alcance_medio": 15.9,
+    "views_total": 450,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.4
+    "saidas_pct": 10.7
    },
    {
     "nome": "20:15",
@@ -4517,13 +4541,13 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 9,
-    "views_medio": 32.3,
-    "alcance_medio": 22.8,
-    "views_total": 291,
+    "stories": 10,
+    "views_medio": 32.9,
+    "alcance_medio": 23.6,
+    "views_total": 329,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 7.2
+    "saidas_pct": 8.1
    },
    {
     "nome": "CASA",
@@ -4588,6 +4612,16 @@
     "saidas_pct": 7.6
    },
    {
+    "nome": "sem_preco",
+    "stories": 7,
+    "views_medio": 17.4,
+    "alcance_medio": 15.4,
+    "views_total": 122,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 9.5
+   },
+   {
     "nome": "oferta",
     "stories": 129,
     "views_medio": 15.2,
@@ -4596,16 +4630,6 @@
     "respostas": 0,
     "visitas_perfil": 6,
     "saidas_pct": 10.4
-   },
-   {
-    "nome": "sem_preco",
-    "stories": 6,
-    "views_medio": 14.0,
-    "alcance_medio": 12.8,
-    "views_total": 84,
-    "respostas": 0,
-    "visitas_perfil": 0,
-    "saidas_pct": 4.0
    }
   ],
   "menos_de_5": 3
