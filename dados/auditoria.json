@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-18 18:52",
+ "gerado": "2026-12-18 23:52",
  "contagem": {
   "INFO": 3,
   "ALTO": 1,
-  "MEDIO": 13
+  "MEDIO": 12
  },
  "achados": [
   {
@@ -15,7 +15,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "428 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "427 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -70,12 +70,6 @@
    "nivel": "MEDIO",
    "area": "preços",
    "texto": "nenhum item da loja hope conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja havaianas conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
