@@ -8993,11 +8993,13 @@
    "postagens/2026-12-20-story-4dcaa306/01.jpg"
   ],
   "legenda": "Story: Jogo de potes de vidro hermético Brinox Ekko, 7 peças: R$ 85,26 (conferido em 19/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 264
+  "num": 264,
+  "ig_id": "18667469467014701",
+  "publicado_em": "2026-12-20 18:31"
  },
  {
   "id": "2026-12-21-natal-presente-ultima-hora",
