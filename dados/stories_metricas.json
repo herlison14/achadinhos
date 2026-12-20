@@ -4065,20 +4065,20 @@
     "0ef7094d"
    ],
    "tema": "Story: Garrafa térmica 1 L Termolar Magic Pump",
-   "lido_em": "2026-12-20 02:42",
-   "horas_no_ar": 15.2,
-   "views": 30,
-   "reach": 24,
+   "lido_em": "2026-12-20 08:13",
+   "horas_no_ar": 20.7,
+   "views": 34,
+   "reach": 28,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 1,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 3,
+    "swipe_forward": 4,
+    "tap_forward": 23,
     "tap_back": 2,
-    "tap_forward": 19,
-    "swipe_forward": 4
+    "tap_exit": 3
    }
   },
   "2026-12-19-story-d7b213e0": {
@@ -4090,25 +4090,25 @@
     "d7b213e0"
    ],
    "tema": "Story: Escova secadora Britânia Compact 1300 W bivolt",
-   "lido_em": "2026-12-20 02:42",
-   "horas_no_ar": 8.2,
-   "views": 16,
-   "reach": 16,
+   "lido_em": "2026-12-20 08:13",
+   "horas_no_ar": 13.7,
+   "views": 22,
+   "reach": 21,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 2,
-    "tap_forward": 12,
-    "swipe_forward": 1
+    "swipe_forward": 1,
+    "tap_forward": 17,
+    "tap_exit": 2
    }
   }
  },
- "atualizado": "2026-12-20 02:42",
+ "atualizado": "2026-12-20 08:13",
  "resumo": {
-  "stories_com_leitura_final": 139,
+  "stories_com_leitura_final": 140,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4439,6 +4439,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.3
+   },
+   {
+    "nome": "2026-12-19",
+    "stories": 1,
+    "views_medio": 34.0,
+    "alcance_medio": 28.0,
+    "views_total": 34,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 8.8
    }
   ],
   "por_hora": [
@@ -4484,13 +4494,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 26,
-    "views_medio": 15.7,
-    "alcance_medio": 13.2,
-    "views_total": 408,
+    "stories": 27,
+    "views_medio": 16.4,
+    "alcance_medio": 13.7,
+    "views_total": 442,
     "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 10.1
+    "visitas_perfil": 2,
+    "saidas_pct": 10.0
    },
    {
     "nome": "13:15",
@@ -4575,6 +4585,16 @@
     "saidas_pct": 8.1
    },
    {
+    "nome": "COZINHA",
+    "stories": 20,
+    "views_medio": 20.0,
+    "alcance_medio": 15.4,
+    "views_total": 400,
+    "respostas": 0,
+    "visitas_perfil": 2,
+    "saidas_pct": 10.9
+   },
+   {
     "nome": "CASA",
     "stories": 14,
     "views_medio": 19.4,
@@ -4583,16 +4603,6 @@
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.2
-   },
-   {
-    "nome": "COZINHA",
-    "stories": 19,
-    "views_medio": 19.3,
-    "alcance_medio": 14.7,
-    "views_total": 366,
-    "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 11.2
    },
    {
     "nome": "BELEZA",
@@ -4648,13 +4658,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 129,
-    "views_medio": 15.2,
-    "alcance_medio": 12.0,
-    "views_total": 1900,
+    "stories": 130,
+    "views_medio": 15.3,
+    "alcance_medio": 12.2,
+    "views_total": 1934,
     "respostas": 0,
-    "visitas_perfil": 6,
-    "saidas_pct": 10.4
+    "visitas_perfil": 7,
+    "saidas_pct": 10.3
    }
   ],
   "menos_de_5": 3
