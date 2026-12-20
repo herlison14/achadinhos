@@ -4065,20 +4065,20 @@
     "0ef7094d"
    ],
    "tema": "Story: Garrafa térmica 1 L Termolar Magic Pump",
-   "lido_em": "2026-12-19 21:08",
-   "horas_no_ar": 9.6,
-   "views": 22,
-   "reach": 20,
+   "lido_em": "2026-12-20 02:42",
+   "horas_no_ar": 15.2,
+   "views": 30,
+   "reach": 24,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 1,
    "total_interactions": 1,
    "navegacao": {
-    "swipe_forward": 3,
-    "tap_forward": 14,
+    "tap_exit": 3,
     "tap_back": 2,
-    "tap_exit": 3
+    "tap_forward": 19,
+    "swipe_forward": 4
    }
   },
   "2026-12-19-story-d7b213e0": {
@@ -4090,22 +4090,23 @@
     "d7b213e0"
    ],
    "tema": "Story: Escova secadora Britânia Compact 1300 W bivolt",
-   "lido_em": "2026-12-19 21:08",
-   "horas_no_ar": 2.6,
-   "views": 11,
-   "reach": 10,
+   "lido_em": "2026-12-20 02:42",
+   "horas_no_ar": 8.2,
+   "views": 16,
+   "reach": 16,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_exit": 1,
-    "tap_forward": 8
+    "tap_exit": 2,
+    "tap_forward": 12,
+    "swipe_forward": 1
    }
   }
  },
- "atualizado": "2026-12-19 21:08",
+ "atualizado": "2026-12-20 02:42",
  "resumo": {
   "stories_com_leitura_final": 139,
   "por_dia": [
