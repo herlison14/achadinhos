@@ -8971,11 +8971,13 @@
    "postagens/2026-12-20-story-17039bc2/01.jpg"
   ],
   "legenda": "Story: Jogo de potes de plástico herméticos Electrolux, 12 peças: R$ 97,90 (conferido em 19/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "COZINHA",
-  "num": 263
+  "num": 263,
+  "ig_id": "18135170219489966",
+  "publicado_em": "2026-12-20 11:32"
  },
  {
   "id": "2026-12-20-story-4dcaa306",
