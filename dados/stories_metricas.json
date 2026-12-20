@@ -4065,8 +4065,8 @@
     "0ef7094d"
    ],
    "tema": "Story: Garrafa térmica 1 L Termolar Magic Pump",
-   "lido_em": "2026-12-20 08:13",
-   "horas_no_ar": 20.7,
+   "lido_em": "2026-12-20 13:21",
+   "horas_no_ar": 24,
    "views": 34,
    "reach": 28,
    "replies": 0,
@@ -4090,25 +4090,50 @@
     "d7b213e0"
    ],
    "tema": "Story: Escova secadora Britânia Compact 1300 W bivolt",
-   "lido_em": "2026-12-20 08:13",
-   "horas_no_ar": 13.7,
-   "views": 22,
-   "reach": 21,
+   "lido_em": "2026-12-20 13:21",
+   "horas_no_ar": 18.8,
+   "views": 30,
+   "reach": 27,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
+    "tap_back": 1,
+    "swipe_forward": 3,
+    "tap_forward": 20,
+    "tap_exit": 3
+   }
+  },
+  "2026-12-20-story-17039bc2": {
+   "publicado_em": "2026-12-20 11:32",
+   "hora": "11:30",
+   "area": "COZINHA",
+   "tipo": "oferta",
+   "produtos": [
+    "17039bc2"
+   ],
+   "tema": "Story: Jogo de potes de plástico herméticos Electrolux, 12 peças",
+   "lido_em": "2026-12-20 13:21",
+   "horas_no_ar": 1.8,
+   "views": 15,
+   "reach": 11,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 2,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_exit": 3,
     "swipe_forward": 1,
-    "tap_forward": 17,
-    "tap_exit": 2
+    "tap_forward": 8
    }
   }
  },
- "atualizado": "2026-12-20 08:13",
+ "atualizado": "2026-12-20 13:21",
  "resumo": {
-  "stories_com_leitura_final": 140,
+  "stories_com_leitura_final": 141,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4442,13 +4467,13 @@
    },
    {
     "nome": "2026-12-19",
-    "stories": 1,
-    "views_medio": 34.0,
-    "alcance_medio": 28.0,
-    "views_total": 34,
+    "stories": 2,
+    "views_medio": 32.0,
+    "alcance_medio": 27.5,
+    "views_total": 64,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 8.8
+    "saidas_pct": 9.4
    }
   ],
   "por_hora": [
@@ -4534,13 +4559,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 25,
-    "views_medio": 18.8,
-    "alcance_medio": 15.9,
-    "views_total": 450,
+    "stories": 26,
+    "views_medio": 19.2,
+    "alcance_medio": 16.4,
+    "views_total": 480,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.7
+    "saidas_pct": 10.6
    },
    {
     "nome": "20:15",
@@ -4606,10 +4631,10 @@
    },
    {
     "nome": "BELEZA",
-    "stories": 22,
-    "views_medio": 18.5,
-    "alcance_medio": 15.0,
-    "views_total": 408,
+    "stories": 23,
+    "views_medio": 19.0,
+    "alcance_medio": 15.5,
+    "views_total": 438,
     "respostas": 0,
     "visitas_perfil": 2,
     "saidas_pct": 9.9
@@ -4658,10 +4683,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 130,
-    "views_medio": 15.3,
-    "alcance_medio": 12.2,
-    "views_total": 1934,
+    "stories": 131,
+    "views_medio": 15.5,
+    "alcance_medio": 12.3,
+    "views_total": 1964,
     "respostas": 0,
     "visitas_perfil": 7,
     "saidas_pct": 10.3
