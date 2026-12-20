@@ -9536,5 +9536,165 @@
   "sem_preco": false,
   "area": "MODA",
   "num": 276
+ },
+ {
+  "id": "2026-12-23-story-ac9888b2",
+  "data": "2026-12-23",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Fone de ouvido JBL Tune 520BT, Bluetooth, branco",
+  "produtos": [
+   "ac9888b2"
+  ],
+  "imagens": [
+   "postagens/2026-12-23-story-ac9888b2/01.jpg"
+  ],
+  "legenda": "Story: Fone de ouvido JBL Tune 520BT, Bluetooth, branco: R$ 207,92 (conferido em 18/12/2026) — antes R$ 305,10, queda de 32% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "TECH",
+  "num": 277
+ },
+ {
+  "id": "2026-12-23-story-53348138",
+  "data": "2026-12-23",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Árvore de Natal Pinheiro com Neve Store VM",
+  "produtos": [
+   "53348138"
+  ],
+  "imagens": [
+   "postagens/2026-12-23-story-53348138/01.jpg"
+  ],
+  "legenda": "Story: Árvore de Natal Pinheiro com Neve Store VM: R$ 124,71 (conferido em 19/12/2026) — antes R$ 170,10, queda de 27% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "CASA",
+  "num": 278
+ },
+ {
+  "id": "2026-12-24-story-28b9a809",
+  "data": "2026-12-24",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Garrafa de Metal Limão, branca",
+  "produtos": [
+   "28b9a809"
+  ],
+  "imagens": [
+   "postagens/2026-12-24-story-28b9a809/01.jpg"
+  ],
+  "legenda": "Story: Garrafa de Metal Limão, branca: R$ 49,99 (conferido em 18/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 279
+ },
+ {
+  "id": "2026-12-25-story-3428bdb1",
+  "data": "2026-12-25",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Power Bank Universal Geonav, 10000 mAh, Preto",
+  "produtos": [
+   "3428bdb1"
+  ],
+  "imagens": [
+   "postagens/2026-12-25-story-3428bdb1/01.jpg"
+  ],
+  "legenda": "Story: Power Bank Universal Geonav, 10000 mAh, Preto: R$ 79,99 (conferido em 19/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "TECH",
+  "num": 280
+ },
+ {
+  "id": "2026-12-25-story-357d5c72",
+  "data": "2026-12-25",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Labirinto Magnético de Madeira Brinquedo Educativo",
+  "produtos": [
+   "357d5c72"
+  ],
+  "imagens": [
+   "postagens/2026-12-25-story-357d5c72/01.jpg"
+  ],
+  "legenda": "Story: Labirinto Magnético de Madeira Brinquedo Educativo: R$ 49,99 (conferido em 18/12/2026) — antes R$ 53,99, queda de 7% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "CASA",
+  "num": 281
+ },
+ {
+  "id": "2026-12-26-story-e1a04228",
+  "data": "2026-12-26",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Caderno Capa Dura Pautado Mindset, off white",
+  "produtos": [
+   "e1a04228"
+  ],
+  "imagens": [
+   "postagens/2026-12-26-story-e1a04228/01.jpg"
+  ],
+  "legenda": "Story: Caderno Capa Dura Pautado Mindset, off white: R$ 79,99 (conferido em 18/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 282
+ },
+ {
+  "id": "2026-12-26-story-3a34e13c",
+  "data": "2026-12-26",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Mouse Gamer sem fio Logitech G305 Lightspeed, 12000 DPI",
+  "produtos": [
+   "3a34e13c"
+  ],
+  "imagens": [
+   "postagens/2026-12-26-story-3a34e13c/01.jpg"
+  ],
+  "legenda": "Story: Mouse Gamer sem fio Logitech G305 Lightspeed, 12000 DPI: R$ 189,99 (conferido em 17/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "TECH",
+  "num": 283
+ },
+ {
+  "id": "2026-12-27-story-102dd862",
+  "data": "2026-12-27",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: LEGO Classic Maleta da Criatividade 213 Peças",
+  "produtos": [
+   "102dd862"
+  ],
+  "imagens": [
+   "postagens/2026-12-27-story-102dd862/01.jpg"
+  ],
+  "legenda": "Story: LEGO Classic Maleta da Criatividade 213 Peças: R$ 170,91 (conferido em 19/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "CASA",
+  "num": 284
  }
 ]
