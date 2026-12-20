@@ -435,7 +435,7 @@
   "id": "2026-12-24-reel-mascote-vespera",
   "data_alvo": "2026-12-24",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "descartada",
   "tema": "Binguinho olha o céu na véspera de Natal",
   "cena": "na varanda, vê uma estrela cadente",
   "clipes": [
@@ -490,7 +490,7 @@
   "data_alvo": "2026-12-30",
   "hora": "20:00",
   "status": "ideia",
-  "tema": "Binguinho espera a virada do ano",
+  "tema": "Binguinho espera a virada do ano de olho nas ofertas de 2027",
   "cena": "olha os fogos coloridos pela janela e solta confete no sofá",
   "clipes": [
    {
@@ -595,7 +595,7 @@
  },
  {
   "id": "2026-12-28-reel-mascote-armario",
-  "data_alvo": "2026-12-28",
+  "data_alvo": "2027-01-03",
   "hora": "20:00",
   "status": "ideia",
   "tema": "Binguinho organiza o armário para o ano novo",
@@ -1455,7 +1455,7 @@
  },
  {
   "id": "2026-12-21-reel-mascote-lupa-presente",
-  "data_alvo": "2026-12-21",
+  "data_alvo": "2026-12-28",
   "hora": "20:00",
   "status": "ideia",
   "tema": "Binguinho confere o presente com uma lupa antes de embrulhar",
@@ -1503,16 +1503,16 @@
     "fala_em_s": 2
    }
   ],
-  "legenda": "Presente bom é presente conferido 🎁🔍 Antes de comprar, passa no link da bio e vê as ofertas de Natal com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
+  "legenda": "Presente bom é presente conferido 🎁🔍 Antes de comprar, passa no link da bio e vê as ofertas de fim de ano com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
   "criado": "2026-12-19",
   "enviado_em": "2026-12-19 20:30"
  },
  {
   "id": "2026-12-23-reel-mascote-pilha-presentes",
-  "data_alvo": "2026-12-23",
+  "data_alvo": "2026-12-29",
   "hora": "20:00",
   "status": "ideia",
-  "tema": "Binguinho equilibra uma pilha de presentes de Natal",
+  "tema": "Binguinho equilibra uma pilha de presentes e achadinhos de fim de ano",
   "cena": "ele carrega caixas coloridas, quase derruba e salva a pilha",
   "clipes": [
    {
@@ -1557,7 +1557,7 @@
     "fala_em_s": 2
    }
   ],
-  "legenda": "Presente na mão, coração leve 🎄🎁 Faltando pouco para o Natal, passa no link da bio e confere as ofertas com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
+  "legenda": "Presente na mão, coração leve 🎄🎁 Nesse fim de ano, passa no link da bio e confere as ofertas com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#natal #presentes #achadinhos #linknabio #binguinho",
   "criado": "2026-12-19"
  },
  {
@@ -1611,7 +1611,8 @@
    }
   ],
   "legenda": "Feliz Natal! 🎄✨ Que a sua casa tenha muito carinho. E se quiser olhar as ofertas com calma, o link da bio tem tudo com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#felizNatal #natal #achadinhos #linknabio #binguinho",
-  "criado": "2026-12-19"
+  "criado": "2026-12-19",
+  "enviado_em": "2026-12-20 20:40"
  },
  {
   "id": "2026-12-27-reel-mascote-aquece-ofertas",
