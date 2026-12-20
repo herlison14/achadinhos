@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19 16:56",
+ "gerado": "2026-12-19 23:53",
  "contagem": {
   "MEDIO": 14,
   "INFO": 2,
@@ -27,7 +27,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "428 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "419 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -105,7 +105,7 @@
   {
    "nivel": "MEDIO",
    "area": "calendário",
-   "texto": "2026-12-21 sem post de produto, Reel",
+   "texto": "2026-12-21 sem post de produto",
    "acao": "completar a programação"
   }
  ]
