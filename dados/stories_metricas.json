@@ -4139,8 +4139,8 @@
     "4dcaa306"
    ],
    "tema": "Story: Jogo de potes de vidro hermético Brinox Ekko, 7 peças",
-   "lido_em": "2026-12-21 13:18",
-   "horas_no_ar": 18.8,
+   "lido_em": "2026-12-21 20:16",
+   "horas_no_ar": 24,
    "views": 34,
    "reach": 32,
    "replies": 0,
@@ -4164,22 +4164,42 @@
     "a2936a75"
    ],
    "tema": "Story: Kit de 3 Velas Aromáticas Beleza C&A",
-   "lido_em": "2026-12-21 13:18",
-   "horas_no_ar": 1.8,
-   "views": 9,
-   "reach": 9,
+   "lido_em": "2026-12-21 20:16",
+   "horas_no_ar": 8.8,
+   "views": 25,
+   "reach": 23,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_back": 1,
-    "tap_forward": 7
+    "swipe_forward": 2,
+    "tap_forward": 17,
+    "tap_back": 2,
+    "tap_exit": 1
    }
+  },
+  "2026-12-21-story-site": {
+   "publicado_em": "2026-12-21 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-21 20:16",
+   "horas_no_ar": 1.8,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-21 13:18",
+ "atualizado": "2026-12-21 20:16",
  "resumo": {
   "stories_com_leitura_final": 143,
   "por_dia": [
