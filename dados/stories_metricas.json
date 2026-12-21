@@ -4115,19 +4115,19 @@
     "17039bc2"
    ],
    "tema": "Story: Jogo de potes de plástico herméticos Electrolux, 12 peças",
-   "lido_em": "2026-12-20 20:56",
-   "horas_no_ar": 9.4,
-   "views": 28,
-   "reach": 25,
+   "lido_em": "2026-12-21 03:26",
+   "horas_no_ar": 15.9,
+   "views": 33,
+   "reach": 30,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 2,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 22,
+    "tap_exit": 5,
     "swipe_forward": 1,
-    "tap_exit": 4
+    "tap_forward": 26
    }
   },
   "2026-12-20-story-4dcaa306": {
@@ -4139,21 +4139,23 @@
     "4dcaa306"
    ],
    "tema": "Story: Jogo de potes de vidro hermético Brinox Ekko, 7 peças",
-   "lido_em": "2026-12-20 20:56",
-   "horas_no_ar": 2.4,
-   "views": 12,
-   "reach": 12,
+   "lido_em": "2026-12-21 03:26",
+   "horas_no_ar": 8.9,
+   "views": 21,
+   "reach": 20,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 12
+    "swipe_forward": 1,
+    "tap_exit": 1,
+    "tap_forward": 19
    }
   }
  },
- "atualizado": "2026-12-20 20:56",
+ "atualizado": "2026-12-21 03:26",
  "resumo": {
   "stories_com_leitura_final": 141,
   "por_dia": [
