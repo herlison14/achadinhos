@@ -4115,8 +4115,8 @@
     "17039bc2"
    ],
    "tema": "Story: Jogo de potes de plástico herméticos Electrolux, 12 peças",
-   "lido_em": "2026-12-21 03:26",
-   "horas_no_ar": 15.9,
+   "lido_em": "2026-12-21 13:18",
+   "horas_no_ar": 24,
    "views": 33,
    "reach": 30,
    "replies": 0,
@@ -4139,25 +4139,49 @@
     "4dcaa306"
    ],
    "tema": "Story: Jogo de potes de vidro hermético Brinox Ekko, 7 peças",
-   "lido_em": "2026-12-21 03:26",
-   "horas_no_ar": 8.9,
-   "views": 21,
-   "reach": 20,
+   "lido_em": "2026-12-21 13:18",
+   "horas_no_ar": 18.8,
+   "views": 34,
+   "reach": 32,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
+    "tap_back": 1,
     "swipe_forward": 1,
-    "tap_exit": 1,
-    "tap_forward": 19
+    "tap_exit": 4,
+    "tap_forward": 28
+   }
+  },
+  "2026-12-21-story-a2936a75": {
+   "publicado_em": "2026-12-21 11:31",
+   "hora": "11:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "a2936a75"
+   ],
+   "tema": "Story: Kit de 3 Velas Aromáticas Beleza C&A",
+   "lido_em": "2026-12-21 13:18",
+   "horas_no_ar": 1.8,
+   "views": 9,
+   "reach": 9,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_back": 1,
+    "tap_forward": 7
    }
   }
  },
- "atualizado": "2026-12-21 03:26",
+ "atualizado": "2026-12-21 13:18",
  "resumo": {
-  "stories_com_leitura_final": 141,
+  "stories_com_leitura_final": 143,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4498,6 +4522,16 @@
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.1
+   },
+   {
+    "nome": "2026-12-20",
+    "stories": 2,
+    "views_medio": 33.5,
+    "alcance_medio": 31.0,
+    "views_total": 67,
+    "respostas": 0,
+    "visitas_perfil": 2,
+    "saidas_pct": 13.4
    }
   ],
   "por_hora": [
@@ -4543,13 +4577,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 27,
-    "views_medio": 16.4,
-    "alcance_medio": 13.7,
-    "views_total": 442,
+    "stories": 28,
+    "views_medio": 17.0,
+    "alcance_medio": 14.3,
+    "views_total": 475,
     "respostas": 0,
-    "visitas_perfil": 2,
-    "saidas_pct": 10.0
+    "visitas_perfil": 4,
+    "saidas_pct": 10.4
    },
    {
     "nome": "13:15",
@@ -4583,13 +4617,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 26,
-    "views_medio": 19.3,
-    "alcance_medio": 16.5,
-    "views_total": 482,
+    "stories": 27,
+    "views_medio": 19.8,
+    "alcance_medio": 17.1,
+    "views_total": 516,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.6
+    "saidas_pct": 10.7
    },
    {
     "nome": "20:15",
@@ -4635,13 +4669,13 @@
    },
    {
     "nome": "COZINHA",
-    "stories": 20,
-    "views_medio": 20.0,
-    "alcance_medio": 15.4,
-    "views_total": 400,
+    "stories": 22,
+    "views_medio": 21.2,
+    "alcance_medio": 16.8,
+    "views_total": 467,
     "respostas": 0,
-    "visitas_perfil": 2,
-    "saidas_pct": 10.9
+    "visitas_perfil": 4,
+    "saidas_pct": 11.4
    },
    {
     "nome": "CASA",
@@ -4707,13 +4741,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 131,
-    "views_medio": 15.5,
-    "alcance_medio": 12.3,
-    "views_total": 1966,
+    "stories": 133,
+    "views_medio": 15.8,
+    "alcance_medio": 12.6,
+    "views_total": 2033,
     "respostas": 0,
-    "visitas_perfil": 7,
-    "saidas_pct": 10.3
+    "visitas_perfil": 9,
+    "saidas_pct": 10.4
    }
   ],
   "menos_de_5": 3
