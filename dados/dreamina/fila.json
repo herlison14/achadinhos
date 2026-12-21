@@ -1618,9 +1618,9 @@
   "id": "2026-12-27-reel-mascote-aquece-ofertas",
   "data_alvo": "2026-12-27",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "gerar",
   "tema": "Binguinho se aquece para caçar as ofertas de ano novo",
-  "cena": "ele alonga os bracinhos e se prepara para correr atrás de achadinhos",
+  "cena": "ele alonga os bracinhos e corre no lugar, pronto para caçar achadinhos",
   "clipes": [
    {
     "duracao_s": 9,
@@ -1652,7 +1652,7 @@
      {
       "de": 0,
       "ate": 4,
-      "texto": "ele dispara para a frente e corre em direção à câmera, rindo"
+      "texto": "ele corre no mesmo lugar, animado, sem sair da posição, rindo"
      },
      {
       "de": 4,
@@ -1665,6 +1665,7 @@
    }
   ],
   "legenda": "Depois do Natal, já dá para olhar o que vem por aí 🏃✨ No link da bio tem ofertas com a data de conferência do preço, sem pressa e sem susto.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
-  "criado": "2026-12-19"
+  "criado": "2026-12-19",
+  "enviado_em": "2026-12-21 20:30"
  }
 ]
