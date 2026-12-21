@@ -9391,11 +9391,13 @@
    "postagens/2026-12-21-story-a2936a75/01.jpg"
   ],
   "legenda": "Story: Kit de 3 Velas Aromáticas Beleza C&A: R$ 69,99 (conferido em 18/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 271
+  "num": 271,
+  "ig_id": "18217394872366438",
+  "publicado_em": "2026-12-21 11:31"
  },
  {
   "id": "2026-12-19-tech-presente-kabum",
