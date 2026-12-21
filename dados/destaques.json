@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20 03:55",
+ "atualizado": "2026-12-21 04:42",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -208,6 +208,33 @@
    "nome": "TECH",
    "stories": [
     {
+     "id": "2026-12-26-story-3a34e13c",
+     "data": "2026-12-26",
+     "hora": "18:30",
+     "tema": "Mouse Gamer sem fio Logitech G305 Lightspeed, 12000 DPI",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-26-story-3a34e13c/01.jpg"
+    },
+    {
+     "id": "2026-12-25-story-3428bdb1",
+     "data": "2026-12-25",
+     "hora": "11:30",
+     "tema": "Power Bank Universal Geonav, 10000 mAh, Preto",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-25-story-3428bdb1/01.jpg"
+    },
+    {
+     "id": "2026-12-23-story-ac9888b2",
+     "data": "2026-12-23",
+     "hora": "11:30",
+     "tema": "Fone de ouvido JBL Tune 520BT, Bluetooth, branco",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-23-story-ac9888b2/01.jpg"
+    },
+    {
      "id": "2026-12-16-story-e4965267",
      "data": "2026-12-16",
      "hora": "11:30",
@@ -392,6 +419,24 @@
   {
    "nome": "MODA",
    "stories": [
+    {
+     "id": "2026-12-26-story-e1a04228",
+     "data": "2026-12-26",
+     "hora": "11:30",
+     "tema": "Caderno Capa Dura Pautado Mindset, off white",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-26-story-e1a04228/01.jpg"
+    },
+    {
+     "id": "2026-12-24-story-28b9a809",
+     "data": "2026-12-24",
+     "hora": "11:30",
+     "tema": "Garrafa de Metal Limão, branca",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-24-story-28b9a809/01.jpg"
+    },
     {
      "id": "2026-12-22-story-dd188422",
      "data": "2026-12-22",
@@ -1487,8 +1532,8 @@
      "data": "2026-12-20",
      "hora": "18:30",
      "tema": "Jogo de potes de vidro hermético Brinox Ekko, 7 peças",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-20 18:31",
      "img": "postagens/2026-12-20-story-4dcaa306/01.jpg"
     },
     {
@@ -1496,8 +1541,8 @@
      "data": "2026-12-20",
      "hora": "11:30",
      "tema": "Jogo de potes de plástico herméticos Electrolux, 12 peças",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-20 11:32",
      "img": "postagens/2026-12-20-story-17039bc2/01.jpg"
     },
     {
@@ -1820,6 +1865,33 @@
   {
    "nome": "CASA",
    "stories": [
+    {
+     "id": "2026-12-27-story-102dd862",
+     "data": "2026-12-27",
+     "hora": "11:30",
+     "tema": "LEGO Classic Maleta da Criatividade 213 Peças",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-27-story-102dd862/01.jpg"
+    },
+    {
+     "id": "2026-12-25-story-357d5c72",
+     "data": "2026-12-25",
+     "hora": "18:30",
+     "tema": "Labirinto Magnético de Madeira Brinquedo Educativo",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-25-story-357d5c72/01.jpg"
+    },
+    {
+     "id": "2026-12-23-story-53348138",
+     "data": "2026-12-23",
+     "hora": "18:30",
+     "tema": "Árvore de Natal Pinheiro com Neve Store VM",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-23-story-53348138/01.jpg"
+    },
     {
      "id": "2026-12-17-story-11627130",
      "data": "2026-12-17",

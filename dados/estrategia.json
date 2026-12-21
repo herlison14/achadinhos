@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "posts_analisados": 30,
  "por_formato": [
   {
-   "nome": "carrossel",
-   "posts": 17,
-   "alcance_medio": 19.9,
-   "views_medio": 69.9,
-   "nota_media": 21.2,
+   "nome": "reel",
+   "posts": 12,
+   "alcance_medio": 20.8,
+   "views_medio": 31.5,
+   "nota_media": 21.3,
    "confiavel": true
   },
   {
-   "nome": "reel",
-   "posts": 13,
-   "alcance_medio": 20.2,
-   "views_medio": 31.7,
-   "nota_media": 20.7,
+   "nome": "carrossel",
+   "posts": 18,
+   "alcance_medio": 20.1,
+   "views_medio": 72.0,
+   "nota_media": 21.1,
    "confiavel": true
   }
  ],
@@ -23,91 +23,91 @@
   {
    "nome": "compartilhar",
    "posts": 3,
-   "alcance_medio": 37.0,
-   "views_medio": 53.0,
-   "nota_media": 37.0,
+   "alcance_medio": 36.3,
+   "views_medio": 50.3,
+   "nota_media": 36.3,
    "confiavel": true
   },
   {
    "nome": "produto",
-   "posts": 5,
-   "alcance_medio": 22.6,
-   "views_medio": 80.6,
-   "nota_media": 24.6,
+   "posts": 6,
+   "alcance_medio": 22.3,
+   "views_medio": 81.8,
+   "nota_media": 24.0,
    "confiavel": true
   },
   {
    "nome": "visita",
    "posts": 5,
-   "alcance_medio": 18.4,
-   "views_medio": 56.8,
-   "nota_media": 20.2,
+   "alcance_medio": 19.2,
+   "views_medio": 60.8,
+   "nota_media": 21.0,
    "confiavel": true
   },
   {
    "nome": "salvar",
-   "posts": 9,
-   "alcance_medio": 16.9,
-   "views_medio": 39.1,
-   "nota_media": 17.3,
+   "posts": 8,
+   "alcance_medio": 17.2,
+   "views_medio": 40.2,
+   "nota_media": 17.8,
    "confiavel": true
   },
   {
    "nome": "enviar",
    "posts": 6,
-   "alcance_medio": 15.8,
-   "views_medio": 44.3,
-   "nota_media": 16.3,
+   "alcance_medio": 15.5,
+   "views_medio": 42.7,
+   "nota_media": 15.7,
    "confiavel": true
   },
   {
    "nome": "comentar",
    "posts": 2,
-   "alcance_medio": 19.5,
-   "views_medio": 68.5,
-   "nota_media": 20.0,
+   "alcance_medio": 20.5,
+   "views_medio": 75.0,
+   "nota_media": 21.0,
    "confiavel": false
   }
  ],
  "por_hora": [
   {
    "nome": "12:30",
-   "posts": 5,
-   "alcance_medio": 22.6,
-   "views_medio": 80.6,
-   "nota_media": 24.6,
+   "posts": 6,
+   "alcance_medio": 22.3,
+   "views_medio": 81.8,
+   "nota_media": 24.0,
    "confiavel": true
   },
   {
    "nome": "20:00",
-   "posts": 13,
-   "alcance_medio": 20.2,
-   "views_medio": 31.7,
-   "nota_media": 20.7,
-   "confiavel": true
-  },
-  {
-   "nome": "10:30",
-   "posts": 4,
-   "alcance_medio": 18.5,
-   "views_medio": 63.5,
-   "nota_media": 20.5,
+   "posts": 12,
+   "alcance_medio": 20.8,
+   "views_medio": 31.5,
+   "nota_media": 21.3,
    "confiavel": true
   },
   {
    "nome": "14:30",
    "posts": 4,
-   "alcance_medio": 19.0,
-   "views_medio": 66.8,
-   "nota_media": 19.5,
+   "alcance_medio": 19.8,
+   "views_medio": 70.5,
+   "nota_media": 20.2,
    "confiavel": true
   },
   {
    "nome": "17:30",
    "posts": 3,
-   "alcance_medio": 18.7,
-   "views_medio": 70.7,
-   "nota_media": 19.0,
+   "alcance_medio": 19.7,
+   "views_medio": 73.0,
+   "nota_media": 20.0,
+   "confiavel": true
+  },
+  {
+   "nome": "10:30",
+   "posts": 4,
+   "alcance_medio": 17.2,
+   "views_medio": 62.8,
+   "nota_media": 18.8,
    "confiavel": true
   },
   {
@@ -141,8 +141,8 @@
    "formato": "carrossel",
    "objetivo": "produto",
    "hora": "12:30",
-   "alcance": 26,
-   "nota": 28
+   "alcance": 27,
+   "nota": 29
   },
   {
    "id": "2026-12-11-cozinha-magalu",
@@ -162,15 +162,15 @@
   }
  ],
  "seguidores": {
-  "hoje": 619,
-  "ontem": 593,
-  "variacao_dia": 26,
-  "variacao_7_dias": 116
+  "hoje": 627,
+  "ontem": 619,
+  "variacao_dia": 8,
+  "variacao_7_dias": 126
  },
  "dicas": [
-  "Melhor formato até agora: carrossel (nota média 21.2 em 17 posts).",
-  "Melhor objetivo até agora: compartilhar (nota média 37.0 em 3 posts).",
-  "Melhor horário até agora: 12:30 (nota média 24.6 em 5 posts).",
+  "Melhor formato até agora: reel (nota média 21.3 em 12 posts).",
+  "Melhor objetivo até agora: compartilhar (nota média 36.3 em 3 posts).",
+  "Melhor horário até agora: 12:30 (nota média 24.0 em 6 posts).",
   "Nenhum post teve salvamento ou envio ainda: priorizar conteúdo que vale guardar (listas, comparativos, calendário de datas) e CTA claro de salvar/enviar."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
