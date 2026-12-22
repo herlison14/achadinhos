@@ -4164,20 +4164,20 @@
     "a2936a75"
    ],
    "tema": "Story: Kit de 3 Velas Aromáticas Beleza C&A",
-   "lido_em": "2026-12-22 01:20",
-   "horas_no_ar": 13.8,
-   "views": 28,
-   "reach": 26,
+   "lido_em": "2026-12-22 09:10",
+   "horas_no_ar": 21.7,
+   "views": 33,
+   "reach": 30,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 1,
+    "swipe_forward": 3,
+    "tap_forward": 23,
     "tap_back": 2,
-    "tap_forward": 20,
-    "swipe_forward": 2
+    "tap_exit": 1
    }
   },
   "2026-12-21-story-site": {
@@ -4187,25 +4187,25 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-22 01:20",
-   "horas_no_ar": 6.8,
-   "views": 13,
-   "reach": 13,
+   "lido_em": "2026-12-22 09:10",
+   "horas_no_ar": 14.7,
+   "views": 22,
+   "reach": 20,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 7,
-    "swipe_forward": 2,
+    "tap_forward": 12,
+    "swipe_forward": 3,
     "tap_exit": 2
    }
   }
  },
- "atualizado": "2026-12-22 01:20",
+ "atualizado": "2026-12-22 09:10",
  "resumo": {
-  "stories_com_leitura_final": 143,
+  "stories_com_leitura_final": 144,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4556,6 +4556,16 @@
     "respostas": 0,
     "visitas_perfil": 2,
     "saidas_pct": 13.4
+   },
+   {
+    "nome": "2026-12-21",
+    "stories": 1,
+    "views_medio": 33.0,
+    "alcance_medio": 30.0,
+    "views_total": 33,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 3.0
    }
   ],
   "por_hora": [
@@ -4601,13 +4611,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 28,
-    "views_medio": 17.0,
-    "alcance_medio": 14.3,
-    "views_total": 475,
+    "stories": 29,
+    "views_medio": 17.5,
+    "alcance_medio": 14.8,
+    "views_total": 508,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 10.4
+    "saidas_pct": 9.8
    },
    {
     "nome": "13:15",
@@ -4733,13 +4743,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 64,
-    "views_medio": 12.0,
-    "alcance_medio": 9.8,
-    "views_total": 729,
+    "stories": 65,
+    "views_medio": 12.3,
+    "alcance_medio": 10.1,
+    "views_total": 762,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 10.5
+    "saidas_pct": 10.0
    }
   ],
   "por_tipo": [
@@ -4765,13 +4775,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 133,
-    "views_medio": 15.8,
-    "alcance_medio": 12.6,
-    "views_total": 2033,
+    "stories": 134,
+    "views_medio": 15.9,
+    "alcance_medio": 12.7,
+    "views_total": 2066,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.4
+    "saidas_pct": 10.3
    }
   ],
   "menos_de_5": 3
