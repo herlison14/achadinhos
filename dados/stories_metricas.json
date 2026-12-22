@@ -4211,23 +4211,46 @@
     "38c4ede0"
    ],
    "tema": "Story: Tênis Nike Air Max Excee Masculino",
-   "lido_em": "2026-12-22 16:40",
-   "horas_no_ar": 5.2,
-   "views": 16,
-   "reach": 14,
+   "lido_em": "2026-12-22 20:58",
+   "horas_no_ar": 9.5,
+   "views": 22,
+   "reach": 18,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 1,
+   "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 9,
+    "swipe_forward": 3,
     "tap_exit": 3,
-    "swipe_forward": 3
+    "tap_forward": 12
+   }
+  },
+  "2026-12-22-story-dd188422": {
+   "publicado_em": "2026-12-22 18:32",
+   "hora": "18:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "dd188422"
+   ],
+   "tema": "Story: Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IP",
+   "lido_em": "2026-12-22 20:58",
+   "horas_no_ar": 2.4,
+   "views": 15,
+   "reach": 12,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 10,
+    "swipe_forward": 1
    }
   }
  },
- "atualizado": "2026-12-22 16:40",
+ "atualizado": "2026-12-22 20:58",
  "resumo": {
   "stories_com_leitura_final": 145,
   "por_dia": [
