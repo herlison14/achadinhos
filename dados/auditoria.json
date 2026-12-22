@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-22 13:53",
+ "gerado": "2026-12-22 18:39",
  "contagem": {
   "MEDIO": 15,
   "INFO": 3,
-  "ALTO": 1
+  "ALTO": 2
  },
  "achados": [
   {
@@ -119,6 +119,12 @@
    "area": "calendário",
    "texto": "2026-12-24 sem post de produto",
    "acao": "completar a programação"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "robôs",
+   "texto": "fluxo 'pages build and deployment' falhou 1 vez(es) nas últimas 26 h",
+   "acao": "abrir o log da execução"
   }
  ]
 }
