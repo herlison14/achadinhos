@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-22 06:29",
+ "gerado": "2026-12-22 13:53",
  "contagem": {
-  "MEDIO": 14,
+  "MEDIO": 15,
   "INFO": 3,
   "ALTO": 1
  },
@@ -10,6 +10,12 @@
    "nivel": "MEDIO",
    "area": "publicação",
    "texto": "2026-12-23-lego-classic-magalu está só 'planejado' para 2026-12-23 12:30 (não vai sair sozinho)",
+   "acao": "aprovar (agendado) ou cancelar"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "publicação",
+   "texto": "2026-12-24-ano-novo-ceia-e-casa está só 'planejado' para 2026-12-24 12:30 (não vai sair sozinho)",
    "acao": "aprovar (agendado) ou cancelar"
   },
   {
