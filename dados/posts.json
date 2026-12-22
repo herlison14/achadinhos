@@ -9547,11 +9547,13 @@
    "postagens/2026-12-22-story-dd188422/01.jpg"
   ],
   "legenda": "Story: Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IPS: R$ 839,99 (conferido em 18/12/2026) — antes R$ 999,99, queda de 16% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 276
+  "num": 276,
+  "ig_id": "17973447864229770",
+  "publicado_em": "2026-12-22 18:32"
  },
  {
   "id": "2026-12-23-story-ac9888b2",
