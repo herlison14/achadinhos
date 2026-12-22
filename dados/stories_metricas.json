@@ -4164,20 +4164,20 @@
     "a2936a75"
    ],
    "tema": "Story: Kit de 3 Velas Aromáticas Beleza C&A",
-   "lido_em": "2026-12-21 20:16",
-   "horas_no_ar": 8.8,
-   "views": 25,
-   "reach": 23,
+   "lido_em": "2026-12-22 01:20",
+   "horas_no_ar": 13.8,
+   "views": 28,
+   "reach": 26,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "swipe_forward": 2,
-    "tap_forward": 17,
+    "tap_exit": 1,
     "tap_back": 2,
-    "tap_exit": 1
+    "tap_forward": 20,
+    "swipe_forward": 2
    }
   },
   "2026-12-21-story-site": {
@@ -4187,19 +4187,23 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-21 20:16",
-   "horas_no_ar": 1.8,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-22 01:20",
+   "horas_no_ar": 6.8,
+   "views": 13,
+   "reach": 13,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 7,
+    "swipe_forward": 2,
+    "tap_exit": 2
+   }
   }
  },
- "atualizado": "2026-12-21 20:16",
+ "atualizado": "2026-12-22 01:20",
  "resumo": {
   "stories_com_leitura_final": 143,
   "por_dia": [
