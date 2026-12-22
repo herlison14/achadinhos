@@ -9522,11 +9522,13 @@
    "postagens/2026-12-22-story-38c4ede0/01.jpg"
   ],
   "legenda": "Story: Tênis Nike Air Max Excee Masculino: R$ 429,99 (conferido em 18/12/2026) — antes R$ 469,98, queda de 9% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 275
+  "num": 275,
+  "ig_id": "18223735594359093",
+  "publicado_em": "2026-12-22 11:31"
  },
  {
   "id": "2026-12-22-story-dd188422",
