@@ -1,9 +1,27 @@
 {
- "atualizado": "2026-12-21 04:42",
+ "atualizado": "2026-12-22 04:49",
  "areas": [
   {
    "nome": "OFERTAS",
    "stories": [
+    {
+     "id": "2027-01-02-story-site",
+     "data": "2027-01-02",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2027-01-02-story-site/01.jpg"
+    },
+    {
+     "id": "2026-12-30-story-site",
+     "data": "2026-12-30",
+     "hora": "18:30",
+     "tema": "preço com data de conferência",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-30-story-site/01.jpg"
+    },
     {
      "id": "2026-12-27-story-site",
      "data": "2026-12-27",
@@ -27,8 +45,8 @@
      "data": "2026-12-21",
      "hora": "18:30",
      "tema": "preço com data de conferência",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-21 18:31",
      "img": "postagens/2026-12-21-story-site/01.jpg"
     },
     {
@@ -460,8 +478,8 @@
      "data": "2026-12-21",
      "hora": "11:30",
      "tema": "Kit de 3 Velas Aromáticas Beleza C&A",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-21 11:31",
      "img": "postagens/2026-12-21-story-a2936a75/01.jpg"
     },
     {
