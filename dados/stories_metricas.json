@@ -4187,25 +4187,49 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-22 09:10",
-   "horas_no_ar": 14.7,
-   "views": 22,
-   "reach": 20,
+   "lido_em": "2026-12-22 16:40",
+   "horas_no_ar": 22.2,
+   "views": 29,
+   "reach": 25,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 2,
    "navegacao": {
-    "tap_forward": 12,
-    "swipe_forward": 3,
-    "tap_exit": 2
+    "tap_forward": 15,
+    "swipe_forward": 5,
+    "tap_exit": 5
+   }
+  },
+  "2026-12-22-story-38c4ede0": {
+   "publicado_em": "2026-12-22 11:31",
+   "hora": "11:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "38c4ede0"
+   ],
+   "tema": "Story: Tênis Nike Air Max Excee Masculino",
+   "lido_em": "2026-12-22 16:40",
+   "horas_no_ar": 5.2,
+   "views": 16,
+   "reach": 14,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 9,
+    "tap_exit": 3,
+    "swipe_forward": 3
    }
   }
  },
- "atualizado": "2026-12-22 09:10",
+ "atualizado": "2026-12-22 16:40",
  "resumo": {
-  "stories_com_leitura_final": 144,
+  "stories_com_leitura_final": 145,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4559,13 +4583,13 @@
    },
    {
     "nome": "2026-12-21",
-    "stories": 1,
-    "views_medio": 33.0,
-    "alcance_medio": 30.0,
-    "views_total": 33,
+    "stories": 2,
+    "views_medio": 31.0,
+    "alcance_medio": 27.5,
+    "views_total": 62,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 3.0
+    "saidas_pct": 9.7
    }
   ],
   "por_hora": [
@@ -4651,13 +4675,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 27,
-    "views_medio": 19.8,
-    "alcance_medio": 17.1,
-    "views_total": 516,
+    "stories": 28,
+    "views_medio": 20.2,
+    "alcance_medio": 17.4,
+    "views_total": 545,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.7
+    "saidas_pct": 11.1
    },
    {
     "nome": "20:15",
@@ -4693,13 +4717,13 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 10,
-    "views_medio": 32.9,
-    "alcance_medio": 23.6,
-    "views_total": 329,
+    "stories": 11,
+    "views_medio": 32.5,
+    "alcance_medio": 23.7,
+    "views_total": 358,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 8.1
+    "saidas_pct": 9.0
    },
    {
     "nome": "COZINHA",
@@ -4765,13 +4789,13 @@
    },
    {
     "nome": "sem_preco",
-    "stories": 7,
-    "views_medio": 17.4,
-    "alcance_medio": 15.4,
-    "views_total": 122,
+    "stories": 8,
+    "views_medio": 18.9,
+    "alcance_medio": 16.6,
+    "views_total": 151,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 9.5
+    "saidas_pct": 12.0
    },
    {
     "nome": "oferta",
