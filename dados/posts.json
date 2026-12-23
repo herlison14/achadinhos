@@ -9594,11 +9594,13 @@
    "postagens/2026-12-23-story-53348138/01.jpg"
   ],
   "legenda": "Story: Árvore de Natal Pinheiro com Neve Store VM: R$ 124,71 (conferido em 19/12/2026) — antes R$ 170,10, queda de 27% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 278
+  "num": 278,
+  "ig_id": "18142179856640405",
+  "publicado_em": "2026-12-23 18:32"
  },
  {
   "id": "2026-12-24-story-28b9a809",
