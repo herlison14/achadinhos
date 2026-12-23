@@ -9572,11 +9572,13 @@
    "postagens/2026-12-23-story-ac9888b2/01.jpg"
   ],
   "legenda": "Story: Fone de ouvido JBL Tune 520BT, Bluetooth, branco: R$ 207,92 (conferido em 18/12/2026) — antes R$ 305,10, queda de 32% no histórico. Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 277
+  "num": 277,
+  "ig_id": "18093509978298565",
+  "publicado_em": "2026-12-23 11:32"
  },
  {
   "id": "2026-12-23-story-53348138",
