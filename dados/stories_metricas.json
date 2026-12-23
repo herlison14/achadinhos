@@ -4235,24 +4235,47 @@
     "dd188422"
    ],
    "tema": "Story: Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IP",
-   "lido_em": "2026-12-23 11:26",
-   "horas_no_ar": 16.9,
-   "views": 22,
-   "reach": 19,
+   "lido_em": "2026-12-23 17:15",
+   "horas_no_ar": 22.7,
+   "views": 29,
+   "reach": 26,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 17,
-    "swipe_forward": 1
+    "swipe_forward": 4,
+    "tap_forward": 21,
+    "tap_exit": 1
+   }
+  },
+  "2026-12-23-story-ac9888b2": {
+   "publicado_em": "2026-12-23 11:32",
+   "hora": "11:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "ac9888b2"
+   ],
+   "tema": "Story: Fone de ouvido JBL Tune 520BT, Bluetooth, branco",
+   "lido_em": "2026-12-23 17:15",
+   "horas_no_ar": 5.7,
+   "views": 19,
+   "reach": 19,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 18
    }
   }
  },
- "atualizado": "2026-12-23 11:26",
+ "atualizado": "2026-12-23 17:15",
  "resumo": {
-  "stories_com_leitura_final": 146,
+  "stories_com_leitura_final": 147,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4616,13 +4639,13 @@
    },
    {
     "nome": "2026-12-22",
-    "stories": 1,
-    "views_medio": 25.0,
-    "alcance_medio": 21.0,
-    "views_total": 25,
+    "stories": 2,
+    "views_medio": 27.0,
+    "alcance_medio": 23.5,
+    "views_total": 54,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 12.0
+    "saidas_pct": 7.4
    }
   ],
   "por_hora": [
@@ -4708,13 +4731,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 28,
-    "views_medio": 20.2,
-    "alcance_medio": 17.4,
-    "views_total": 545,
+    "stories": 29,
+    "views_medio": 20.5,
+    "alcance_medio": 17.7,
+    "views_total": 574,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 11.1
+    "saidas_pct": 10.6
    },
    {
     "nome": "20:15",
@@ -4800,13 +4823,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 66,
-    "views_medio": 12.5,
-    "alcance_medio": 10.3,
-    "views_total": 787,
+    "stories": 67,
+    "views_medio": 12.8,
+    "alcance_medio": 10.5,
+    "views_total": 816,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 10.1
+    "saidas_pct": 9.8
    }
   ],
   "por_tipo": [
@@ -4832,13 +4855,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 135,
-    "views_medio": 16.0,
-    "alcance_medio": 12.8,
-    "views_total": 2091,
+    "stories": 136,
+    "views_medio": 16.1,
+    "alcance_medio": 12.9,
+    "views_total": 2120,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.3
+    "saidas_pct": 10.2
    }
   ],
   "menos_de_5": 3
