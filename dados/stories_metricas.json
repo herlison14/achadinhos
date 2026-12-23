@@ -4211,17 +4211,17 @@
     "38c4ede0"
    ],
    "tema": "Story: Tênis Nike Air Max Excee Masculino",
-   "lido_em": "2026-12-23 03:36",
-   "horas_no_ar": 16.1,
-   "views": 22,
-   "reach": 19,
+   "lido_em": "2026-12-23 11:26",
+   "horas_no_ar": 23.9,
+   "views": 25,
+   "reach": 21,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 13,
+    "tap_forward": 15,
     "tap_exit": 3,
     "swipe_forward": 3
    }
@@ -4235,24 +4235,24 @@
     "dd188422"
    ],
    "tema": "Story: Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IP",
-   "lido_em": "2026-12-23 03:36",
-   "horas_no_ar": 9.1,
-   "views": 17,
-   "reach": 16,
+   "lido_em": "2026-12-23 11:26",
+   "horas_no_ar": 16.9,
+   "views": 22,
+   "reach": 19,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 1,
    "navegacao": {
-    "swipe_forward": 1,
-    "tap_forward": 14
+    "tap_forward": 17,
+    "swipe_forward": 1
    }
   }
  },
- "atualizado": "2026-12-23 03:36",
+ "atualizado": "2026-12-23 11:26",
  "resumo": {
-  "stories_com_leitura_final": 145,
+  "stories_com_leitura_final": 146,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4613,6 +4613,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.7
+   },
+   {
+    "nome": "2026-12-22",
+    "stories": 1,
+    "views_medio": 25.0,
+    "alcance_medio": 21.0,
+    "views_total": 25,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 12.0
    }
   ],
   "por_hora": [
@@ -4658,13 +4668,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 29,
-    "views_medio": 17.5,
-    "alcance_medio": 14.8,
-    "views_total": 508,
+    "stories": 30,
+    "views_medio": 17.8,
+    "alcance_medio": 15.0,
+    "views_total": 533,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 9.8
+    "saidas_pct": 10.0
    },
    {
     "nome": "13:15",
@@ -4790,13 +4800,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 65,
-    "views_medio": 12.3,
-    "alcance_medio": 10.1,
-    "views_total": 762,
+    "stories": 66,
+    "views_medio": 12.5,
+    "alcance_medio": 10.3,
+    "views_total": 787,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 10.0
+    "saidas_pct": 10.1
    }
   ],
   "por_tipo": [
@@ -4822,10 +4832,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 134,
-    "views_medio": 15.9,
-    "alcance_medio": 12.7,
-    "views_total": 2066,
+    "stories": 135,
+    "views_medio": 16.0,
+    "alcance_medio": 12.8,
+    "views_total": 2091,
     "respostas": 0,
     "visitas_perfil": 9,
     "saidas_pct": 10.3
