@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22 04:49",
+ "atualizado": "2026-12-23 04:42",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -460,8 +460,8 @@
      "data": "2026-12-22",
      "hora": "18:30",
      "tema": "Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IP",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-22 18:32",
      "img": "postagens/2026-12-22-story-dd188422/01.jpg"
     },
     {
@@ -469,8 +469,8 @@
      "data": "2026-12-22",
      "hora": "11:30",
      "tema": "Tênis Nike Air Max Excee Masculino",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-22 11:31",
      "img": "postagens/2026-12-22-story-38c4ede0/01.jpg"
     },
     {
