@@ -1,22 +1,22 @@
 {
- "gerado": "2026-12-23 06:01",
+ "gerado": "2026-12-23 13:53",
  "contagem": {
-  "MEDIO": 15,
-  "INFO": 3,
-  "ALTO": 2
+  "MEDIO": 14,
+  "ALTO": 2,
+  "INFO": 3
  },
  "achados": [
   {
    "nivel": "MEDIO",
    "area": "publicação",
-   "texto": "2026-12-23-lego-classic-magalu está só 'planejado' para 2026-12-23 12:30 (não vai sair sozinho)",
+   "texto": "2026-12-24-ano-novo-ceia-e-casa está só 'planejado' para 2026-12-24 12:30 (não vai sair sozinho)",
    "acao": "aprovar (agendado) ou cancelar"
   },
   {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "2026-12-24-ano-novo-ceia-e-casa está só 'planejado' para 2026-12-24 12:30 (não vai sair sozinho)",
-   "acao": "aprovar (agendado) ou cancelar"
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-26-story-e1a04228 (2026-12-26 11:30) vai ser BLOQUEADO: preço de e1a04228 conferido há 8 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
    "nivel": "INFO",
@@ -119,12 +119,6 @@
    "area": "calendário",
    "texto": "2026-12-25 sem post de produto, Reel",
    "acao": "completar a programação"
-  },
-  {
-   "nivel": "ALTO",
-   "area": "robôs",
-   "texto": "fluxo 'pages build and deployment' falhou 1 vez(es) nas últimas 26 h",
-   "acao": "abrir o log da execução"
   }
  ]
 }
