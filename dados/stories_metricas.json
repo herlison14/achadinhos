@@ -4281,8 +4281,8 @@
     "53348138"
    ],
    "tema": "Story: Árvore de Natal Pinheiro com Neve Store VM",
-   "lido_em": "2026-12-24 12:57",
-   "horas_no_ar": 18.4,
+   "lido_em": "2026-12-24 18:37",
+   "horas_no_ar": 24,
    "views": 31,
    "reach": 25,
    "replies": 0,
@@ -4305,22 +4305,41 @@
     "28b9a809"
    ],
    "tema": "Story: Garrafa de Metal Limão, branca",
-   "lido_em": "2026-12-24 12:57",
-   "horas_no_ar": 1.4,
-   "views": 11,
-   "reach": 10,
+   "lido_em": "2026-12-24 18:37",
+   "horas_no_ar": 7.1,
+   "views": 19,
+   "reach": 19,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "swipe_forward": 2,
-    "tap_forward": 7
+    "tap_exit": 1,
+    "swipe_forward": 5,
+    "tap_forward": 12
    }
+  },
+  "2026-12-24-story-site": {
+   "publicado_em": "2026-12-24 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-24 18:37",
+   "horas_no_ar": 0.1,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-24 12:57",
+ "atualizado": "2026-12-24 18:37",
  "resumo": {
   "stories_com_leitura_final": 149,
   "por_dia": [
