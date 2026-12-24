@@ -4259,8 +4259,8 @@
     "ac9888b2"
    ],
    "tema": "Story: Fone de ouvido JBL Tune 520BT, Bluetooth, branco",
-   "lido_em": "2026-12-24 04:55",
-   "horas_no_ar": 17.4,
+   "lido_em": "2026-12-24 12:57",
+   "horas_no_ar": 24,
    "views": 26,
    "reach": 26,
    "replies": 0,
@@ -4281,25 +4281,48 @@
     "53348138"
    ],
    "tema": "Story: Árvore de Natal Pinheiro com Neve Store VM",
-   "lido_em": "2026-12-24 04:55",
-   "horas_no_ar": 10.4,
-   "views": 26,
-   "reach": 21,
+   "lido_em": "2026-12-24 12:57",
+   "horas_no_ar": 18.4,
+   "views": 31,
+   "reach": 25,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 21,
+    "swipe_forward": 3,
+    "tap_exit": 2
+   }
+  },
+  "2026-12-24-story-28b9a809": {
+   "publicado_em": "2026-12-24 11:31",
+   "hora": "11:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "28b9a809"
+   ],
+   "tema": "Story: Garrafa de Metal Limão, branca",
+   "lido_em": "2026-12-24 12:57",
+   "horas_no_ar": 1.4,
+   "views": 11,
+   "reach": 10,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 2,
-    "swipe_forward": 3,
-    "tap_forward": 17
+    "swipe_forward": 2,
+    "tap_forward": 7
    }
   }
  },
- "atualizado": "2026-12-24 04:55",
+ "atualizado": "2026-12-24 12:57",
  "resumo": {
-  "stories_com_leitura_final": 147,
+  "stories_com_leitura_final": 149,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4670,6 +4693,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 7.4
+   },
+   {
+    "nome": "2026-12-23",
+    "stories": 2,
+    "views_medio": 28.5,
+    "alcance_medio": 25.5,
+    "views_total": 57,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 6.5
    }
   ],
   "por_hora": [
@@ -4715,10 +4748,10 @@
    },
    {
     "nome": "11:30",
-    "stories": 30,
-    "views_medio": 17.8,
-    "alcance_medio": 15.0,
-    "views_total": 533,
+    "stories": 31,
+    "views_medio": 18.0,
+    "alcance_medio": 15.4,
+    "views_total": 559,
     "respostas": 0,
     "visitas_perfil": 4,
     "saidas_pct": 10.0
@@ -4755,13 +4788,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 29,
-    "views_medio": 20.5,
-    "alcance_medio": 17.7,
-    "views_total": 574,
+    "stories": 30,
+    "views_medio": 20.9,
+    "alcance_medio": 17.9,
+    "views_total": 605,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.6
+    "saidas_pct": 10.4
    },
    {
     "nome": "20:15",
@@ -4817,13 +4850,13 @@
    },
    {
     "nome": "CASA",
-    "stories": 14,
-    "views_medio": 19.4,
-    "alcance_medio": 14.7,
-    "views_total": 272,
+    "stories": 15,
+    "views_medio": 20.2,
+    "alcance_medio": 15.4,
+    "views_total": 303,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.2
+    "saidas_pct": 8.9
    },
    {
     "nome": "BELEZA",
@@ -4837,10 +4870,10 @@
    },
    {
     "nome": "TECH",
-    "stories": 10,
-    "views_medio": 13.9,
-    "alcance_medio": 10.4,
-    "views_total": 125,
+    "stories": 11,
+    "views_medio": 15.1,
+    "alcance_medio": 12.0,
+    "views_total": 151,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 11.4
@@ -4879,13 +4912,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 136,
-    "views_medio": 16.1,
-    "alcance_medio": 12.9,
-    "views_total": 2120,
+    "stories": 138,
+    "views_medio": 16.2,
+    "alcance_medio": 13.1,
+    "views_total": 2177,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.2
+    "saidas_pct": 10.1
    }
   ],
   "menos_de_5": 3
