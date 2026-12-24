@@ -4259,21 +4259,45 @@
     "ac9888b2"
    ],
    "tema": "Story: Fone de ouvido JBL Tune 520BT, Bluetooth, branco",
-   "lido_em": "2026-12-23 17:15",
-   "horas_no_ar": 5.7,
-   "views": 19,
-   "reach": 19,
+   "lido_em": "2026-12-23 21:56",
+   "horas_no_ar": 10.4,
+   "views": 24,
+   "reach": 23,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 18
+    "tap_forward": 21
+   }
+  },
+  "2026-12-23-story-53348138": {
+   "publicado_em": "2026-12-23 18:32",
+   "hora": "18:30",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "53348138"
+   ],
+   "tema": "Story: Árvore de Natal Pinheiro com Neve Store VM",
+   "lido_em": "2026-12-23 21:56",
+   "horas_no_ar": 3.4,
+   "views": 22,
+   "reach": 15,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 1,
+   "navegacao": {
+    "tap_forward": 11,
+    "swipe_forward": 3,
+    "tap_exit": 2
    }
   }
  },
- "atualizado": "2026-12-23 17:15",
+ "atualizado": "2026-12-23 21:56",
  "resumo": {
   "stories_com_leitura_final": 147,
   "por_dia": [
