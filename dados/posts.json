@@ -9616,11 +9616,13 @@
    "postagens/2026-12-24-story-28b9a809/01.jpg"
   ],
   "legenda": "Story: Garrafa de Metal Limão, branca: R$ 49,99 (conferido em 18/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 279
+  "num": 279,
+  "ig_id": "18116270513183576",
+  "publicado_em": "2026-12-24 11:31"
  },
  {
   "id": "2026-12-25-story-3428bdb1",
