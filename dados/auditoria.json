@@ -1,15 +1,15 @@
 {
- "gerado": "2026-12-24 06:15",
+ "gerado": "2026-12-24 13:54",
  "contagem": {
   "MEDIO": 15,
-  "INFO": 3,
-  "ALTO": 1
+  "ALTO": 2,
+  "INFO": 3
  },
  "achados": [
   {
    "nivel": "MEDIO",
    "area": "publicação",
-   "texto": "2026-12-24-ano-novo-ceia-e-casa está só 'planejado' para 2026-12-24 12:30 (não vai sair sozinho)",
+   "texto": "2026-12-26-virada-de-branco está só 'planejado' para 2026-12-26 12:30 (não vai sair sozinho)",
    "acao": "aprovar (agendado) ou cancelar"
   },
   {
@@ -17,6 +17,12 @@
    "area": "publicação",
    "texto": "sem Story em 2026-12-26 às 11:30, 18:30",
    "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
+  },
+  {
+   "nivel": "ALTO",
+   "area": "pré-voo",
+   "texto": "2026-12-27-story-102dd862 (2026-12-27 11:30) vai ser BLOQUEADO: preço de 102dd862 conferido há 8 dias (máximo 7)",
+   "acao": "reconferir o preço / ajustar a legenda antes do horário"
   },
   {
    "nivel": "INFO",
