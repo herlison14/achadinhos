@@ -1297,56 +1297,57 @@
  },
  {
   "id": "2027-01-29-reel-mascote-ferramentas",
-  "data_alvo": "2027-01-29",
+  "data_alvo": "2027-01-09",
   "hora": "20:00",
   "status": "ideia",
-  "tema": "Binguinho organiza a caixa de ferramentas",
-  "cena": "guarda martelo, chave de fenda e alicate na caixa de ferramentas e fecha a tampa",
+  "tema": "Binguinho guarda as ferramentas e risca a lista de achadinhos do ano novo",
+  "cena": "guarda o martelo e a chave de fenda na caixa, fecha a tampa e risca o primeiro item de uma lista de papel lisa",
   "clipes": [
    {
     "duracao_s": 9,
-    "cenario": "uma bancada clara de garagem com uma caixa de ferramentas aberta e um martelo, uma chave de fenda e um alicate lisos espalhados ao lado",
+    "cenario": "uma bancada clara de garagem com uma caixa de ferramentas aberta, um martelo liso e uma chave de fenda lisa ao lado, uma lista de papel branco liso e um lápis em cima da bancada",
     "acao": [
      {
       "de": 0,
       "ate": 3,
-      "texto": "o Binguinho olha as ferramentas espalhadas na bancada e coloca as mãos na cintura"
+      "texto": "o Binguinho entra no quadro, olha o martelo e a chave de fenda na bancada e coloca as mãos na cintura"
      },
      {
       "de": 3,
       "ate": 7,
-      "texto": "ele pega as ferramentas uma de cada vez e as encaixa dentro da caixa"
+      "texto": "ele pega o martelo e a chave de fenda, um de cada vez, e os encaixa dentro da caixa"
      },
      {
       "de": 7,
       "ate": 9,
-      "texto": "ele dá um passo para trás e admira a caixa arrumada"
+      "texto": "ele dá um passo para trás e admira a caixa arrumada, sorrindo"
      }
     ],
-    "fala": "Cada ferramenta no seu lugar!",
+    "fala": "Ferramentas no lugar, ano novo chegando!",
     "fala_em_s": 2
    },
    {
     "duracao_s": 8,
-    "cenario": "a mesma bancada clara de garagem, com a caixa de ferramentas aberta e as ferramentas já guardadas dentro dela",
+    "cenario": "a mesma bancada clara de garagem, com a caixa de ferramentas arrumada, a lista de papel branco liso e o lápis",
     "acao": [
      {
       "de": 0,
       "ate": 4,
-      "texto": "ele ajeita a última ferramenta dentro da caixa e baixa a tampa devagar até fechar"
+      "texto": "ele baixa a tampa da caixa até fechar e pega o lápis com as duas mãos"
      },
      {
       "de": 4,
       "ate": 8,
-      "texto": "ele encosta na caixa fechada, cruza os braços e sorri para a câmera"
+      "texto": "ele risca o primeiro item da lista de papel, levanta o polegar e sorri para a câmera"
      }
     ],
-    "fala": "Agora ficou fácil de achar!",
-    "fala_em_s": 3
+    "fala": "Confira o preço com data no site!",
+    "fala_em_s": 2
    }
   ],
-  "legenda": "Ferramenta guardada no lugar certo poupa tempo na hora do conserto 🔧 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #ferramentas #linknabio #binguinho",
-  "criado": "2026-12-17"
+  "legenda": "Caixa de ferramentas arrumada e lista de achadinhos do ano novo começando 🔧📝 Passa no link da bio e confere as ofertas com o preço conferido e a data no site.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #ofertas #linknabio #binguinho",
+  "criado": "2026-12-17",
+  "enviado_em": "2026-12-24 20:30"
  },
  {
   "id": "2027-02-01-reel-mascote-carregadores",
