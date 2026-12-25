@@ -4305,19 +4305,19 @@
     "28b9a809"
    ],
    "tema": "Story: Garrafa de Metal Limão, branca",
-   "lido_em": "2026-12-24 22:54",
-   "horas_no_ar": 11.4,
-   "views": 24,
-   "reach": 24,
+   "lido_em": "2026-12-25 06:33",
+   "horas_no_ar": 19.0,
+   "views": 33,
+   "reach": 32,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 15,
-    "swipe_forward": 7,
-    "tap_exit": 1
+    "tap_exit": 2,
+    "swipe_forward": 9,
+    "tap_forward": 19
    }
   },
   "2026-12-24-story-site": {
@@ -4327,25 +4327,25 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-24 22:54",
-   "horas_no_ar": 4.4,
-   "views": 17,
-   "reach": 15,
+   "lido_em": "2026-12-25 06:33",
+   "horas_no_ar": 12.0,
+   "views": 25,
+   "reach": 22,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 12,
+    "tap_exit": 3,
     "swipe_forward": 1,
-    "tap_exit": 2
+    "tap_forward": 18
    }
   }
  },
- "atualizado": "2026-12-24 22:54",
+ "atualizado": "2026-12-25 06:33",
  "resumo": {
-  "stories_com_leitura_final": 149,
+  "stories_com_leitura_final": 150,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4726,6 +4726,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 6.5
+   },
+   {
+    "nome": "2026-12-24",
+    "stories": 1,
+    "views_medio": 33.0,
+    "alcance_medio": 32.0,
+    "views_total": 33,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 6.1
    }
   ],
   "por_hora": [
@@ -4771,13 +4781,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 31,
-    "views_medio": 18.0,
-    "alcance_medio": 15.4,
-    "views_total": 559,
+    "stories": 32,
+    "views_medio": 18.5,
+    "alcance_medio": 15.9,
+    "views_total": 592,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 10.0
+    "saidas_pct": 9.7
    },
    {
     "nome": "13:15",
@@ -4903,13 +4913,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 67,
-    "views_medio": 12.8,
-    "alcance_medio": 10.5,
-    "views_total": 816,
+    "stories": 68,
+    "views_medio": 13.1,
+    "alcance_medio": 10.8,
+    "views_total": 849,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 9.8
+    "saidas_pct": 9.5
    }
   ],
   "por_tipo": [
@@ -4935,13 +4945,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 138,
-    "views_medio": 16.2,
-    "alcance_medio": 13.1,
-    "views_total": 2177,
+    "stories": 139,
+    "views_medio": 16.4,
+    "alcance_medio": 13.2,
+    "views_total": 2210,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.1
+    "saidas_pct": 10.0
    }
   ],
   "menos_de_5": 3
