@@ -1,113 +1,113 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "reel",
-   "posts": 13,
-   "alcance_medio": 21.1,
-   "views_medio": 31.2,
-   "nota_media": 21.5,
+   "posts": 14,
+   "alcance_medio": 21.0,
+   "views_medio": 32.1,
+   "nota_media": 21.6,
    "confiavel": true
   },
   {
    "nome": "carrossel",
-   "posts": 17,
-   "alcance_medio": 19.6,
-   "views_medio": 72.4,
-   "nota_media": 20.5,
+   "posts": 16,
+   "alcance_medio": 19.8,
+   "views_medio": 73.4,
+   "nota_media": 20.4,
    "confiavel": true
   }
  ],
  "por_objetivo": [
   {
    "nome": "compartilhar",
-   "posts": 4,
-   "alcance_medio": 33.5,
-   "views_medio": 50.2,
-   "nota_media": 33.8,
+   "posts": 5,
+   "alcance_medio": 29.6,
+   "views_medio": 45.0,
+   "nota_media": 30.0,
    "confiavel": true
   },
   {
    "nome": "produto",
-   "posts": 4,
-   "alcance_medio": 22.2,
-   "views_medio": 81.5,
-   "nota_media": 23.8,
+   "posts": 3,
+   "alcance_medio": 22.3,
+   "views_medio": 84.0,
+   "nota_media": 23.0,
    "confiavel": true
   },
   {
    "nome": "visita",
    "posts": 4,
-   "alcance_medio": 19.2,
-   "views_medio": 68.8,
-   "nota_media": 21.0,
+   "alcance_medio": 20.5,
+   "views_medio": 75.8,
+   "nota_media": 22.2,
    "confiavel": true
   },
   {
    "nome": "salvar",
    "posts": 10,
-   "alcance_medio": 16.5,
-   "views_medio": 38.0,
-   "nota_media": 17.0,
+   "alcance_medio": 17.0,
+   "views_medio": 39.5,
+   "nota_media": 17.6,
    "confiavel": true
   },
   {
    "nome": "enviar",
    "posts": 6,
-   "alcance_medio": 16.5,
-   "views_medio": 50.0,
-   "nota_media": 16.7,
+   "alcance_medio": 16.8,
+   "views_medio": 52.0,
+   "nota_media": 17.0,
    "confiavel": true
   },
   {
    "nome": "comentar",
    "posts": 2,
-   "alcance_medio": 22.0,
-   "views_medio": 77.0,
-   "nota_media": 22.5,
+   "alcance_medio": 21.0,
+   "views_medio": 68.5,
+   "nota_media": 21.0,
    "confiavel": false
   }
  ],
  "por_hora": [
   {
    "nome": "12:30",
-   "posts": 4,
-   "alcance_medio": 22.2,
-   "views_medio": 81.5,
-   "nota_media": 23.8,
+   "posts": 3,
+   "alcance_medio": 22.3,
+   "views_medio": 84.0,
+   "nota_media": 23.0,
    "confiavel": true
   },
   {
    "nome": "20:00",
-   "posts": 13,
-   "alcance_medio": 21.1,
-   "views_medio": 31.2,
-   "nota_media": 21.5,
-   "confiavel": true
-  },
-  {
-   "nome": "17:30",
-   "posts": 3,
-   "alcance_medio": 20.0,
-   "views_medio": 73.7,
-   "nota_media": 20.3,
+   "posts": 14,
+   "alcance_medio": 21.0,
+   "views_medio": 32.1,
+   "nota_media": 21.6,
    "confiavel": true
   },
   {
    "nome": "10:30",
    "posts": 5,
-   "alcance_medio": 18.6,
-   "views_medio": 68.4,
-   "nota_media": 20.0,
+   "alcance_medio": 19.8,
+   "views_medio": 75.2,
+   "nota_media": 21.2,
+   "confiavel": true
+  },
+  {
+   "nome": "17:30",
+   "posts": 4,
+   "alcance_medio": 20.2,
+   "views_medio": 72.0,
+   "nota_media": 20.5,
    "confiavel": true
   },
   {
    "nome": "14:30",
-   "posts": 4,
-   "alcance_medio": 19.5,
-   "views_medio": 71.5,
-   "nota_media": 19.8,
+   "posts": 3,
+   "alcance_medio": 18.3,
+   "views_medio": 67.7,
+   "nota_media": 18.3,
    "confiavel": true
   },
   {
@@ -137,18 +137,10 @@
    "nota": 29
   },
   {
-   "id": "2026-12-11-cozinha-magalu",
+   "id": "2026-12-23-faltam-2-dias-por-categoria",
    "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "12:30",
-   "alcance": 24,
-   "nota": 28
-  },
-  {
-   "id": "2026-12-11-ano-novo-o-que-quer-ver",
-   "formato": "carrossel",
-   "objetivo": "comentar",
-   "hora": "14:30",
+   "objetivo": "visita",
+   "hora": "10:30",
    "alcance": 23,
    "nota": 24
   },
@@ -159,18 +151,26 @@
    "hora": "10:30",
    "alcance": 20,
    "nota": 23
+  },
+  {
+   "id": "2026-12-24-presente-mais-dificil",
+   "formato": "carrossel",
+   "objetivo": "comentar",
+   "hora": "17:30",
+   "alcance": 21,
+   "nota": 21
   }
  ],
  "seguidores": {
-  "hoje": 634,
-  "ontem": 631,
-  "variacao_dia": 3,
-  "variacao_7_dias": 79
+  "hoje": 632,
+  "ontem": 634,
+  "variacao_dia": -2,
+  "variacao_7_dias": 76
  },
  "dicas": [
-  "Melhor formato até agora: reel (nota média 21.5 em 13 posts).",
-  "Melhor objetivo até agora: compartilhar (nota média 33.8 em 4 posts).",
-  "Melhor horário até agora: 12:30 (nota média 23.8 em 4 posts).",
+  "Melhor formato até agora: reel (nota média 21.6 em 14 posts).",
+  "Melhor objetivo até agora: compartilhar (nota média 30.0 em 5 posts).",
+  "Melhor horário até agora: 12:30 (nota média 23.0 em 3 posts).",
   "Nenhum post teve salvamento ou envio ainda: priorizar conteúdo que vale guardar (listas, comparativos, calendário de datas) e CTA claro de salvar/enviar."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
