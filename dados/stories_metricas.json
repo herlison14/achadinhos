@@ -4327,8 +4327,8 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-25 13:53",
-   "horas_no_ar": 19.4,
+   "lido_em": "2026-12-25 19:13",
+   "horas_no_ar": 24,
    "views": 33,
    "reach": 30,
    "replies": 0,
@@ -4351,21 +4351,43 @@
     "3428bdb1"
    ],
    "tema": "Story: Power Bank Universal Geonav, 10000 mAh, Preto",
-   "lido_em": "2026-12-25 13:53",
-   "horas_no_ar": 2.4,
-   "views": 9,
-   "reach": 7,
+   "lido_em": "2026-12-25 19:13",
+   "horas_no_ar": 7.7,
+   "views": 27,
+   "reach": 22,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
-    "tap_forward": 8
+    "tap_forward": 20,
+    "tap_exit": 3,
+    "swipe_forward": 2
    }
+  },
+  "2026-12-25-story-357d5c72": {
+   "publicado_em": "2026-12-25 18:31",
+   "hora": "18:30",
+   "area": "CASA",
+   "tipo": "oferta",
+   "produtos": [
+    "357d5c72"
+   ],
+   "tema": "Story: Labirinto Magnético de Madeira Brinquedo Educativo",
+   "lido_em": "2026-12-25 19:13",
+   "horas_no_ar": 0.7,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-25 13:53",
+ "atualizado": "2026-12-25 19:13",
  "resumo": {
   "stories_com_leitura_final": 151,
   "por_dia": [
