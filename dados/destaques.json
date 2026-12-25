@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25 04:58",
+ "atualizado": "2026-12-25 14:20",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -239,8 +239,8 @@
      "data": "2026-12-25",
      "hora": "11:30",
      "tema": "Power Bank Universal Geonav, 10000 mAh, Preto",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-25 11:31",
      "img": "postagens/2026-12-25-story-3428bdb1/01.jpg"
     },
     {
@@ -437,6 +437,42 @@
   {
    "nome": "MODA",
    "stories": [
+    {
+     "id": "2026-12-28-story-5f05ad44",
+     "data": "2026-12-28",
+     "hora": "18:30",
+     "tema": "Tênis Feminino Santa Lolla Cadarco Branco",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-28-story-5f05ad44/01.jpg"
+    },
+    {
+     "id": "2026-12-28-story-f2eb6fcf",
+     "data": "2026-12-28",
+     "hora": "11:30",
+     "tema": "Camiseta Feminina de Algodão Peruano Manga Curta Listrada Bá",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-28-story-f2eb6fcf/01.jpg"
+    },
+    {
+     "id": "2026-12-27-story-fc3cfae6",
+     "data": "2026-12-27",
+     "hora": "11:30",
+     "tema": "Camiseta Notificação Reserva, branca",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-27-story-fc3cfae6/01.jpg"
+    },
+    {
+     "id": "2026-12-26-story-d560aa1e",
+     "data": "2026-12-26",
+     "hora": "18:30",
+     "tema": "Camiseta Masculina de Algodão Básica Manga Curta, branca",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-26-story-d560aa1e/01.jpg"
+    },
     {
      "id": "2026-12-26-story-e1a04228",
      "data": "2026-12-26",
@@ -1888,9 +1924,18 @@
      "data": "2026-12-27",
      "hora": "11:30",
      "tema": "LEGO Classic Maleta da Criatividade 213 Peças",
-     "status": "agendado",
+     "status": "cancelado",
      "publicado_em": null,
      "img": "postagens/2026-12-27-story-102dd862/01.jpg"
+    },
+    {
+     "id": "2026-12-26-story-dcf4aecd",
+     "data": "2026-12-26",
+     "hora": "11:30",
+     "tema": "Sapateira 4 Andares Organizador de Calçados para 8 Pares",
+     "status": "agendado",
+     "publicado_em": null,
+     "img": "postagens/2026-12-26-story-dcf4aecd/01.jpg"
     },
     {
      "id": "2026-12-25-story-357d5c72",

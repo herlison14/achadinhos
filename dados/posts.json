@@ -9090,7 +9090,7 @@
    "fc3cfae6",
    "5f05ad44"
   ],
-  "legenda": "Virada de branco 🤍 C&A, Reserva e Dafiti, de R$ 49,99 a R$ 119,99\n1. Camiseta Masculina de Algodão Básica, branca: R$ 49,99 (C&A)\n2. Blusa Peplum Feminina sem Alça, off white: R$ 69,99 (C&A)\n3. Camiseta Feminina de Algodão Peruano Listrada, branca: R$ 89,99 (C&A)\n4. Camiseta Notificação Reserva, branca: R$ 109,00 (Reserva)\n5. Tênis Feminino Santa Lolla Cadarço, branco: R$ 119,99 (Dafiti)\nLink na bio. Salve pra comprar depois.\nPreços conferidos em 08/12/2026 (C&A, Reserva e Dafiti). Valores, tamanhos e estoque podem mudar: confira na loja antes de pagar.\n🔗 Link na bio → produto Nº 268\nPublicidade: links de afiliado\n#anonovo #reveillon #modafeminina #achadinhos #achadinhosdobinga",
+  "legenda": "Virada de branco 🤍 C&A, Reserva e Dafiti, de R$ 29,99 a R$ 129,99\n1. Camiseta Masculina de Algodão Básica, branca: R$ 29,99 (C&A)\n2. Blusa Peplum Feminina sem Alça, off white: R$ 69,99 (C&A)\n3. Camiseta Feminina de Algodão Peruano Listrada, branca: R$ 89,99 (C&A)\n4. Camiseta Notificação Reserva, branca: R$ 109,00 (Reserva)\n5. Tênis Feminino Santa Lolla Cadarço, branco: R$ 129,99 (Dafiti)\nLink na bio. Salve pra comprar depois.\nPreços conferidos em 25/12/2026 (C&A, Reserva e Dafiti). Valores, tamanhos e estoque podem mudar: confira na loja antes de pagar.\n🔗 Link na bio → produto Nº 268\nPublicidade: links de afiliado\n#anonovo #reveillon #modafeminina #achadinhos #achadinhosdobinga",
   "canal": "ig",
   "status": "planejado",
   "nota": "Criado em 14/12/2026 pela rotina /ig-tudo SEM Chrome (nao foi possivel reconferir precos). Precos conferidos em 08/12/2026. So virar agendado depois de reconferir cada preco (maximo 7 dias) e ajustar legenda e card.",
@@ -9664,7 +9664,7 @@
   "imagens": [
    "postagens/2026-12-25-story-357d5c72/01.jpg"
   ],
-  "legenda": "Story: Labirinto Magnético de Madeira Brinquedo Educativo: R$ 49,99 (conferido em 18/12/2026) — antes R$ 53,99, queda de 7% no histórico. Publicidade: links de afiliado.",
+  "legenda": "Story: Labirinto Magnético de Madeira Brinquedo Educativo: R$ 49,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
   "status": "agendado",
   "objetivo": "story",
   "sem_preco": false,
@@ -10052,5 +10052,105 @@
   "objetivo": "story",
   "sem_preco": true,
   "area": "OFERTAS"
+ },
+ {
+  "id": "2026-12-26-story-dcf4aecd",
+  "data": "2026-12-26",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Sapateira 4 Andares Organizador de Calçados para 8 Pares",
+  "produtos": [
+   "dcf4aecd"
+  ],
+  "imagens": [
+   "postagens/2026-12-26-story-dcf4aecd/01.jpg"
+  ],
+  "legenda": "Story: Sapateira 4 Andares Organizador de Calçados para 8 Pares: R$ 29,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "CASA",
+  "num": 285
+ },
+ {
+  "id": "2026-12-26-story-d560aa1e",
+  "data": "2026-12-26",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Camiseta Masculina de Algodão Básica Manga Curta, branca",
+  "produtos": [
+   "d560aa1e"
+  ],
+  "imagens": [
+   "postagens/2026-12-26-story-d560aa1e/01.jpg"
+  ],
+  "legenda": "Story: Camiseta Masculina de Algodão Básica Manga Curta, branca: R$ 29,99 (conferido em 25/12/2026) — antes R$ 49,99, queda de 40% no histórico. Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 286
+ },
+ {
+  "id": "2026-12-27-story-fc3cfae6",
+  "data": "2026-12-27",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Camiseta Notificação Reserva, branca",
+  "produtos": [
+   "fc3cfae6"
+  ],
+  "imagens": [
+   "postagens/2026-12-27-story-fc3cfae6/01.jpg"
+  ],
+  "legenda": "Story: Camiseta Notificação Reserva, branca: R$ 109,00 (conferido em 25/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 287
+ },
+ {
+  "id": "2026-12-28-story-f2eb6fcf",
+  "data": "2026-12-28",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Camiseta Feminina de Algodão Peruano Manga Curta Listrada Bá",
+  "produtos": [
+   "f2eb6fcf"
+  ],
+  "imagens": [
+   "postagens/2026-12-28-story-f2eb6fcf/01.jpg"
+  ],
+  "legenda": "Story: Camiseta Feminina de Algodão Peruano Manga Curta Listrada Básica, branca: R$ 89,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 288
+ },
+ {
+  "id": "2026-12-28-story-5f05ad44",
+  "data": "2026-12-28",
+  "hora": "18:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Tênis Feminino Santa Lolla Cadarco Branco",
+  "produtos": [
+   "5f05ad44"
+  ],
+  "imagens": [
+   "postagens/2026-12-28-story-5f05ad44/01.jpg"
+  ],
+  "legenda": "Story: Tênis Feminino Santa Lolla Cadarco Branco: R$ 129,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 289
  }
 ]
