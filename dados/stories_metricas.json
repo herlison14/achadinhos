@@ -4327,25 +4327,47 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-25 06:33",
-   "horas_no_ar": 12.0,
-   "views": 25,
-   "reach": 22,
+   "lido_em": "2026-12-25 13:53",
+   "horas_no_ar": 19.4,
+   "views": 33,
+   "reach": 30,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 3,
+    "tap_exit": 5,
     "swipe_forward": 1,
-    "tap_forward": 18
+    "tap_forward": 22
+   }
+  },
+  "2026-12-25-story-3428bdb1": {
+   "publicado_em": "2026-12-25 11:31",
+   "hora": "11:30",
+   "area": "TECH",
+   "tipo": "oferta",
+   "produtos": [
+    "3428bdb1"
+   ],
+   "tema": "Story: Power Bank Universal Geonav, 10000 mAh, Preto",
+   "lido_em": "2026-12-25 13:53",
+   "horas_no_ar": 2.4,
+   "views": 9,
+   "reach": 7,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 8
    }
   }
  },
- "atualizado": "2026-12-25 06:33",
+ "atualizado": "2026-12-25 13:53",
  "resumo": {
-  "stories_com_leitura_final": 150,
+  "stories_com_leitura_final": 151,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4729,13 +4751,13 @@
    },
    {
     "nome": "2026-12-24",
-    "stories": 1,
+    "stories": 2,
     "views_medio": 33.0,
-    "alcance_medio": 32.0,
-    "views_total": 33,
+    "alcance_medio": 31.0,
+    "views_total": 66,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 6.1
+    "saidas_pct": 10.6
    }
   ],
   "por_hora": [
@@ -4821,13 +4843,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 30,
-    "views_medio": 20.9,
-    "alcance_medio": 17.9,
-    "views_total": 605,
+    "stories": 31,
+    "views_medio": 21.3,
+    "alcance_medio": 18.3,
+    "views_total": 638,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.4
+    "saidas_pct": 10.7
    },
    {
     "nome": "20:15",
@@ -4863,13 +4885,13 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 11,
-    "views_medio": 32.5,
-    "alcance_medio": 23.7,
-    "views_total": 358,
+    "stories": 12,
+    "views_medio": 32.6,
+    "alcance_medio": 24.2,
+    "views_total": 391,
     "respostas": 0,
     "visitas_perfil": 1,
-    "saidas_pct": 9.0
+    "saidas_pct": 9.6
    },
    {
     "nome": "COZINHA",
@@ -4935,13 +4957,13 @@
    },
    {
     "nome": "sem_preco",
-    "stories": 8,
-    "views_medio": 18.9,
-    "alcance_medio": 16.6,
-    "views_total": 151,
+    "stories": 9,
+    "views_medio": 20.4,
+    "alcance_medio": 18.1,
+    "views_total": 184,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 12.0
+    "saidas_pct": 12.8
    },
    {
     "nome": "oferta",
