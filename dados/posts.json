@@ -9643,11 +9643,13 @@
    "postagens/2026-12-25-story-3428bdb1/01.jpg"
   ],
   "legenda": "Story: Power Bank Universal Geonav, 10000 mAh, Preto: R$ 79,99 (conferido em 19/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "TECH",
-  "num": 280
+  "num": 280,
+  "ig_id": "18106099247542837",
+  "publicado_em": "2026-12-25 11:31"
  },
  {
   "id": "2026-12-25-story-357d5c72",
