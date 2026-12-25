@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24 18:26",
+ "gerado": "2026-12-25 06:27",
  "contagem": {
   "MEDIO": 15,
   "ALTO": 2,
@@ -33,19 +33,19 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "434 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "437 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "10 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "9 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "151 itens já fora do site (mais de 30 dias)",
+   "texto": "152 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -111,12 +111,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-24 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-12-25 sem post de produto, Reel",
    "acao": "completar a programação"
   },
@@ -124,6 +118,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-26 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-27 sem post de produto, Reel",
    "acao": "completar a programação"
   }
  ]
