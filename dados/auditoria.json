@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-25 13:54",
+ "gerado": "2026-12-25 18:31",
  "contagem": {
-  "MEDIO": 17,
+  "MEDIO": 14,
   "INFO": 3,
   "ALTO": 1
  },
@@ -19,18 +19,6 @@
    "acao": "aprovar (agendado) ou cancelar"
   },
   {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-26 às 11:30, 18:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "sem Story em 2026-12-27 às 11:30",
-   "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
-  },
-  {
    "nivel": "INFO",
    "area": "telegram",
    "texto": "19 posts publicados durante o problema do token (05 a 12/11/2026) ficaram sem espelho no Telegram",
@@ -39,7 +27,7 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "437 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "434 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
@@ -70,12 +58,6 @@
    "nivel": "MEDIO",
    "area": "preços",
    "texto": "nenhum item da loja aliexpress conferido nos últimos 7 dias",
-   "acao": "incluir na próxima conferência"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "preços",
-   "texto": "nenhum item da loja dafiti conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
