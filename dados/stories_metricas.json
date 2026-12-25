@@ -4305,19 +4305,19 @@
     "28b9a809"
    ],
    "tema": "Story: Garrafa de Metal Limão, branca",
-   "lido_em": "2026-12-24 18:37",
-   "horas_no_ar": 7.1,
-   "views": 19,
-   "reach": 19,
+   "lido_em": "2026-12-24 22:54",
+   "horas_no_ar": 11.4,
+   "views": 24,
+   "reach": 24,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 1,
-    "swipe_forward": 5,
-    "tap_forward": 12
+    "tap_forward": 15,
+    "swipe_forward": 7,
+    "tap_exit": 1
    }
   },
   "2026-12-24-story-site": {
@@ -4327,19 +4327,23 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-24 18:37",
-   "horas_no_ar": 0.1,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-24 22:54",
+   "horas_no_ar": 4.4,
+   "views": 17,
+   "reach": 15,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 12,
+    "swipe_forward": 1,
+    "tap_exit": 2
+   }
   }
  },
- "atualizado": "2026-12-24 18:37",
+ "atualizado": "2026-12-24 22:54",
  "resumo": {
   "stories_com_leitura_final": 149,
   "por_dia": [
