@@ -9727,11 +9727,12 @@
    "postagens/2026-12-27-story-102dd862/01.jpg"
   ],
   "legenda": "Story: LEGO Classic Maleta da Criatividade 213 Peças: R$ 170,91 (conferido em 19/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "cancelado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 284
+  "num": 284,
+  "nota": "Preço vencido (conferido em 19/12); sem item conferido para trocar"
  },
  {
   "id": "2026-12-22-reel-natal-faltam-3",
