@@ -9666,11 +9666,13 @@
    "postagens/2026-12-25-story-357d5c72/01.jpg"
   ],
   "legenda": "Story: Labirinto Magnético de Madeira Brinquedo Educativo: R$ 49,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 281
+  "num": 281,
+  "ig_id": "18111410429198041",
+  "publicado_em": "2026-12-25 18:31"
  },
  {
   "id": "2026-12-26-story-e1a04228",
