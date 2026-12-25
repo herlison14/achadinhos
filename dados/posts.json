@@ -9287,14 +9287,15 @@
   "produtos": [],
   "sem_preco": true,
   "objetivo": "enviar",
-  "status": "agendado",
-  "nota": "Post de crescimento (sem preço), criado em 18/12/2026.",
+  "status": "publicado",
+  "nota": "já estava no perfil (não duplicou)",
   "imagens": [
    "postagens/2026-12-25-feliz-natal-pos-natal/01.jpg",
    "postagens/2026-12-25-feliz-natal-pos-natal/02.jpg",
    "postagens/2026-12-25-feliz-natal-pos-natal/03.jpg"
   ],
-  "legenda": "Feliz Natal! 🎄\n\nQue o dia seja leve e cheio de gente querida. Manda esse post pra quem você quer abraçar hoje.\n\nDepois da festa, guarde comprovante e embalagem dos presentes: ajuda se precisar de troca. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#feliznatal #natal #achadinhos #familia #dicasdecompra"
+  "legenda": "Feliz Natal! 🎄\n\nQue o dia seja leve e cheio de gente querida. Manda esse post pra quem você quer abraçar hoje.\n\nDepois da festa, guarde comprovante e embalagem dos presentes: ajuda se precisar de troca. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#feliznatal #natal #achadinhos #familia #dicasdecompra",
+  "ig_id": "18123796556016394"
  },
  {
   "id": "2026-12-26-guia-de-troca",
