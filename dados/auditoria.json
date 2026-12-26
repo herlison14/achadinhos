@@ -1,17 +1,11 @@
 {
- "gerado": "2026-12-26 05:58",
+ "gerado": "2026-12-26 17:20",
  "contagem": {
-  "MEDIO": 16,
+  "MEDIO": 15,
   "INFO": 3,
   "ALTO": 1
  },
  "achados": [
-  {
-   "nivel": "MEDIO",
-   "area": "publicação",
-   "texto": "2026-12-26-virada-de-branco está só 'planejado' para 2026-12-26 12:30 (não vai sair sozinho)",
-   "acao": "aprovar (agendado) ou cancelar"
-  },
   {
    "nivel": "MEDIO",
    "area": "publicação",
