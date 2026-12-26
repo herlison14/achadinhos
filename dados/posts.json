@@ -10073,11 +10073,13 @@
    "postagens/2026-12-26-story-dcf4aecd/01.jpg"
   ],
   "legenda": "Story: Sapateira 4 Andares Organizador de Calçados para 8 Pares: R$ 29,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "CASA",
-  "num": 285
+  "num": 285,
+  "ig_id": "18117655781184280",
+  "publicado_em": "2026-12-26 11:31"
  },
  {
   "id": "2026-12-26-story-d560aa1e",
