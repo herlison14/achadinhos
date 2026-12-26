@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-25 18:31",
+ "gerado": "2026-12-26 05:58",
  "contagem": {
-  "MEDIO": 14,
+  "MEDIO": 16,
   "INFO": 3,
   "ALTO": 1
  },
@@ -27,13 +27,13 @@
   {
    "nivel": "ALTO",
    "area": "preços",
-   "texto": "434 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
+   "texto": "450 de 476 itens sem conferência há mais de 7 dias (não vão a Instagram/Telegram)",
    "acao": "conferência diária pelo Chrome (tarefa das 11:07 precisa do computador ligado)"
   },
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "9 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "13 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
@@ -63,6 +63,12 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
+   "texto": "nenhum item da loja nike conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
    "texto": "nenhum item da loja docebeleza conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
@@ -76,6 +82,12 @@
    "nivel": "MEDIO",
    "area": "preços",
    "texto": "nenhum item da loja hope conferido nos últimos 7 dias",
+   "acao": "incluir na próxima conferência"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "preços",
+   "texto": "nenhum item da loja havaianas conferido nos últimos 7 dias",
    "acao": "incluir na próxima conferência"
   },
   {
@@ -99,12 +111,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-25 sem post de produto, Reel",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2026-12-26 sem post de produto",
    "acao": "completar a programação"
   },
@@ -112,6 +118,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2026-12-27 sem post de produto, Reel",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2026-12-28 sem post de produto",
    "acao": "completar a programação"
   }
  ]
