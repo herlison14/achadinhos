@@ -543,7 +543,7 @@
   "id": "2026-12-26-reel-mascote-enfeites",
   "data_alvo": "2026-12-26",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "descartada",
   "tema": "Binguinho guarda os enfeites de Natal",
   "cena": "guarda as bolinhas numa caixa de papelão e fecha a tampa",
   "clipes": [
@@ -1350,31 +1350,31 @@
   "enviado_em": "2026-12-24 20:30"
  },
  {
-  "id": "2027-02-01-reel-mascote-carregadores",
-  "data_alvo": "2027-02-01",
+  "id": "2027-01-10-reel-mascote-carregadores",
+  "data_alvo": "2027-01-10",
   "hora": "20:00",
   "status": "ideia",
-  "tema": "Binguinho organiza a gaveta de carregadores",
-  "cena": "enrola os fios de carregadores e guarda cada um numa caixa lisa dentro da gaveta",
+  "tema": "Binguinho enrola o fio do carregador novo e guarda na sacola de achadinhos",
+  "cena": "ele desembaraça um fio de carregador, enrola em círculo, põe numa caixinha lisa e coloca a caixinha dentro de uma sacolinha roxa de ofertas",
   "clipes": [
    {
     "duracao_s": 9,
-    "cenario": "uma mesa clara com uma gaveta aberta, três fios de carregador emaranhados e três caixinhas lisas e vazias ao lado",
+    "cenario": "uma mesa clara e lisa com um fio de carregador emaranhado, uma caixinha lisa e vazia e uma sacolinha roxa lisa ao lado, fundo claro liso",
     "acao": [
      {
       "de": 0,
       "ate": 3,
-      "texto": "o Binguinho olha para os fios emaranhados e balança a cabeça de leve"
+      "texto": "o Binguinho olha para o fio emaranhado e balança a cabeça de leve"
      },
      {
       "de": 3,
       "ate": 7,
-      "texto": "ele desembaraça um fio e o enrola em círculo com as duas mãos"
+      "texto": "ele desembaraça o fio e o enrola em círculo com as duas mãos"
      },
      {
       "de": 7,
       "ate": 9,
-      "texto": "ele coloca o fio enrolado dentro de uma caixinha e sorri"
+      "texto": "ele sorri segurando o fio enrolado"
      }
     ],
     "fala": "Fio enrolado não embola!",
@@ -1382,25 +1382,26 @@
    },
    {
     "duracao_s": 8,
-    "cenario": "a mesma mesa clara, com a gaveta aberta, uma caixinha cheia e os outros fios ainda soltos",
+    "cenario": "a mesma mesa clara e lisa, com a caixinha lisa aberta, a sacolinha roxa ao lado e o fio enrolado na mão dele",
     "acao": [
      {
       "de": 0,
       "ate": 4,
-      "texto": "ele enrola os outros dois fios e guarda cada um numa caixinha"
+      "texto": "ele coloca o fio enrolado dentro da caixinha e fecha a tampa"
      },
      {
       "de": 4,
       "ate": 8,
-      "texto": "ele alinha as três caixinhas na gaveta, fecha a gaveta e acena para a câmera"
+      "texto": "ele põe a caixinha dentro da sacolinha roxa, levanta a sacolinha sorrindo e acena para a câmera"
      }
     ],
-    "fala": "Agora é só abrir e achar!",
-    "fala_em_s": 3
+    "fala": "Achadinho guardado, é só levar!",
+    "fala_em_s": 2
    }
   ],
-  "legenda": "Fio no lugar, mesa em ordem 🔌 Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #casa #linknabio #binguinho",
-  "criado": "2026-12-18"
+  "legenda": "Fio no lugar, achadinho na sacola 🔌 No link da bio tem ofertas com preço conferido e data no site.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-18",
+  "enviado_em": "2026-12-26 20:35"
  },
  {
   "id": "2027-02-03-reel-mascote-cafe",
@@ -1457,7 +1458,7 @@
  },
  {
   "id": "2026-12-21-reel-mascote-lupa-presente",
-  "data_alvo": "2026-12-28",
+  "data_alvo": "2027-01-12",
   "hora": "20:00",
   "status": "ideia",
   "tema": "Binguinho confere o presente com uma lupa antes de embrulhar",
@@ -1567,7 +1568,7 @@
   "id": "2026-12-25-reel-mascote-caixa-natal",
   "data_alvo": "2026-12-25",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "descartada",
   "tema": "Binguinho abre a caixa grande na manhã de Natal",
   "cena": "ele abre uma caixa grande com laço dourado e saem brilhos e confete",
   "clipes": [
