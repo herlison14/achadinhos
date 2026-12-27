@@ -1404,57 +1404,58 @@
   "enviado_em": "2026-12-26 20:35"
  },
  {
-  "id": "2027-02-03-reel-mascote-cafe",
-  "data_alvo": "2027-02-03",
+  "id": "2026-12-30-reel-mascote-cafe-brinde",
+  "data_alvo": "2026-12-30",
   "hora": "20:00",
-  "status": "ideia",
-  "tema": "Binguinho arruma a mesa do café da manhã",
-  "cena": "põe xícaras, pães e uma jarra de suco na mesa da cozinha",
+  "status": "gerar",
+  "tema": "Binguinho brinda o ano novo com uma xícara de café e uma sacolinha de achadinhos",
+  "cena": "ele levanta a xícara num brinde na mesa do café da manhã e depois ergue uma sacolinha lisa de achadinhos",
   "clipes": [
    {
     "duracao_s": 9,
-    "cenario": "uma cozinha clara e ensolarada com uma mesa de madeira lisa, uma toalha de mesa lisa dobrada, duas xícaras lisas, uma cesta de pães e uma jarra de suco de laranja",
+    "cenario": "uma mesa de café da manhã clara com uma xícara lisa, um prato com pão e uma sacolinha de papel lisa ao lado, luz suave de manhã, parede clara ao fundo",
     "acao": [
      {
       "de": 0,
       "ate": 3,
-      "texto": "o Binguinho abre a toalha lisa e a estica sobre a mesa"
+      "texto": "o Binguinho aparece atrás da mesa, no alto do quadro, e olha sorrindo para a xícara"
      },
      {
       "de": 3,
-      "ate": 7,
-      "texto": "ele coloca as duas xícaras uma de cada lado da mesa"
+      "ate": 6,
+      "texto": "ele pega a xícara com as duas mãos e a levanta num brinde para a câmera"
      },
      {
-      "de": 7,
+      "de": 6,
       "ate": 9,
-      "texto": "ele ajeita a cesta de pães no centro e sorri"
+      "texto": "ele sorri de frente, mantendo a xícara erguida"
      }
     ],
-    "fala": "Café da manhã com calma!",
+    "fala": "Um brinde ao ano novo!",
     "fala_em_s": 2
    },
    {
     "duracao_s": 8,
-    "cenario": "a mesma cozinha ensolarada, com a mesa já posta com toalha, xícaras e cesta de pães, e a jarra de suco ainda ao lado",
+    "cenario": "a mesma mesa de café da manhã clara, com a mesma luz suave e a mesma parede clara ao fundo",
     "acao": [
      {
       "de": 0,
       "ate": 4,
-      "texto": "ele pega a jarra com as duas mãos e coloca no meio da mesa"
+      "texto": "ele apoia a xícara na mesa e ergue a sacolinha lisa com as duas mãos, animado"
      },
      {
       "de": 4,
       "ate": 8,
-      "texto": "ele se afasta um passo, olha a mesa pronta e acena para a câmera"
+      "texto": "ele sorri de frente e faz um sinal de joinha"
      }
     ],
-    "fala": "Bom dia, ano novo!",
-    "fala_em_s": 3
+    "fala": "Ano novo, achadinhos novos!",
+    "fala_em_s": 2
    }
   ],
-  "legenda": "Começar o dia com a mesa pronta faz diferença ☀️ Passa no link da bio e confere as ofertas com a data de conferência.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #organizacao #casa #linknabio #binguinho",
-  "criado": "2026-12-18"
+  "legenda": "Primeiro café do ano com a lista de achadinhos na cabeça ☕✨ No link da bio tem ofertas com a data de conferência do preço, sem pressa e sem susto.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-27",
+  "enviado_em": "2026-12-27 20:28"
  },
  {
   "id": "2026-12-21-reel-mascote-lupa-presente",
@@ -1620,7 +1621,7 @@
  },
  {
   "id": "2026-12-27-reel-mascote-aquece-ofertas",
-  "data_alvo": "2026-12-27",
+  "data_alvo": "2027-01-14",
   "hora": "20:00",
   "status": "gerar",
   "tema": "Binguinho se aquece para caçar as ofertas de ano novo",
@@ -1671,5 +1672,111 @@
   "legenda": "Depois do Natal, já dá para olhar o que vem por aí 🏃✨ No link da bio tem ofertas com a data de conferência do preço, sem pressa e sem susto.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
   "criado": "2026-12-19",
   "enviado_em": "2026-12-21 20:30"
+ },
+ {
+  "id": "2027-01-17-reel-mascote-carrinho",
+  "data_alvo": "2027-01-17",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho empurra o carrinho cheio de caixas coloridas atrás das ofertas do ano novo",
+  "cena": "ele empurra um carrinho de compras cheio de caixas lisas coloridas e dá um pulinho de alegria",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um corredor largo e claro de loja, com prateleiras lisas e desfocadas ao fundo e um carrinho de compras com caixas lisas coloridas, sem nenhum texto",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho entra no quadro empurrando o carrinho cheio de caixas coloridas"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "ele empurra o carrinho devagar para a frente, olhando animado para os lados"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele para o carrinho no centro e sorri de frente"
+     }
+    ],
+    "fala": "Hoje eu vim caçar ofertas!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo corredor largo e claro de loja, com o mesmo carrinho de caixas coloridas",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele dá um pulinho de alegria ao lado do carrinho, com os braços para o alto"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele se vira de frente, sorri e acena para a câmera"
+     }
+    ],
+    "fala": "Confira o preço com a data!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Carrinho cheio de curiosidade 🛒✨ No link da bio tem ofertas do ano novo com a data de conferência do preço, para você comprar com calma.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-27"
+ },
+ {
+  "id": "2027-01-19-reel-mascote-cofrinho",
+  "data_alvo": "2027-01-19",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho guarda moedas no cofrinho para as ofertas do ano novo",
+  "cena": "ele joga moedas lisas num cofrinho em formato de porquinho e balança o cofrinho feliz",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma mesa clara de madeira com um cofrinho rosa em formato de porquinho e algumas moedas douradas lisas, sem nenhum texto ou número, parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho aparece atrás da mesa, no alto do quadro, e pega uma moeda dourada lisa"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "ele coloca a moeda na fenda do cofrinho"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele sorri de frente, com as mãos apoiadas no cofrinho"
+     }
+    ],
+    "fala": "Guardando para as ofertas!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma mesa clara de madeira, com o mesmo cofrinho rosa e a mesma parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele levanta o cofrinho com as duas mãos e o balança de leve, feliz"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele apoia o cofrinho, sorri de frente e faz um sinal de joinha"
+     }
+    ],
+    "fala": "Planejar ajuda a comprar melhor!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Começar o ano com planejamento 🐷✨ No link da bio tem ofertas com a data de conferência do preço, para você comparar com calma.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-27"
  }
 ]
