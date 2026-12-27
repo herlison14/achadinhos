@@ -4424,24 +4424,49 @@
     "d560aa1e"
    ],
    "tema": "Story: Camiseta Masculina de Algodão Básica Manga Curta, branca",
-   "lido_em": "2026-12-27 11:01",
-   "horas_no_ar": 16.5,
-   "views": 18,
-   "reach": 17,
+   "lido_em": "2026-12-27 16:12",
+   "horas_no_ar": 21.7,
+   "views": 28,
+   "reach": 26,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 11,
+    "tap_exit": 1,
+    "tap_forward": 17,
+    "swipe_forward": 6
+   }
+  },
+  "2026-12-27-story-fc3cfae6": {
+   "publicado_em": "2026-12-27 11:31",
+   "hora": "11:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "fc3cfae6"
+   ],
+   "tema": "Story: Camiseta Notificação Reserva, branca",
+   "lido_em": "2026-12-27 16:12",
+   "horas_no_ar": 4.7,
+   "views": 17,
+   "reach": 15,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_exit": 2,
+    "tap_forward": 10,
     "swipe_forward": 4
    }
   }
  },
- "atualizado": "2026-12-27 11:01",
+ "atualizado": "2026-12-27 16:12",
  "resumo": {
-  "stories_com_leitura_final": 154,
+  "stories_com_leitura_final": 155,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4845,13 +4870,13 @@
    },
    {
     "nome": "2026-12-26",
-    "stories": 1,
-    "views_medio": 29.0,
-    "alcance_medio": 25.0,
-    "views_total": 29,
+    "stories": 2,
+    "views_medio": 28.5,
+    "alcance_medio": 25.5,
+    "views_total": 57,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 13.8
+    "saidas_pct": 8.8
    }
   ],
   "por_hora": [
@@ -4937,13 +4962,13 @@
    },
    {
     "nome": "18:30",
-    "stories": 32,
-    "views_medio": 21.6,
-    "alcance_medio": 18.6,
-    "views_total": 671,
+    "stories": 33,
+    "views_medio": 21.8,
+    "alcance_medio": 18.9,
+    "views_total": 699,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 10.4
+    "saidas_pct": 10.1
    },
    {
     "nome": "20:15",
@@ -5029,13 +5054,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 68,
-    "views_medio": 13.1,
-    "alcance_medio": 10.8,
-    "views_total": 849,
+    "stories": 69,
+    "views_medio": 13.3,
+    "alcance_medio": 11.1,
+    "views_total": 877,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 9.5
+    "saidas_pct": 9.3
    }
   ],
   "por_tipo": [
@@ -5061,13 +5086,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 142,
-    "views_medio": 16.7,
-    "alcance_medio": 13.5,
-    "views_total": 2306,
+    "stories": 143,
+    "views_medio": 16.8,
+    "alcance_medio": 13.6,
+    "views_total": 2334,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.1
+    "saidas_pct": 10.0
    }
   ],
   "menos_de_5": 3
