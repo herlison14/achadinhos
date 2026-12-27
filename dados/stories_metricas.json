@@ -4424,8 +4424,8 @@
     "d560aa1e"
    ],
    "tema": "Story: Camiseta Masculina de Algodão Básica Manga Curta, branca",
-   "lido_em": "2026-12-27 16:12",
-   "horas_no_ar": 21.7,
+   "lido_em": "2026-12-27 20:18",
+   "horas_no_ar": 24,
    "views": 28,
    "reach": 26,
    "replies": 0,
@@ -4448,10 +4448,10 @@
     "fc3cfae6"
    ],
    "tema": "Story: Camiseta Notificação Reserva, branca",
-   "lido_em": "2026-12-27 16:12",
-   "horas_no_ar": 4.7,
-   "views": 17,
-   "reach": 15,
+   "lido_em": "2026-12-27 20:18",
+   "horas_no_ar": 8.8,
+   "views": 24,
+   "reach": 22,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -4459,12 +4459,35 @@
    "total_interactions": 0,
    "navegacao": {
     "tap_exit": 2,
-    "tap_forward": 10,
-    "swipe_forward": 4
+    "tap_forward": 17,
+    "swipe_forward": 4,
+    "tap_back": 1
+   }
+  },
+  "2026-12-27-story-site": {
+   "publicado_em": "2026-12-27 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-27 20:18",
+   "horas_no_ar": 1.8,
+   "views": 11,
+   "reach": 11,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 7,
+    "tap_exit": 2,
+    "swipe_forward": 2
    }
   }
  },
- "atualizado": "2026-12-27 16:12",
+ "atualizado": "2026-12-27 20:18",
  "resumo": {
   "stories_com_leitura_final": 155,
   "por_dia": [
