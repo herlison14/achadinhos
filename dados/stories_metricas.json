@@ -4399,20 +4399,20 @@
     "dcf4aecd"
    ],
    "tema": "Story: Sapateira 4 Andares Organizador de Calçados para 8 Pares",
-   "lido_em": "2026-12-27 03:38",
-   "horas_no_ar": 16.1,
-   "views": 26,
-   "reach": 22,
+   "lido_em": "2026-12-27 11:01",
+   "horas_no_ar": 23.5,
+   "views": 29,
+   "reach": 25,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
-   "total_interactions": 0,
+   "total_interactions": 1,
    "navegacao": {
-    "tap_back": 1,
-    "tap_exit": 3,
-    "tap_forward": 14,
-    "swipe_forward": 3
+    "swipe_forward": 3,
+    "tap_forward": 16,
+    "tap_exit": 4,
+    "tap_back": 1
    }
   },
   "2026-12-26-story-d560aa1e": {
@@ -4424,10 +4424,10 @@
     "d560aa1e"
    ],
    "tema": "Story: Camiseta Masculina de Algodão Básica Manga Curta, branca",
-   "lido_em": "2026-12-27 03:38",
-   "horas_no_ar": 9.1,
-   "views": 14,
-   "reach": 13,
+   "lido_em": "2026-12-27 11:01",
+   "horas_no_ar": 16.5,
+   "views": 18,
+   "reach": 17,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -4435,13 +4435,13 @@
    "total_interactions": 0,
    "navegacao": {
     "tap_forward": 11,
-    "swipe_forward": 2
+    "swipe_forward": 4
    }
   }
  },
- "atualizado": "2026-12-27 03:38",
+ "atualizado": "2026-12-27 11:01",
  "resumo": {
-  "stories_com_leitura_final": 153,
+  "stories_com_leitura_final": 154,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4842,6 +4842,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 10.4
+   },
+   {
+    "nome": "2026-12-26",
+    "stories": 1,
+    "views_medio": 29.0,
+    "alcance_medio": 25.0,
+    "views_total": 29,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 13.8
    }
   ],
   "por_hora": [
@@ -4887,13 +4897,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 33,
-    "views_medio": 19.0,
-    "alcance_medio": 16.3,
-    "views_total": 626,
+    "stories": 34,
+    "views_medio": 19.3,
+    "alcance_medio": 16.6,
+    "views_total": 655,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 10.0
+    "saidas_pct": 10.2
    },
    {
     "nome": "13:15",
@@ -4978,6 +4988,16 @@
     "saidas_pct": 9.6
    },
    {
+    "nome": "CASA",
+    "stories": 17,
+    "views_medio": 21.5,
+    "alcance_medio": 16.7,
+    "views_total": 365,
+    "respostas": 0,
+    "visitas_perfil": 1,
+    "saidas_pct": 9.0
+   },
+   {
     "nome": "COZINHA",
     "stories": 22,
     "views_medio": 21.2,
@@ -4986,16 +5006,6 @@
     "respostas": 0,
     "visitas_perfil": 4,
     "saidas_pct": 11.4
-   },
-   {
-    "nome": "CASA",
-    "stories": 16,
-    "views_medio": 21.0,
-    "alcance_medio": 16.2,
-    "views_total": 336,
-    "respostas": 0,
-    "visitas_perfil": 1,
-    "saidas_pct": 8.6
    },
    {
     "nome": "BELEZA",
@@ -5051,13 +5061,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 141,
-    "views_medio": 16.6,
-    "alcance_medio": 13.4,
-    "views_total": 2277,
+    "stories": 142,
+    "views_medio": 16.7,
+    "alcance_medio": 13.5,
+    "views_total": 2306,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.0
+    "saidas_pct": 10.1
    }
   ],
   "menos_de_5": 3
