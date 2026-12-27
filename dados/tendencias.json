@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-26",
+ "gerado_em": "2026-12-27",
  "datas_proximas": [
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 6,
+   "dias": 5,
    "fase": "contagem",
    "pauta": "organização, casa, virada, metas"
   }
@@ -12,7 +12,7 @@
  "categorias_com_quedas": [
   {
    "categoria": "Moda, esporte e eletrônicos",
-   "quedas": 15
+   "quedas": 14
   },
   {
    "categoria": "Casa e cozinha",
