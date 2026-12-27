@@ -10119,11 +10119,13 @@
    "postagens/2026-12-27-story-fc3cfae6/01.jpg"
   ],
   "legenda": "Story: Camiseta Notificação Reserva, branca: R$ 109,00 (conferido em 25/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 287
+  "num": 287,
+  "ig_id": "18042668510847840",
+  "publicado_em": "2026-12-27 11:31"
  },
  {
   "id": "2026-12-28-story-f2eb6fcf",
