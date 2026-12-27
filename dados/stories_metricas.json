@@ -4399,19 +4399,20 @@
     "dcf4aecd"
    ],
    "tema": "Story: Sapateira 4 Andares Organizador de Calçados para 8 Pares",
-   "lido_em": "2026-12-26 21:08",
-   "horas_no_ar": 9.6,
-   "views": 19,
-   "reach": 17,
+   "lido_em": "2026-12-27 03:38",
+   "horas_no_ar": 16.1,
+   "views": 26,
+   "reach": 22,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 12,
+    "tap_back": 1,
     "tap_exit": 3,
-    "tap_back": 1
+    "tap_forward": 14,
+    "swipe_forward": 3
    }
   },
   "2026-12-26-story-d560aa1e": {
@@ -4423,22 +4424,22 @@
     "d560aa1e"
    ],
    "tema": "Story: Camiseta Masculina de Algodão Básica Manga Curta, branca",
-   "lido_em": "2026-12-26 21:08",
-   "horas_no_ar": 2.6,
-   "views": 6,
-   "reach": 6,
+   "lido_em": "2026-12-27 03:38",
+   "horas_no_ar": 9.1,
+   "views": 14,
+   "reach": 13,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 5,
-    "swipe_forward": 1
+    "tap_forward": 11,
+    "swipe_forward": 2
    }
   }
  },
- "atualizado": "2026-12-26 21:08",
+ "atualizado": "2026-12-27 03:38",
  "resumo": {
   "stories_com_leitura_final": 153,
   "por_dia": [
