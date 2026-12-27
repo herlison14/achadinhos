@@ -9092,8 +9092,8 @@
   ],
   "legenda": "Virada de branco 🤍 C&A, Reserva e Dafiti, de R$ 29,99 a R$ 129,99\n1. Camiseta Masculina de Algodão Básica, branca: R$ 29,99 (C&A)\n2. Blusa Peplum Feminina sem Alça, off white: R$ 69,99 (C&A)\n3. Camiseta Feminina de Algodão Peruano Listrada, branca: R$ 89,99 (C&A)\n4. Camiseta Notificação Reserva, branca: R$ 109,00 (Reserva)\n5. Tênis Feminino Santa Lolla Cadarço, branco: R$ 129,99 (Dafiti)\nLink na bio. Salve pra comprar depois.\nPreços conferidos em 25/12/2026 (C&A, Reserva e Dafiti). Valores, tamanhos e estoque podem mudar: confira na loja antes de pagar.\n🔗 Link na bio → produto Nº 268\nPublicidade: links de afiliado\n#anonovo #reveillon #modafeminina #achadinhos #achadinhosdobinga",
   "canal": "ig",
-  "status": "planejado",
-  "nota": "Criado em 14/12/2026 pela rotina /ig-tudo SEM Chrome (nao foi possivel reconferir precos). Precos conferidos em 08/12/2026. So virar agendado depois de reconferir cada preco (maximo 7 dias) e ajustar legenda e card.",
+  "status": "cancelado",
+  "nota": "Criado em 14/12/2026 pela rotina /ig-tudo SEM Chrome (nao foi possivel reconferir precos). Precos conferidos em 08/12/2026. So virar agendado depois de reconferir cada preco (maximo 7 dias) e ajustar legenda e card. CANCELADO em 27/12/2026 pelo controle: data passou sem ser agendado.",
   "imagens": [
    "postagens/2026-12-26-virada-de-branco/01.jpg",
    "postagens/2026-12-26-virada-de-branco/02.jpg",
@@ -10166,5 +10166,25 @@
   "sem_preco": false,
   "area": "MODA",
   "num": 289
+ },
+ {
+  "id": "2026-12-29-story-3b41cffd",
+  "data": "2026-12-29",
+  "hora": "11:30",
+  "formato": "story",
+  "canal": "ig",
+  "tema": "Story: Blusa Peplum Feminina sem Alça, off white",
+  "produtos": [
+   "3b41cffd"
+  ],
+  "imagens": [
+   "postagens/2026-12-29-story-3b41cffd/01.jpg"
+  ],
+  "legenda": "Story: Blusa Peplum Feminina sem Alça, off white: R$ 69,99 (conferido em 26/12/2026). Publicidade: links de afiliado.",
+  "status": "agendado",
+  "objetivo": "story",
+  "sem_preco": false,
+  "area": "MODA",
+  "num": 290
  }
 ]
