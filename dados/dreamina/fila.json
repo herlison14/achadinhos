@@ -595,7 +595,7 @@
  },
  {
   "id": "2026-12-28-reel-mascote-armario",
-  "data_alvo": "2027-01-03",
+  "data_alvo": "2027-01-17",
   "hora": "20:00",
   "status": "ideia",
   "tema": "Binguinho organiza o armário para o ano novo",
@@ -1675,9 +1675,9 @@
  },
  {
   "id": "2027-01-17-reel-mascote-carrinho",
-  "data_alvo": "2027-01-17",
+  "data_alvo": "2027-01-03",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "gerar",
   "tema": "Binguinho empurra o carrinho cheio de caixas coloridas atrás das ofertas do ano novo",
   "cena": "ele empurra um carrinho de compras cheio de caixas lisas coloridas e dá um pulinho de alegria",
   "clipes": [
@@ -1724,7 +1724,8 @@
    }
   ],
   "legenda": "Carrinho cheio de curiosidade 🛒✨ No link da bio tem ofertas do ano novo com a data de conferência do preço, para você comprar com calma.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
-  "criado": "2026-12-27"
+  "criado": "2026-12-27",
+  "enviado_em": "2026-12-28 20:30"
  },
  {
   "id": "2027-01-19-reel-mascote-cofrinho",
