@@ -10146,11 +10146,13 @@
    "postagens/2026-12-28-story-f2eb6fcf/01.jpg"
   ],
   "legenda": "Story: Camiseta Feminina de Algodão Peruano Manga Curta Listrada Básica, branca: R$ 89,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 288
+  "num": 288,
+  "ig_id": "18137019814793954",
+  "publicado_em": "2026-12-28 11:31"
  },
  {
   "id": "2026-12-28-story-5f05ad44",
