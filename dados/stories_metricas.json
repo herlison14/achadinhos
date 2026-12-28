@@ -4471,8 +4471,8 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-28 09:32",
-   "horas_no_ar": 15.0,
+   "lido_em": "2026-12-28 20:01",
+   "horas_no_ar": 24,
    "views": 21,
    "reach": 18,
    "replies": 0,
@@ -4486,11 +4486,56 @@
     "tap_exit": 2,
     "tap_forward": 14
    }
+  },
+  "2026-12-28-story-f2eb6fcf": {
+   "publicado_em": "2026-12-28 11:31",
+   "hora": "11:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "f2eb6fcf"
+   ],
+   "tema": "Story: Camiseta Feminina de Algodão Peruano Manga Curta Listrada Bá",
+   "lido_em": "2026-12-28 20:01",
+   "horas_no_ar": 8.5,
+   "views": 18,
+   "reach": 15,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_exit": 1,
+    "tap_back": 1,
+    "tap_forward": 12,
+    "swipe_forward": 1
+   }
+  },
+  "2026-12-28-story-5f05ad44": {
+   "publicado_em": "2026-12-28 18:31",
+   "hora": "18:30",
+   "area": "MODA",
+   "tipo": "oferta",
+   "produtos": [
+    "5f05ad44"
+   ],
+   "tema": "Story: Tênis Feminino Santa Lolla Cadarco Branco",
+   "lido_em": "2026-12-28 20:01",
+   "horas_no_ar": 1.5,
+   "views": "menos de 5",
+   "reach": "menos de 5",
+   "replies": "menos de 5",
+   "shares": "menos de 5",
+   "follows": "menos de 5",
+   "profile_visits": "menos de 5",
+   "total_interactions": "menos de 5",
+   "navegacao": null
   }
  },
- "atualizado": "2026-12-28 09:32",
+ "atualizado": "2026-12-28 20:01",
  "resumo": {
-  "stories_com_leitura_final": 156,
+  "stories_com_leitura_final": 157,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4904,13 +4949,13 @@
    },
    {
     "nome": "2026-12-27",
-    "stories": 1,
-    "views_medio": 33.0,
-    "alcance_medio": 27.0,
-    "views_total": 33,
+    "stories": 2,
+    "views_medio": 27.0,
+    "alcance_medio": 22.5,
+    "views_total": 54,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 6.1
+    "saidas_pct": 7.4
    }
   ],
   "por_hora": [
@@ -4996,10 +5041,10 @@
    },
    {
     "nome": "18:30",
-    "stories": 33,
+    "stories": 34,
     "views_medio": 21.8,
-    "alcance_medio": 18.9,
-    "views_total": 699,
+    "alcance_medio": 18.8,
+    "views_total": 720,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 10.1
@@ -5038,10 +5083,10 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 12,
-    "views_medio": 32.6,
-    "alcance_medio": 24.2,
-    "views_total": 391,
+    "stories": 13,
+    "views_medio": 31.7,
+    "alcance_medio": 23.8,
+    "views_total": 412,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.6
@@ -5110,13 +5155,13 @@
    },
    {
     "nome": "sem_preco",
-    "stories": 9,
-    "views_medio": 20.4,
+    "stories": 10,
+    "views_medio": 20.5,
     "alcance_medio": 18.1,
-    "views_total": 184,
+    "views_total": 205,
     "respostas": 0,
     "visitas_perfil": 0,
-    "saidas_pct": 12.8
+    "saidas_pct": 12.3
    },
    {
     "nome": "oferta",
