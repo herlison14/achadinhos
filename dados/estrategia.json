@@ -1,21 +1,21 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "posts_analisados": 30,
  "por_formato": [
   {
    "nome": "reel",
    "posts": 14,
-   "alcance_medio": 22.4,
-   "views_medio": 35.9,
-   "nota_media": 22.9,
+   "alcance_medio": 23.3,
+   "views_medio": 37.9,
+   "nota_media": 23.8,
    "confiavel": true
   },
   {
    "nome": "carrossel",
    "posts": 16,
-   "alcance_medio": 21.4,
-   "views_medio": 83.4,
-   "nota_media": 21.9,
+   "alcance_medio": 21.3,
+   "views_medio": 84.4,
+   "nota_media": 21.8,
    "confiavel": true
   }
  ],
@@ -23,41 +23,33 @@
   {
    "nome": "compartilhar",
    "posts": 5,
-   "alcance_medio": 31.8,
-   "views_medio": 51.0,
-   "nota_media": 32.2,
+   "alcance_medio": 32.2,
+   "views_medio": 52.0,
+   "nota_media": 32.6,
    "confiavel": true
   },
   {
    "nome": "visita",
-   "posts": 3,
-   "alcance_medio": 22.7,
-   "views_medio": 91.3,
-   "nota_media": 24.7,
-   "confiavel": true
-  },
-  {
-   "nome": "produto",
-   "posts": 3,
-   "alcance_medio": 23.0,
-   "views_medio": 86.3,
-   "nota_media": 23.7,
+   "posts": 4,
+   "alcance_medio": 21.5,
+   "views_medio": 85.8,
+   "nota_media": 23.2,
    "confiavel": true
   },
   {
    "nome": "salvar",
    "posts": 11,
-   "alcance_medio": 18.0,
-   "views_medio": 46.3,
-   "nota_media": 18.5,
+   "alcance_medio": 19.5,
+   "views_medio": 50.5,
+   "nota_media": 20.0,
    "confiavel": true
   },
   {
    "nome": "enviar",
    "posts": 6,
-   "alcance_medio": 18.2,
-   "views_medio": 59.3,
-   "nota_media": 18.3,
+   "alcance_medio": 18.3,
+   "views_medio": 60.0,
+   "nota_media": 18.5,
    "confiavel": true
   },
   {
@@ -67,55 +59,63 @@
    "views_medio": 91.5,
    "nota_media": 26.0,
    "confiavel": false
+  },
+  {
+   "nome": "produto",
+   "posts": 2,
+   "alcance_medio": 21.5,
+   "views_medio": 89.0,
+   "nota_media": 21.5,
+   "confiavel": false
   }
  ],
  "por_hora": [
   {
-   "nome": "12:30",
-   "posts": 3,
-   "alcance_medio": 23.0,
-   "views_medio": 86.3,
-   "nota_media": 23.7,
-   "confiavel": true
-  },
-  {
-   "nome": "17:30",
-   "posts": 4,
-   "alcance_medio": 23.2,
-   "views_medio": 87.5,
-   "nota_media": 23.5,
-   "confiavel": true
-  },
-  {
    "nome": "20:00",
    "posts": 14,
-   "alcance_medio": 22.4,
-   "views_medio": 35.9,
-   "nota_media": 22.9,
+   "alcance_medio": 23.3,
+   "views_medio": 37.9,
+   "nota_media": 23.8,
    "confiavel": true
   },
   {
    "nome": "10:30",
    "posts": 5,
-   "alcance_medio": 21.0,
-   "views_medio": 86.0,
-   "nota_media": 22.2,
+   "alcance_medio": 22.2,
+   "views_medio": 89.4,
+   "nota_media": 23.4,
+   "confiavel": true
+  },
+  {
+   "nome": "17:30",
+   "posts": 5,
+   "alcance_medio": 22.0,
+   "views_medio": 83.6,
+   "nota_media": 22.4,
    "confiavel": true
   },
   {
    "nome": "14:30",
    "posts": 3,
-   "alcance_medio": 19.7,
-   "views_medio": 76.7,
-   "nota_media": 19.7,
+   "alcance_medio": 20.0,
+   "views_medio": 78.7,
+   "nota_media": 20.0,
    "confiavel": true
+  },
+  {
+   "nome": "12:30",
+   "posts": 2,
+   "alcance_medio": 21.5,
+   "views_medio": 89.0,
+   "nota_media": 21.5,
+   "confiavel": false
   },
   {
    "nome": "21:00",
    "posts": 1,
-   "alcance_medio": 16.0,
-   "views_medio": 65.0,
-   "nota_media": 16.0,
+   "alcance_medio": 17.0,
+   "views_medio": 71.0,
+   "nota_media": 17.0,
    "confiavel": false
   }
  ],
@@ -125,8 +125,8 @@
    "formato": "reel",
    "objetivo": "compartilhar",
    "hora": "20:00",
-   "alcance": 79,
-   "nota": 79
+   "alcance": 80,
+   "nota": 80
   },
   {
    "id": "2026-12-24-presente-mais-dificil",
@@ -137,20 +137,12 @@
    "nota": 30
   },
   {
-   "id": "2026-12-12-airfryer-panelas-magalu",
-   "formato": "carrossel",
-   "objetivo": "produto",
-   "hora": "12:30",
-   "alcance": 27,
-   "nota": 29
-  },
-  {
    "id": "2026-12-23-faltam-2-dias-por-categoria",
    "formato": "carrossel",
    "objetivo": "visita",
    "hora": "10:30",
-   "alcance": 26,
-   "nota": 27
+   "alcance": 27,
+   "nota": 28
   },
   {
    "id": "2026-12-14-natal-faltam-11-ache-por-categoria",
@@ -159,18 +151,26 @@
    "hora": "10:30",
    "alcance": 22,
    "nota": 25
+  },
+  {
+   "id": "2026-12-23-reel-natal-conferencia-final",
+   "formato": "reel",
+   "objetivo": "salvar",
+   "hora": "20:00",
+   "alcance": 23,
+   "nota": 24
   }
  ],
  "seguidores": {
-  "hoje": 634,
+  "hoje": 637,
   "ontem": 634,
-  "variacao_dia": 0,
-  "variacao_7_dias": 15
+  "variacao_dia": 3,
+  "variacao_7_dias": 10
  },
  "dicas": [
-  "Melhor formato até agora: reel (nota média 22.9 em 14 posts).",
-  "Melhor objetivo até agora: compartilhar (nota média 32.2 em 5 posts).",
-  "Melhor horário até agora: 12:30 (nota média 23.7 em 3 posts).",
+  "Melhor formato até agora: reel (nota média 23.8 em 14 posts).",
+  "Melhor objetivo até agora: compartilhar (nota média 32.6 em 5 posts).",
+  "Melhor horário até agora: 20:00 (nota média 23.8 em 14 posts).",
   "Nenhum post teve salvamento ou envio ainda: priorizar conteúdo que vale guardar (listas, comparativos, calendário de datas) e CTA claro de salvar/enviar."
  ],
  "aviso": "Amostra pequena: tratar como pista, não como regra. Só números de desempenho, sem comissão."
