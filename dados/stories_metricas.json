@@ -4448,10 +4448,10 @@
     "fc3cfae6"
    ],
    "tema": "Story: Camiseta Notificação Reserva, branca",
-   "lido_em": "2026-12-28 00:23",
-   "horas_no_ar": 12.9,
-   "views": 31,
-   "reach": 25,
+   "lido_em": "2026-12-28 09:32",
+   "horas_no_ar": 22.0,
+   "views": 33,
+   "reach": 27,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -4459,7 +4459,7 @@
    "total_interactions": 1,
    "navegacao": {
     "tap_exit": 2,
-    "tap_forward": 21,
+    "tap_forward": 23,
     "swipe_forward": 5,
     "tap_back": 2
    }
@@ -4471,10 +4471,10 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-28 00:23",
-   "horas_no_ar": 5.9,
-   "views": 19,
-   "reach": 16,
+   "lido_em": "2026-12-28 09:32",
+   "horas_no_ar": 15.0,
+   "views": 21,
+   "reach": 18,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -4484,13 +4484,13 @@
     "tap_back": 2,
     "swipe_forward": 3,
     "tap_exit": 2,
-    "tap_forward": 12
+    "tap_forward": 14
    }
   }
  },
- "atualizado": "2026-12-28 00:23",
+ "atualizado": "2026-12-28 09:32",
  "resumo": {
-  "stories_com_leitura_final": 155,
+  "stories_com_leitura_final": 156,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4901,6 +4901,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 8.8
+   },
+   {
+    "nome": "2026-12-27",
+    "stories": 1,
+    "views_medio": 33.0,
+    "alcance_medio": 27.0,
+    "views_total": 33,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 6.1
    }
   ],
   "por_hora": [
@@ -4946,13 +4956,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 34,
-    "views_medio": 19.3,
-    "alcance_medio": 16.6,
-    "views_total": 655,
+    "stories": 35,
+    "views_medio": 19.7,
+    "alcance_medio": 16.9,
+    "views_total": 688,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 10.2
+    "saidas_pct": 10.0
    },
    {
     "nome": "13:15",
@@ -5078,13 +5088,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 69,
-    "views_medio": 13.3,
-    "alcance_medio": 11.1,
-    "views_total": 877,
+    "stories": 70,
+    "views_medio": 13.6,
+    "alcance_medio": 11.3,
+    "views_total": 910,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 9.3
+    "saidas_pct": 9.1
    }
   ],
   "por_tipo": [
@@ -5110,13 +5120,13 @@
    },
    {
     "nome": "oferta",
-    "stories": 143,
-    "views_medio": 16.8,
-    "alcance_medio": 13.6,
-    "views_total": 2334,
+    "stories": 144,
+    "views_medio": 16.9,
+    "alcance_medio": 13.7,
+    "views_total": 2367,
     "respostas": 0,
     "visitas_perfil": 9,
-    "saidas_pct": 10.0
+    "saidas_pct": 9.9
    }
   ],
   "menos_de_5": 3
