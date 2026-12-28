@@ -2404,5 +2404,240 @@
    }
   ],
   "legenda": "Quem divide a casa com você? 🏡\n\nManda esse post pra combinar a lista de compras do ano: o que falta, o que pode esperar e onde comparar o preço.\n\nNo site cada oferta mostra a data da conferência. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #casa #dicasdecompra #organizacao #2027"
+ },
+ {
+  "id": "2027-01-04-primeira-segunda-do-ano",
+  "data": "2027-01-04",
+  "hora": "10:30",
+  "objetivo": "visita",
+  "tema": "Primeira segunda do ano: ache por loja no site",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Primeira segunda",
+    "sub": "Comece pelo que falta em casa"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "No site",
+    "titulo": "3 jeitos de achar",
+    "itens": [
+     "Busque pelo nome do produto",
+     "Filtre pela loja que você prefere",
+     "Veja a data da conferência do preço"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Primeira segunda-feira de 2027 ☀️\n\nNo site tem {ofertas} ofertas de {n_lojas} lojas. Busque pelo nome, filtre pela loja e veja a data em que cada preço foi conferido.\n\nPreço e estoque podem mudar: confirme na loja. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #2027 #dicasdecompra #ofertas #anonovo"
+ },
+ {
+  "id": "2027-01-05-guardar-enfeites-de-natal",
+  "data": "2027-01-05",
+  "hora": "17:30",
+  "objetivo": "salvar",
+  "tema": "Guardar os enfeites de Natal: 4 passos",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Enfeites de Natal",
+    "sub": "4 passos pra guardar sem bagunça"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Pra salvar",
+    "titulo": "Antes de guardar",
+    "itens": [
+     "Separe o que está quebrado",
+     "Limpe antes de embalar"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Pra salvar",
+    "titulo": "Na hora de guardar",
+    "itens": [
+     "Use caixas etiquetadas",
+     "Anote o que falta pro próximo ano"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Dia de desmontar o Natal 🎄\n\nSalva os 4 passos: separar o que quebrou, limpar antes de embalar, usar caixas etiquetadas e anotar o que falta pro ano que vem.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#organizacao #casaemordem #achadinhos #dicasdecasa #2027"
+ },
+ {
+  "id": "2027-01-06-dia-de-reis-arrumacao",
+  "data": "2027-01-06",
+  "hora": "14:30",
+  "objetivo": "enviar",
+  "tema": "Dia de Reis: manda pra quem ajuda na arrumação",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Dia de Reis",
+    "sub": "Manda pra quem ajuda a guardar o Natal"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Combinem juntos",
+    "titulo": "Divide a tarefa",
+    "itens": [
+     "Quem separa os enfeites",
+     "Quem limpa e embala",
+     "Quem anota o que falta"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "6 de janeiro, Dia de Reis 👑 — para muita gente é o dia de guardar os enfeites de Natal.\n\nManda esse post pra quem divide a arrumação com você e combinem quem faz cada parte.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#diadereis #organizacao #achadinhos #casaemordem #2027"
+ },
+ {
+  "id": "2027-01-07-primeira-compra-do-ano",
+  "data": "2027-01-07",
+  "hora": "10:30",
+  "objetivo": "comentar",
+  "tema": "Qual a primeira compra do ano?",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Primeira compra",
+    "sub": "O que você quer comprar em 2027?"
+   },
+   {
+    "tipo": "pergunta",
+    "kicker": "Conta pra gente",
+    "titulo": "Em qual categoria?",
+    "opcoes": [
+     "Casa e cozinha",
+     "Beleza e cuidados",
+     "Moda e esporte",
+     "Pet"
+    ],
+    "chamada": "Responde nos comentários"
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Qual vai ser a sua primeira compra de 2027? 🛒\n\n1️⃣ Casa e cozinha\n2️⃣ Beleza e cuidados\n3️⃣ Moda e esporte\n4️⃣ Pet\n\nConta aqui nos comentários. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #2027 #dicasdecompra #anonovo #ofertas"
+ },
+ {
+  "id": "2027-01-08-liquidacao-de-janeiro-4-cuidados",
+  "data": "2027-01-08",
+  "hora": "17:30",
+  "objetivo": "salvar",
+  "tema": "Liquidação de janeiro: 4 cuidados antes de comprar",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Liquidação de janeiro",
+    "sub": "4 cuidados antes de comprar"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Pra salvar",
+    "titulo": "Antes de pagar",
+    "itens": [
+     "Compare em mais de uma loja",
+     "Veja o frete e o prazo"
+    ]
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Pra salvar",
+    "titulo": "Confira também",
+    "itens": [
+     "Veja a data da conferência do preço",
+     "Leia o que dizem de quem vende"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Janeiro costuma ter liquidação em muita loja 🛍️ — por isso vale ter cuidado.\n\nSalva os 4: comparar entre lojas, ver frete e prazo, conferir a data do preço e olhar a reputação de quem vende.\n\nPreço e estoque podem mudar: confirme na loja. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#liquidacao #dicasdecompra #achadinhos #ofertas #2027"
+ },
+ {
+  "id": "2027-01-09-data-de-conferencia-do-preco",
+  "data": "2027-01-09",
+  "hora": "14:30",
+  "objetivo": "visita",
+  "tema": "Entenda a data de conferência do preço no site",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Preço com data",
+    "sub": "Entenda a conferência do site"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Como funciona",
+    "titulo": "Cada oferta mostra",
+    "itens": [
+     "A loja e o preço conferido",
+     "A data em que foi conferido",
+     "O aviso: o preço pode mudar"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Todo preço do site mostra a data em que foi conferido 📅\n\nAssim você sabe o quanto a informação é recente. Oferta sem conferência por muito tempo sai da página.\n\nPreço e estoque podem mudar: confirme na loja. Link na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #dicasdecompra #ofertas #2027 #preco"
+ },
+ {
+  "id": "2027-01-10-checklist-da-semana",
+  "data": "2027-01-10",
+  "hora": "17:30",
+  "objetivo": "enviar",
+  "tema": "Manda pra quem vai comprar na semana: checklist",
+  "slides": [
+   {
+    "tipo": "capa",
+    "titulo": "Checklist da semana",
+    "sub": "Manda pra quem vai comprar"
+   },
+   {
+    "tipo": "lista",
+    "kicker": "Antes de fechar",
+    "titulo": "Confira 3 coisas",
+    "itens": [
+     "O que realmente falta",
+     "Onde comparar o preço",
+     "A data da conferência"
+    ]
+   },
+   {
+    "tipo": "final",
+    "titulo": "Veja as ofertas do site",
+    "botao": "LINK NA BIO",
+    "nota": "Link na bio"
+   }
+  ],
+  "legenda": "Vai comprar algo nessa semana? 📝\n\nManda esse checklist pra quem vai com você: o que realmente falta, onde comparar o preço e a data da conferência.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#achadinhos #dicasdecompra #organizacao #2027 #ofertas"
  }
 ]
