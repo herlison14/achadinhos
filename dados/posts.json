@@ -10171,11 +10171,13 @@
    "postagens/2026-12-28-story-5f05ad44/01.jpg"
   ],
   "legenda": "Story: Tênis Feminino Santa Lolla Cadarco Branco: R$ 129,99 (conferido em 25/12/2026). Publicidade: links de afiliado.",
-  "status": "agendado",
+  "status": "publicado",
   "objetivo": "story",
   "sem_preco": false,
   "area": "MODA",
-  "num": 289
+  "num": 289,
+  "ig_id": "18134215240867108",
+  "publicado_em": "2026-12-28 18:31"
  },
  {
   "id": "2026-12-29-story-3b41cffd",
