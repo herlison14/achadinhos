@@ -4496,20 +4496,20 @@
     "f2eb6fcf"
    ],
    "tema": "Story: Camiseta Feminina de Algodão Peruano Manga Curta Listrada Bá",
-   "lido_em": "2026-12-29 01:59",
-   "horas_no_ar": 14.5,
-   "views": 20,
-   "reach": 17,
+   "lido_em": "2026-12-29 11:00",
+   "horas_no_ar": 23.5,
+   "views": 29,
+   "reach": 25,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_exit": 1,
+    "swipe_forward": 1,
+    "tap_forward": 22,
     "tap_back": 1,
-    "tap_forward": 14,
-    "swipe_forward": 1
+    "tap_exit": 2
    }
   },
   "2026-12-28-story-5f05ad44": {
@@ -4521,24 +4521,26 @@
     "5f05ad44"
    ],
    "tema": "Story: Tênis Feminino Santa Lolla Cadarco Branco",
-   "lido_em": "2026-12-29 01:59",
-   "horas_no_ar": 7.5,
-   "views": 15,
-   "reach": 13,
+   "lido_em": "2026-12-29 11:00",
+   "horas_no_ar": 16.5,
+   "views": 26,
+   "reach": 21,
    "replies": 0,
    "shares": 0,
    "follows": 0,
    "profile_visits": 0,
    "total_interactions": 0,
    "navegacao": {
-    "tap_forward": 11,
-    "tap_exit": 1
+    "swipe_forward": 2,
+    "tap_forward": 18,
+    "tap_exit": 1,
+    "tap_back": 1
    }
   }
  },
- "atualizado": "2026-12-29 01:59",
+ "atualizado": "2026-12-29 11:00",
  "resumo": {
-  "stories_com_leitura_final": 157,
+  "stories_com_leitura_final": 158,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -4959,6 +4961,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 7.4
+   },
+   {
+    "nome": "2026-12-28",
+    "stories": 1,
+    "views_medio": 29.0,
+    "alcance_medio": 25.0,
+    "views_total": 29,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": 6.9
    }
   ],
   "por_hora": [
@@ -5004,13 +5016,13 @@
    },
    {
     "nome": "11:30",
-    "stories": 35,
-    "views_medio": 19.7,
-    "alcance_medio": 16.9,
-    "views_total": 688,
+    "stories": 36,
+    "views_medio": 19.9,
+    "alcance_medio": 17.1,
+    "views_total": 717,
     "respostas": 0,
     "visitas_perfil": 4,
-    "saidas_pct": 10.0
+    "saidas_pct": 9.8
    },
    {
     "nome": "13:15",
@@ -5136,13 +5148,13 @@
    },
    {
     "nome": "MODA",
-    "stories": 70,
-    "views_medio": 13.6,
-    "alcance_medio": 11.3,
-    "views_total": 910,
+    "stories": 71,
+    "views_medio": 13.8,
+    "alcance_medio": 11.5,
+    "views_total": 939,
     "respostas": 0,
     "visitas_perfil": 2,
-    "saidas_pct": 9.1
+    "saidas_pct": 9.0
    }
   ],
   "por_tipo": [
@@ -5168,10 +5180,10 @@
    },
    {
     "nome": "oferta",
-    "stories": 144,
-    "views_medio": 16.9,
-    "alcance_medio": 13.7,
-    "views_total": 2367,
+    "stories": 145,
+    "views_medio": 17.0,
+    "alcance_medio": 13.8,
+    "views_total": 2396,
     "respostas": 0,
     "visitas_perfil": 9,
     "saidas_pct": 9.9
