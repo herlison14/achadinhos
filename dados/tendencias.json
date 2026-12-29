@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-28",
+ "gerado_em": "2026-12-29",
  "datas_proximas": [
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 4,
-   "fase": "contagem",
+   "dias": 3,
+   "fase": "ultimos-dias",
    "pauta": "organização, casa, virada, metas"
   }
  ],

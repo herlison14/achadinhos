@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28 05:40",
+ "atualizado": "2026-12-29 05:43",
  "conta": "achadinhosdobinga",
  "dias": [
   {
@@ -739,6 +739,20 @@
    "alcance": 667,
    "views": 1880,
    "curtidas": 15,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_por_post": 0,
+   "visitas_perfil_posts": 1,
+   "posts": 30
+  },
+  {
+   "data": "2026-12-29",
+   "seguidores": 636,
+   "publicacoes": 182,
+   "alcance": 664,
+   "views": 1887,
+   "curtidas": 14,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
@@ -1684,13 +1698,36 @@
     "carousel_container": 102,
     "story": 68
    }
+  },
+  {
+   "data": "2026-12-28",
+   "alcance": 35,
+   "views": 164,
+   "contas_engajadas": 0,
+   "interacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "respostas": 0,
+   "toques_link_bio": 0,
+   "ganhos": null,
+   "perdidos": null,
+   "alcance_seguidores": 34,
+   "alcance_nao_seguidores": 1,
+   "views_por_tipo": {
+    "post": 1,
+    "story": 45,
+    "reel": 39,
+    "carousel_container": 79
+   }
   }
  ],
  "publico": {
   "cidades": {
-   "rio de janeiro, rio de janeiro (state)": 58,
-   "são paulo, são paulo (state)": 36,
+   "rio de janeiro, rio de janeiro (state)": 59,
    "maricá, rio de janeiro (state)": 35,
+   "são paulo, são paulo (state)": 34,
    "recife, pernambuco": 9,
    "valparaíso de goiás, goiás": 9,
    "duque de caxias, rio de janeiro (state)": 8,
@@ -1700,22 +1737,58 @@
    "salvador, bahia": 6
   },
   "idades": {
-   "35-44": 161,
+   "35-44": 160,
    "25-34": 159,
-   "45-54": 134,
-   "18-24": 64,
+   "45-54": 136,
+   "18-24": 65,
    "13-17": 46,
    "55-64": 46,
-   "65+": 25
+   "65+": 24
   },
   "generos": {
-   "f": 285,
+   "f": 287,
    "m": 239,
-   "u": 111
+   "u": 110
   },
-  "atualizado": "2026-12-28"
+  "atualizado": "2026-12-29"
  },
  "posts": [
+  {
+   "id": "2026-12-28-reel-virada-checklist",
+   "publicado_em": "2026-12-28 20:02",
+   "objetivo": "salvar",
+   "formato": "reel",
+   "hora": "20:00",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 14,
+   "saved": 0,
+   "shares": 0,
+   "views": 31,
+   "follows": null,
+   "profile_visits": null,
+   "ig_reels_avg_watch_time": 2677,
+   "reels_skip_rate": 81.3,
+   "link": "https://www.instagram.com/reel/DhgosayOc69/"
+  },
+  {
+   "id": "2026-12-28-checklist-virada-em-casa",
+   "publicado_em": "2026-12-28 14:32",
+   "objetivo": "salvar",
+   "formato": "carrossel",
+   "hora": "14:30",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 17,
+   "saved": 0,
+   "shares": 0,
+   "views": 65,
+   "follows": 0,
+   "profile_visits": 0,
+   "ig_reels_avg_watch_time": null,
+   "reels_skip_rate": null,
+   "link": "https://www.instagram.com/p/DhgC7txoWl8/"
+  },
   {
    "id": "2026-12-27-virada-por-categoria",
    "publicado_em": "2026-12-27 17:32",
@@ -1724,10 +1797,10 @@
    "hora": "17:30",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 17,
+   "reach": 18,
    "saved": 0,
    "shares": 0,
-   "views": 68,
+   "views": 71,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1745,11 +1818,11 @@
    "reach": 20,
    "saved": 0,
    "shares": 0,
-   "views": 27,
+   "views": 28,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 1699,
-   "reels_skip_rate": 90.5,
+   "ig_reels_avg_watch_time": 1675,
+   "reels_skip_rate": 90.9,
    "link": "https://www.instagram.com/reel/DhbfCXXTlgl/"
   },
   {
@@ -1763,7 +1836,7 @@
    "reach": 23,
    "saved": 0,
    "shares": 0,
-   "views": 92,
+   "views": 94,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1781,11 +1854,11 @@
    "reach": 21,
    "saved": 0,
    "shares": 0,
-   "views": 41,
+   "views": 42,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 3365,
-   "reels_skip_rate": 78.3,
+   "ig_reels_avg_watch_time": 3226,
+   "reels_skip_rate": 79.2,
    "link": "https://www.instagram.com/reel/DhWVelytp6Z/"
   },
   {
@@ -1799,7 +1872,7 @@
    "reach": 30,
    "saved": 0,
    "shares": 0,
-   "views": 106,
+   "views": 107,
    "follows": 0,
    "profile_visits": 1,
    "ig_reels_avg_watch_time": null,
@@ -1817,11 +1890,11 @@
    "reach": 23,
    "saved": 0,
    "shares": 0,
-   "views": 39,
+   "views": 40,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 4174,
-   "reels_skip_rate": 79.2,
+   "ig_reels_avg_watch_time": 4008,
+   "reels_skip_rate": 80,
    "link": "https://www.instagram.com/reel/DhTwraJx_2M/"
   },
   {
@@ -1835,7 +1908,7 @@
    "reach": 27,
    "saved": 0,
    "shares": 0,
-   "views": 102,
+   "views": 103,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1853,11 +1926,11 @@
    "reach": 21,
    "saved": 0,
    "shares": 0,
-   "views": 45,
+   "views": 46,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 3210,
-   "reels_skip_rate": 87,
+   "ig_reels_avg_watch_time": 3082,
+   "reels_skip_rate": 87.5,
    "link": "https://www.instagram.com/reel/DhRL5AnKRmp/"
   },
   {
@@ -1871,7 +1944,7 @@
    "reach": 20,
    "saved": 0,
    "shares": 0,
-   "views": 79,
+   "views": 80,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1976,14 +2049,14 @@
    "hora": "20:00",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 12,
+   "reach": 13,
    "saved": 0,
    "shares": 0,
-   "views": 19,
+   "views": 20,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 4249,
-   "reels_skip_rate": 78.6,
+   "ig_reels_avg_watch_time": 4069,
+   "reels_skip_rate": 80,
    "link": "https://www.instagram.com/reel/DhJdfBnBiSr/"
   },
   {
@@ -2141,11 +2214,11 @@
    "reach": 17,
    "saved": 0,
    "shares": 0,
-   "views": 29,
+   "views": 33,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 5235,
-   "reels_skip_rate": 72.2,
+   "ig_reels_avg_watch_time": 5064,
+   "reels_skip_rate": 73.7,
    "link": "https://www.instagram.com/reel/Dg_KSvjgEFN/"
   },
   {
@@ -2156,10 +2229,10 @@
    "hora": "17:30",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 22,
+   "reach": 23,
    "saved": 0,
    "shares": 0,
-   "views": 90,
+   "views": 95,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -2219,42 +2292,6 @@
    "ig_reels_avg_watch_time": 1894,
    "reels_skip_rate": 93.6,
    "link": "https://www.instagram.com/reel/Dg6Ats4BzHL/"
-  },
-  {
-   "id": "2026-12-13-natal-manda-pro-grupo-da-familia",
-   "publicado_em": "2026-12-13 17:32",
-   "objetivo": "enviar",
-   "formato": "carrossel",
-   "hora": "17:30",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 20,
-   "saved": 0,
-   "shares": 0,
-   "views": 75,
-   "follows": 0,
-   "profile_visits": 0,
-   "ig_reels_avg_watch_time": null,
-   "reels_skip_rate": null,
-   "link": "https://www.instagram.com/p/Dg5vl3CGgD6/"
-  },
-  {
-   "id": "2026-12-12-reel-1212-sem-pressa",
-   "publicado_em": "2026-12-12 20:01",
-   "objetivo": "compartilhar",
-   "formato": "reel",
-   "hora": "20:00",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 17,
-   "saved": 0,
-   "shares": 0,
-   "views": 36,
-   "follows": null,
-   "profile_visits": null,
-   "ig_reels_avg_watch_time": 2476,
-   "reels_skip_rate": 88.9,
-   "link": "https://www.instagram.com/reel/Dg3b6EqhGUG/"
   }
  ]
 }
