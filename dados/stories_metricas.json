@@ -4496,10 +4496,10 @@
     "f2eb6fcf"
    ],
    "tema": "Story: Camiseta Feminina de Algodão Peruano Manga Curta Listrada Bá",
-   "lido_em": "2026-12-28 20:01",
-   "horas_no_ar": 8.5,
-   "views": 18,
-   "reach": 15,
+   "lido_em": "2026-12-29 01:59",
+   "horas_no_ar": 14.5,
+   "views": 20,
+   "reach": 17,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -4508,7 +4508,7 @@
    "navegacao": {
     "tap_exit": 1,
     "tap_back": 1,
-    "tap_forward": 12,
+    "tap_forward": 14,
     "swipe_forward": 1
    }
   },
@@ -4521,19 +4521,22 @@
     "5f05ad44"
    ],
    "tema": "Story: Tênis Feminino Santa Lolla Cadarco Branco",
-   "lido_em": "2026-12-28 20:01",
-   "horas_no_ar": 1.5,
-   "views": "menos de 5",
-   "reach": "menos de 5",
-   "replies": "menos de 5",
-   "shares": "menos de 5",
-   "follows": "menos de 5",
-   "profile_visits": "menos de 5",
-   "total_interactions": "menos de 5",
-   "navegacao": null
+   "lido_em": "2026-12-29 01:59",
+   "horas_no_ar": 7.5,
+   "views": 15,
+   "reach": 13,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "tap_forward": 11,
+    "tap_exit": 1
+   }
   }
  },
- "atualizado": "2026-12-28 20:01",
+ "atualizado": "2026-12-29 01:59",
  "resumo": {
   "stories_com_leitura_final": 157,
   "por_dia": [
