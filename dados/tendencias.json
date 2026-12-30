@@ -1,18 +1,25 @@
 {
- "gerado_em": "2026-12-29",
+ "gerado_em": "2026-12-30",
  "datas_proximas": [
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 3,
+   "dias": 2,
    "fase": "ultimos-dias",
    "pauta": "organização, casa, virada, metas"
+  },
+  {
+   "nome": "Dia do Consumidor",
+   "data": "2027-03-15",
+   "dias": 75,
+   "fase": "esquenta",
+   "pauta": "comparar preço e conferir antes de comprar"
   }
  ],
  "categorias_com_quedas": [
   {
    "categoria": "Moda, esporte e eletrônicos",
-   "quedas": 14
+   "quedas": 13
   },
   {
    "categoria": "Casa e cozinha",
