@@ -489,7 +489,7 @@
   "id": "2026-12-30-reel-mascote-virada",
   "data_alvo": "2026-12-30",
   "hora": "20:00",
-  "status": "ideia",
+  "status": "descartada",
   "tema": "Binguinho espera a virada do ano de olho nas ofertas de 2027",
   "cena": "olha os fogos coloridos pela janela e solta confete no sofá",
   "clipes": [
@@ -1407,7 +1407,7 @@
   "id": "2026-12-30-reel-mascote-cafe-brinde",
   "data_alvo": "2026-12-30",
   "hora": "20:00",
-  "status": "gerar",
+  "status": "descartada",
   "tema": "Binguinho brinda o ano novo com uma xícara de café e uma sacolinha de achadinhos",
   "cena": "ele levanta a xícara num brinde na mesa do café da manhã e depois ergue uma sacolinha lisa de achadinhos",
   "clipes": [
@@ -1780,5 +1780,218 @@
   "legenda": "Começar o ano com planejamento 🐷✨ No link da bio tem ofertas com a data de conferência do preço, para você comparar com calma.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
   "criado": "2026-12-27",
   "enviado_em": "2026-12-29 20:30"
+ },
+ {
+  "id": "2027-01-19-reel-mascote-mapa-tesouro",
+  "data_alvo": "2027-01-19",
+  "hora": "20:00",
+  "status": "gerar",
+  "tema": "Binguinho segue um mapa do tesouro até um presente com ofertas",
+  "cena": "ele segue com o dedo o caminho de um mapa liso até um X dourado e acha uma caixinha de presente",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma mesa clara de madeira com um mapa de papel antigo liso, só com uma linha pontilhada e um X dourado, sem nenhuma letra ou número, parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho aparece atrás da mesa, no alto do quadro, e olha o mapa curioso"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "ele segue a linha pontilhada com o dedo, devagar"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele chega ao X dourado e arregala os olhos de alegria"
+     }
+    ],
+    "fala": "Achei o caminho das ofertas!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma mesa clara de madeira, com o mesmo mapa liso e agora uma caixinha de presente dourada sobre o X, mesma parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pega a caixinha dourada com as duas mãos e a levanta feliz"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele sorri de frente, com a caixinha junto ao peito"
+     }
+    ],
+    "fala": "Achadinho achado!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Começar o ano caçando achadinhos 🗺️🎁 No link da bio tem ofertas com a data de conferência do preço, para você comparar com calma.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-30",
+  "enviado_em": "2026-12-30 20:40"
+ },
+ {
+  "id": "2027-01-21-reel-mascote-balanca-presentes",
+  "data_alvo": "2027-01-21",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho compara dois presentes numa balança antes de escolher",
+  "cena": "ele coloca duas caixinhas nos pratos de uma balança, observa e escolhe uma, sorrindo",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma mesa clara de madeira com uma balança de dois pratos dourada e duas caixinhas de presente lisas, uma azul e uma verde, sem texto ou número, parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho aparece atrás da mesa, no alto do quadro, e coloca a caixinha azul num prato"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "ele coloca a caixinha verde no outro prato"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele observa a balança balançar, com a mão no queixo"
+     }
+    ],
+    "fala": "Vou comparar antes de comprar!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma mesa clara de madeira, com a mesma balança dourada e as duas caixinhas, mesma parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "a balança se equilibra e ele sorri aliviado"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele pega a caixinha azul com as duas mãos e faz um sinal de joinha"
+     }
+    ],
+    "fala": "Comparar ajuda a escolher melhor!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Comparar com calma é o segredo ⚖️🎁 No link da bio tem ofertas com a data de conferência do preço, para você decidir sem pressa.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-30"
+ },
+ {
+  "id": "2027-01-23-reel-mascote-lista-achadinhos",
+  "data_alvo": "2027-01-23",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho faz a lista de achadinhos do ano novo e marca cada item",
+  "cena": "ele risca traços numa lista de linhas lisas e guarda a lista na sacola",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "uma mesa clara de madeira com um caderninho aberto de páginas lisas, só com linhas pontilhadas e bolinhas vazias, sem nenhum texto ou número, e uma caneta roxa, parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho aparece atrás da mesa, no alto do quadro, e pega a caneta roxa"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "ele desenha um traço de marcado numa bolinha do caderninho"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele desenha outro traço e sorri de frente"
+     }
+    ],
+    "fala": "Minha lista de achadinhos!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "a mesma mesa clara de madeira, com o mesmo caderninho de páginas lisas e a mesma caneta roxa, mesma parede lisa ao fundo",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele fecha o caderninho e o abraça com as duas mãos"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele sorri de frente e acena com uma mão"
+     }
+    ],
+    "fala": "Hoje eu só compro o que planejei!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Lista pronta, ano novo organizado 📝✨ No link da bio tem ofertas com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-30"
+ },
+ {
+  "id": "2027-01-24-reel-mascote-nascer-do-sol",
+  "data_alvo": "2027-01-24",
+  "hora": "20:00",
+  "status": "ideia",
+  "tema": "Binguinho olha o nascer do sol com a sacola de achadinhos",
+  "cena": "ele abre a janela de manhã, olha o sol nascer e ergue uma sacolinha de achadinhos",
+  "clipes": [
+   {
+    "duracao_s": 9,
+    "cenario": "um peitoril de janela de madeira com a janela aberta e um céu suave de amanhecer em laranja e roxo, sem nenhum texto ou número, uma sacolinha de papel amarela lisa ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 3,
+      "texto": "o Binguinho aparece no peitoril, no alto do quadro, e olha o céu com as mãos na janela"
+     },
+     {
+      "de": 3,
+      "ate": 6,
+      "texto": "o sol surge devagar ao fundo e ele sorri"
+     },
+     {
+      "de": 6,
+      "ate": 9,
+      "texto": "ele fecha os olhos e respira fundo, feliz"
+     }
+    ],
+    "fala": "Que dia bonito começando!",
+    "fala_em_s": 2
+   },
+   {
+    "duracao_s": 8,
+    "cenario": "o mesmo peitoril de madeira com a mesma janela aberta e o mesmo céu de amanhecer, com a mesma sacolinha amarela lisa ao lado",
+    "acao": [
+     {
+      "de": 0,
+      "ate": 4,
+      "texto": "ele pega a sacolinha amarela e a ergue com as duas mãos"
+     },
+     {
+      "de": 4,
+      "ate": 8,
+      "texto": "ele sorri de frente, com a sacolinha no alto"
+     }
+    ],
+    "fala": "Ano novo, achadinhos novos!",
+    "fala_em_s": 2
+   }
+  ],
+  "legenda": "Primeiros dias do ano com calma e boas ofertas ☀️🛍️ No link da bio tem achadinhos com a data de conferência do preço.\n\nVídeo gerado com IA.\n\nPublicidade: links de afiliado.\n\n#anonovo #achadinhos #linknabio #ofertas #binguinho",
+  "criado": "2026-12-30"
  }
 ]
