@@ -4561,9 +4561,30 @@
     "tap_exit": 4,
     "swipe_forward": 2
    }
+  },
+  "2026-12-30-story-site": {
+   "publicado_em": "2026-12-30 18:31",
+   "hora": "18:30",
+   "area": "OFERTAS",
+   "tipo": "sem_preco",
+   "produtos": [],
+   "tema": "Story: preço com data de conferência",
+   "lido_em": "2026-12-30 21:08",
+   "horas_no_ar": 2.6,
+   "views": 16,
+   "reach": 15,
+   "replies": 0,
+   "shares": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "total_interactions": 0,
+   "navegacao": {
+    "swipe_forward": 2,
+    "tap_forward": 11
+   }
   }
  },
- "atualizado": "2026-12-30 15:07",
+ "atualizado": "2026-12-30 21:08",
  "resumo": {
   "stories_com_leitura_final": 160,
   "por_dia": [
