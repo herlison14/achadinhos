@@ -9895,14 +9895,17 @@
   "produtos": [],
   "sem_preco": true,
   "objetivo": "enviar",
-  "status": "agendado",
+  "status": "publicado",
   "nota": "Post de crescimento (sem preço), criado em 21/12/2026.",
   "imagens": [
    "postagens/2026-12-31-feliz-2027-gratidao/01.jpg",
    "postagens/2026-12-31-feliz-2027-gratidao/02.jpg",
    "postagens/2026-12-31-feliz-2027-gratidao/03.jpg"
   ],
-  "legenda": "Feliz 2027! 🎆\n\nObrigado por acompanhar o Achadinhos do Binga. Que o ano novo venha leve, com compras bem pensadas. Manda esse post pra quem você quer desejar um ótimo ano.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#feliz2027 #anonovo #achadinhos #gratidao #virada"
+  "legenda": "Feliz 2027! 🎆\n\nObrigado por acompanhar o Achadinhos do Binga. Que o ano novo venha leve, com compras bem pensadas. Manda esse post pra quem você quer desejar um ótimo ano.\n\nLink na bio 🔗\n\nPublicidade: links de afiliado.\n\n#feliz2027 #anonovo #achadinhos #gratidao #virada",
+  "ig_id": "18127590571950469",
+  "publicado_em": "2026-12-31 14:32",
+  "telegram_em": "2026-12-31 14:32"
  },
  {
   "id": "2027-01-01-habitos-de-compra-2027",
