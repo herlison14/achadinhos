@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30 05:22",
+ "atualizado": "2026-12-31 05:25",
  "areas": [
   {
    "nome": "OFERTAS",
@@ -18,8 +18,8 @@
      "data": "2026-12-30",
      "hora": "18:30",
      "tema": "preço com data de conferência",
-     "status": "agendado",
-     "publicado_em": null,
+     "status": "publicado",
+     "publicado_em": "2026-12-30 18:31",
      "img": "postagens/2026-12-30-story-site/01.jpg"
     },
     {

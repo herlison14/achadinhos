@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "datas_proximas": [
   {
    "nome": "Ano Novo",
    "data": "2027-01-01",
-   "dias": 2,
+   "dias": 1,
    "fase": "ultimos-dias",
    "pauta": "organização, casa, virada, metas"
   },
   {
    "nome": "Dia do Consumidor",
    "data": "2027-03-15",
-   "dias": 75,
+   "dias": 74,
    "fase": "esquenta",
    "pauta": "comparar preço e conferir antes de comprar"
   }
@@ -19,22 +19,14 @@
  "categorias_com_quedas": [
   {
    "categoria": "Moda, esporte e eletrônicos",
-   "quedas": 13
+   "quedas": 4
   },
   {
    "categoria": "Casa e cozinha",
-   "quedas": 10
+   "quedas": 4
   },
   {
    "categoria": "Beleza e cuidados",
-   "quedas": 5
-  },
-  {
-   "categoria": "Mercado e guloseimas",
-   "quedas": 3
-  },
-  {
-   "categoria": "Pet",
    "quedas": 1
   }
  ],
