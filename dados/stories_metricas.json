@@ -4569,10 +4569,10 @@
    "tipo": "sem_preco",
    "produtos": [],
    "tema": "Story: preço com data de conferência",
-   "lido_em": "2026-12-31 04:27",
-   "horas_no_ar": 9.9,
-   "views": 25,
-   "reach": 24,
+   "lido_em": "2026-12-31 12:47",
+   "horas_no_ar": 18.3,
+   "views": 32,
+   "reach": 32,
    "replies": 0,
    "shares": 0,
    "follows": 0,
@@ -4580,13 +4580,13 @@
    "total_interactions": 0,
    "navegacao": {
     "swipe_forward": 2,
-    "tap_forward": 19
+    "tap_forward": 27
    }
   }
  },
- "atualizado": "2026-12-31 04:27",
+ "atualizado": "2026-12-31 12:47",
  "resumo": {
-  "stories_com_leitura_final": 160,
+  "stories_com_leitura_final": 161,
   "por_dia": [
    {
     "nome": "2026-11-16",
@@ -5027,6 +5027,16 @@
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 11.8
+   },
+   {
+    "nome": "2026-12-30",
+    "stories": 1,
+    "views_medio": 32.0,
+    "alcance_medio": 32.0,
+    "views_total": 32,
+    "respostas": 0,
+    "visitas_perfil": 0,
+    "saidas_pct": null
    }
   ],
   "por_hora": [
@@ -5112,10 +5122,10 @@
    },
    {
     "nome": "18:30",
-    "stories": 35,
-    "views_medio": 21.9,
-    "alcance_medio": 18.9,
-    "views_total": 746,
+    "stories": 36,
+    "views_medio": 22.2,
+    "alcance_medio": 19.3,
+    "views_total": 778,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 9.9
@@ -5154,10 +5164,10 @@
   "por_area": [
    {
     "nome": "OFERTAS",
-    "stories": 13,
+    "stories": 14,
     "views_medio": 31.7,
-    "alcance_medio": 23.8,
-    "views_total": 412,
+    "alcance_medio": 24.4,
+    "views_total": 444,
     "respostas": 0,
     "visitas_perfil": 1,
     "saidas_pct": 9.6
@@ -5226,10 +5236,10 @@
    },
    {
     "nome": "sem_preco",
-    "stories": 10,
-    "views_medio": 20.5,
-    "alcance_medio": 18.1,
-    "views_total": 205,
+    "stories": 11,
+    "views_medio": 21.5,
+    "alcance_medio": 19.4,
+    "views_total": 237,
     "respostas": 0,
     "visitas_perfil": 0,
     "saidas_pct": 12.3
