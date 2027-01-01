@@ -1,32 +1,20 @@
 {
- "atualizado": "2026-12-31 04:54",
+ "atualizado": "2027-01-01 05:08",
  "conta": "1454195468070817",
  "periodo": "últimos 30 dias",
- "total_gasto": 15.27,
+ "total_gasto": 0.0,
  "campanhas": [
-  {
-   "campanha": "Instagram post: Qual loja você mais usa pra...",
-   "status": "ACTIVE",
-   "objetivo": "LINK_CLICKS",
-   "gasto": 10.04,
-   "impressoes": 2140,
-   "cliques": 63,
-   "cliques_saida": 60,
-   "alcance": 2133,
-   "ctr": 2.94,
-   "cpc": 0.16
-  },
   {
    "campanha": "Instagram post: Amanhã é 11.11 ⏰ Não compra no...",
    "status": "ACTIVE",
    "objetivo": "LINK_CLICKS",
-   "gasto": 5.23,
-   "impressoes": 790,
-   "cliques": 21,
-   "cliques_saida": 18,
-   "alcance": 781,
-   "ctr": 2.66,
-   "cpc": 0.25
+   "gasto": 0.0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliques_saida": null,
+   "alcance": 0,
+   "ctr": 0.0,
+   "cpc": 0.0
   }
  ]
 }
