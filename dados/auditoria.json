@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31 23:52",
+ "gerado": "2027-01-01 07:08",
  "contagem": {
   "MEDIO": 18,
   "INFO": 3,
@@ -9,13 +9,13 @@
   {
    "nivel": "MEDIO",
    "area": "publicação",
-   "texto": "sem Story em 2027-01-01 às 11:30, 18:30",
+   "texto": "sem Story em 2027-01-02 às 11:30",
    "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
   },
   {
    "nivel": "MEDIO",
    "area": "publicação",
-   "texto": "sem Story em 2027-01-02 às 11:30",
+   "texto": "sem Story em 2027-01-03 às 11:30, 18:30",
    "acao": "rodar tools/stories.py (precisa de itens conferidos há até 3 dias)"
   },
   {
@@ -33,13 +33,13 @@
   {
    "nivel": "MEDIO",
    "area": "preços",
-   "texto": "12 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
+   "texto": "9 itens saem do site nos próximos dias (25 a 30 dias sem conferência)",
    "acao": "reconferir"
   },
   {
    "nivel": "INFO",
    "area": "preços",
-   "texto": "161 itens já fora do site (mais de 30 dias)",
+   "texto": "165 itens já fora do site (mais de 30 dias)",
    "acao": ""
   },
   {
@@ -123,12 +123,6 @@
   {
    "nivel": "INFO",
    "area": "calendário",
-   "texto": "2026-12-31 sem post de produto",
-   "acao": "completar a programação"
-  },
-  {
-   "nivel": "MEDIO",
-   "area": "calendário",
    "texto": "2027-01-01 sem post de produto",
    "acao": "completar a programação"
   },
@@ -136,6 +130,12 @@
    "nivel": "MEDIO",
    "area": "calendário",
    "texto": "2027-01-02 sem post de produto",
+   "acao": "completar a programação"
+  },
+  {
+   "nivel": "MEDIO",
+   "area": "calendário",
+   "texto": "2027-01-03 sem post de produto, Reel",
    "acao": "completar a programação"
   }
  ]
