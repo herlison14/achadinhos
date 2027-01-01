@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31 05:25",
+ "atualizado": "2027-01-01 05:48",
  "conta": "achadinhosdobinga",
  "dias": [
   {
@@ -780,6 +780,20 @@
    "publicacoes": 185,
    "alcance": 614,
    "views": 1893,
+   "curtidas": 11,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_por_post": 0,
+   "visitas_perfil_posts": 1,
+   "posts": 30
+  },
+  {
+   "data": "2027-01-01",
+   "seguidores": 636,
+   "publicacoes": 186,
+   "alcance": 612,
+   "views": 1877,
    "curtidas": 11,
    "comentarios": 0,
    "salvos": 0,
@@ -1795,6 +1809,28 @@
     "story": 34,
     "carousel_container": 99
    }
+  },
+  {
+   "data": "2026-12-31",
+   "alcance": 35,
+   "views": 99,
+   "contas_engajadas": 0,
+   "interacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "respostas": 0,
+   "toques_link_bio": 0,
+   "ganhos": null,
+   "perdidos": null,
+   "alcance_seguidores": 34,
+   "alcance_nao_seguidores": 1,
+   "views_por_tipo": {
+    "story": 20,
+    "carousel_container": 77,
+    "reel": 2
+   }
   }
  ],
  "publico": {
@@ -1806,27 +1842,45 @@
    "duque de caxias, rio de janeiro (state)": 8,
    "valparaíso de goiás, goiás": 8,
    "uberlândia, minas gerais": 7,
+   "formosa, goiás": 7,
    "são gonçalo, rio de janeiro (state)": 7,
-   "vila velha, espírito santo": 6,
-   "salvador, bahia": 6
+   "rajadinha, federal district": 6
   },
   "idades": {
-   "35-44": 160,
-   "25-34": 159,
+   "35-44": 161,
+   "25-34": 157,
    "45-54": 136,
-   "18-24": 66,
+   "18-24": 67,
    "13-17": 46,
    "55-64": 46,
    "65+": 24
   },
   "generos": {
-   "f": 288,
-   "m": 241,
+   "f": 289,
+   "m": 240,
    "u": 108
   },
-  "atualizado": "2026-12-31"
+  "atualizado": "2027-01-01"
  },
  "posts": [
+  {
+   "id": "2026-12-31-feliz-2027-gratidao",
+   "publicado_em": "2026-12-31 14:32",
+   "objetivo": "enviar",
+   "formato": "carrossel",
+   "hora": "14:30",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 18,
+   "saved": 0,
+   "shares": 0,
+   "views": 62,
+   "follows": 0,
+   "profile_visits": 0,
+   "ig_reels_avg_watch_time": null,
+   "reels_skip_rate": null,
+   "link": "https://www.instagram.com/p/DhnxTV7jbEk/"
+  },
   {
    "id": "2026-12-30-meta-2027-compras",
    "publicado_em": "2026-12-30 17:31",
@@ -1838,7 +1892,7 @@
    "reach": 18,
    "saved": 0,
    "shares": 0,
-   "views": 77,
+   "views": 81,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1910,7 +1964,7 @@
    "reach": 21,
    "saved": 0,
    "shares": 0,
-   "views": 79,
+   "views": 81,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1925,10 +1979,10 @@
    "hora": "17:30",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 20,
+   "reach": 21,
    "saved": 0,
    "shares": 0,
-   "views": 79,
+   "views": 80,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -2033,10 +2087,10 @@
    "hora": "10:30",
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 27,
+   "reach": 28,
    "saved": 0,
    "shares": 0,
-   "views": 103,
+   "views": 105,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -2177,14 +2231,14 @@
    "hora": "20:00",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 13,
+   "reach": 14,
    "saved": 0,
    "shares": 0,
-   "views": 20,
+   "views": 22,
    "follows": null,
    "profile_visits": null,
-   "ig_reels_avg_watch_time": 4069,
-   "reels_skip_rate": 80,
+   "ig_reels_avg_watch_time": 4013,
+   "reels_skip_rate": 81.3,
    "link": "https://www.instagram.com/reel/DhJdfBnBiSr/"
   },
   {
@@ -2288,7 +2342,7 @@
    "reach": 22,
    "saved": 0,
    "shares": 0,
-   "views": 82,
+   "views": 88,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -2348,24 +2402,6 @@
    "ig_reels_avg_watch_time": 5064,
    "reels_skip_rate": 73.7,
    "link": "https://www.instagram.com/reel/Dg_KSvjgEFN/"
-  },
-  {
-   "id": "2026-12-15-ano-novo-checklist-casa",
-   "publicado_em": "2026-12-15 17:32",
-   "objetivo": "salvar",
-   "formato": "carrossel",
-   "hora": "17:30",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 23,
-   "saved": 0,
-   "shares": 0,
-   "views": 95,
-   "follows": 0,
-   "profile_visits": 0,
-   "ig_reels_avg_watch_time": null,
-   "reels_skip_rate": null,
-   "link": "https://www.instagram.com/p/Dg-5MWTkzR4/"
   }
  ]
 }
