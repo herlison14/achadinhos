@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01 05:48",
+ "atualizado": "2027-01-02 05:12",
  "conta": "achadinhosdobinga",
  "dias": [
   {
@@ -795,6 +795,20 @@
    "alcance": 612,
    "views": 1877,
    "curtidas": 11,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "seguidores_por_post": 0,
+   "visitas_perfil_posts": 1,
+   "posts": 30
+  },
+  {
+   "data": "2027-01-02",
+   "seguidores": 635,
+   "publicacoes": 188,
+   "alcance": 606,
+   "views": 1853,
+   "curtidas": 10,
    "comentarios": 0,
    "salvos": 0,
    "envios": 0,
@@ -1831,11 +1845,32 @@
     "carousel_container": 77,
     "reel": 2
    }
+  },
+  {
+   "data": "2027-01-01",
+   "alcance": 19,
+   "views": 89,
+   "contas_engajadas": 0,
+   "interacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "salvos": 0,
+   "envios": 0,
+   "respostas": 0,
+   "toques_link_bio": 0,
+   "ganhos": null,
+   "perdidos": null,
+   "alcance_seguidores": 18,
+   "alcance_nao_seguidores": 1,
+   "views_por_tipo": {
+    "reel": 24,
+    "carousel_container": 65
+   }
   }
  ],
  "publico": {
   "cidades": {
-   "rio de janeiro, rio de janeiro (state)": 59,
+   "rio de janeiro, rio de janeiro (state)": 57,
    "maricá, rio de janeiro (state)": 35,
    "são paulo, são paulo (state)": 33,
    "recife, pernambuco": 9,
@@ -1848,7 +1883,7 @@
   },
   "idades": {
    "35-44": 161,
-   "25-34": 157,
+   "25-34": 156,
    "45-54": 136,
    "18-24": 67,
    "13-17": 46,
@@ -1857,12 +1892,48 @@
   },
   "generos": {
    "f": 289,
-   "m": 240,
-   "u": 108
+   "m": 238,
+   "u": 109
   },
-  "atualizado": "2027-01-01"
+  "atualizado": "2027-01-02"
  },
  "posts": [
+  {
+   "id": "2027-01-01-reel-habitos-ano-novo",
+   "publicado_em": "2027-01-01 20:02",
+   "objetivo": "salvar",
+   "formato": "reel",
+   "hora": "20:00",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 12,
+   "saved": 0,
+   "shares": 0,
+   "views": 24,
+   "follows": null,
+   "profile_visits": null,
+   "ig_reels_avg_watch_time": 3066,
+   "reels_skip_rate": 85.7,
+   "link": "https://www.instagram.com/reel/Dhq73TxlQFR/"
+  },
+  {
+   "id": "2027-01-01-habitos-de-compra-2027",
+   "publicado_em": "2027-01-01 17:32",
+   "objetivo": "salvar",
+   "formato": "carrossel",
+   "hora": "17:30",
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 13,
+   "saved": 0,
+   "shares": 0,
+   "views": 51,
+   "follows": 0,
+   "profile_visits": 0,
+   "ig_reels_avg_watch_time": null,
+   "reels_skip_rate": null,
+   "link": "https://www.instagram.com/p/Dhqqtqvjb8P/"
+  },
   {
    "id": "2026-12-31-feliz-2027-gratidao",
    "publicado_em": "2026-12-31 14:32",
@@ -1871,10 +1942,10 @@
    "hora": "14:30",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 18,
+   "reach": 21,
    "saved": 0,
    "shares": 0,
-   "views": 62,
+   "views": 71,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -1892,7 +1963,7 @@
    "reach": 18,
    "saved": 0,
    "shares": 0,
-   "views": 81,
+   "views": 83,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -2123,10 +2194,10 @@
    "hora": "14:30",
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 20,
+   "reach": 21,
    "saved": 0,
    "shares": 0,
-   "views": 80,
+   "views": 83,
    "follows": 0,
    "profile_visits": 0,
    "ig_reels_avg_watch_time": null,
@@ -2366,42 +2437,6 @@
    "ig_reels_avg_watch_time": 2532,
    "reels_skip_rate": 88.2,
    "link": "https://www.instagram.com/reel/DhBvHEzAXnu/"
-  },
-  {
-   "id": "2026-12-16-natal-plano-b-se-atrasar",
-   "publicado_em": "2026-12-16 14:31",
-   "objetivo": "salvar",
-   "formato": "carrossel",
-   "hora": "14:30",
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 18,
-   "saved": 0,
-   "shares": 0,
-   "views": 80,
-   "follows": 0,
-   "profile_visits": 0,
-   "ig_reels_avg_watch_time": null,
-   "reels_skip_rate": null,
-   "link": "https://www.instagram.com/p/DhBJXE6DV4Z/"
-  },
-  {
-   "id": "2026-12-15-reel-natal-faltam-10",
-   "publicado_em": "2026-12-15 20:01",
-   "objetivo": "salvar",
-   "formato": "reel",
-   "hora": "20:00",
-   "curtidas": 1,
-   "comentarios": 0,
-   "reach": 17,
-   "saved": 0,
-   "shares": 0,
-   "views": 33,
-   "follows": null,
-   "profile_visits": null,
-   "ig_reels_avg_watch_time": 5064,
-   "reels_skip_rate": 73.7,
-   "link": "https://www.instagram.com/reel/Dg_KSvjgEFN/"
   }
  ]
 }
