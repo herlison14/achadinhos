@@ -1,20 +1,7 @@
 {
- "atualizado": "2027-01-01 05:08",
+ "atualizado": "2027-01-02 04:41",
  "conta": "1454195468070817",
  "periodo": "últimos 30 dias",
  "total_gasto": 0.0,
- "campanhas": [
-  {
-   "campanha": "Instagram post: Amanhã é 11.11 ⏰ Não compra no...",
-   "status": "ACTIVE",
-   "objetivo": "LINK_CLICKS",
-   "gasto": 0.0,
-   "impressoes": 0,
-   "cliques": 0,
-   "cliques_saida": null,
-   "alcance": 0,
-   "ctr": 0.0,
-   "cpc": 0.0
-  }
- ]
+ "campanhas": []
 }
